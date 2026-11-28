@@ -37408,7 +37408,8 @@
         "layer": "sea",
         "history": "蒸汽鐵甲艦是英國皇家海軍艦隊中的裝甲戰鬥艦類，正式型號Steam ironclad，1865年納入海軍序列，作為艦隊作戰主力承擔海上警戒與護衛任務。",
         "portrait": "portraits/steamship.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1979-38479e10cf.json"
     },
     {
       "id": "1983-第二次蘇丹內戰",
@@ -37461,7 +37462,8 @@
         "layer": "land",
         "history": "線膛砲在十九世紀中期普魯士陸軍中列於前裝野戰砲兵序列，屬前線可隨軍機動的火力，負責支援步兵部隊，並承接砲兵作戰體系中的野戰任務。",
         "portrait": "portraits/muzzleloader.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1975-691c7751fe.json"
     },
     {
       "id": "1983-入侵格林納達",
@@ -38782,6 +38784,84 @@
         "layer": "land",
         "history": "惠氏步槍是美國陸軍早期採用的槍機拉桿步槍，由騎兵與步兵單位使用，亦是美國外銷槍械的重要型號，長期見於多國軍警及武裝團體。",
         "portrait": "portraits/winchester.jpg"
+      }
+    },
+    {
+      "id": "2022-2022年俄羅斯入侵烏克蘭",
+      "added": "2026-11-28T20:53:27.028Z",
+      "span": "now",
+      "source": "https://zh.wikipedia.org/wiki/战争列表",
+      "place": {
+        "lng": 38,
+        "lat": 48
+      },
+      "battle": {
+        "y": 2022,
+        "m": 2,
+        "name": "2022年俄羅斯入侵烏克蘭",
+        "theater": "頓巴斯戰線",
+        "brief": "俄羅斯於2022年2月全面入侵烏克蘭，並在頓巴斯戰線展開地面戰事，呈現現代戰爭中的火力支援與進攻作戰。技術沿革上，德製婆塞德後膛砲（Breech-loading cannon，1870年）標誌後膛裝填技術進入野戰砲體系。"
+      },
+      "kit": {
+        "name": "婆塞德後膛砲",
+        "designation": "Breech-loading cannon",
+        "year": 1870,
+        "nation": "de",
+        "layer": "land",
+        "history": "婆塞德後膛砲於1870年列裝，屬德國陸軍早期後膛野戰砲體系，以螺桿閉鎖後膛完成裝填與發射，取代前膛裝填砲，位於野戰砲隊的火力核心。",
+        "portrait": "portraits/breechcannon.jpg"
+      }
+    },
+    {
+      "id": "1983-斯里蘭卡內戰",
+      "added": "2026-11-28T20:53:35.490Z",
+      "span": "cold",
+      "source": "https://zh.wikipedia.org/wiki/战争列表",
+      "place": {
+        "lng": 80.04,
+        "lat": 9.66
+      },
+      "battle": {
+        "y": 1983,
+        "m": 7,
+        "name": "斯里蘭卡內戰",
+        "theater": "斯里蘭卡北部賈夫納地區",
+        "brief": "斯里蘭卡內戰於一九八三年在北部賈夫納地區爆發，後續演變為斯里蘭卡政府軍與分離武裝的長期戰事。戰事所用槍械包括惠氏步槍（Winchester Model 1873），其正式型號早在一八七三年即已列裝，屬當時仍可沿用的早期重複使用步槍。"
+      },
+      "kit": {
+        "name": "惠氏步槍",
+        "designation": "Winchester Model 1873",
+        "year": 1873,
+        "nation": "us",
+        "layer": "land",
+        "history": "惠氏步槍是十九世紀美國軍隊採用的重複使用步槍，屬早期制式槍械體系，供步兵等地面部隊使用，後來在軍隊中多轉為後備或輔助槍械，並非現代突擊槍械。",
+        "portrait": "portraits/winchester.jpg"
+      }
+    },
+    {
+      "id": "2023-瓦格納集團兵變",
+      "added": "2026-11-28T20:53:36.953Z",
+      "span": "now",
+      "source": "https://zh.wikipedia.org/wiki/战争列表",
+      "place": {
+        "lng": 39.72,
+        "lat": 47.23
+      },
+      "battle": {
+        "y": 2023,
+        "m": 6,
+        "name": "瓦格納集團兵變",
+        "theater": "頓巴斯",
+        "brief": "瓦格納集團兵變發生於2023年6月，俄羅斯武裝人員在頓巴斯與羅斯托夫一帶拒絕繼續參與對烏克蘭作戰，部分單位轉向反叛，控制軍事設施並向俄軍部隊進攻。別丹步槍（Berdan rifle）於1866年列裝，是俄羅斯陸軍制式步槍，後在蘇聯時期仍保留於後備與訓練體系。"
+      },
+      "kit": {
+        "name": "別丹步槍",
+        "designation": "Berdan rifle",
+        "year": 1866,
+        "nation": "ussr",
+        "layer": "land",
+        "history": "別丹步槍是俄羅斯陸軍於1866年採用的制式步槍，主要供步兵使用，後轉為後備與教練武器，並在蘇聯時期仍保留於軍械體系。",
+        "portrait": "portraits/berdan.jpg"
       }
     }
   ]
