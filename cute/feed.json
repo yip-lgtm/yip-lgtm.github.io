@@ -37648,7 +37648,8 @@
         "layer": "land",
         "history": "加特林機槍在美國陸軍體系中屬於早期機槍類火力支援裝置，負責對地面目標提供壓制射擊，並可作為固定或車載武器使用。",
         "portrait": "portraits/gatling.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1992-5faa73b5dc.json"
     },
     {
       "id": "1992-塔吉克斯坦內戰",
