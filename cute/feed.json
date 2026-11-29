@@ -37489,7 +37489,8 @@
         "layer": "land",
         "history": "Gatling gun是十九世紀多管旋轉式機槍的先驅設計，早期主要作為固定式地面或岸防武器，置於軍隊火力體系的支援位置，以連續射擊提供壓制並支援防禦。",
         "portrait": "portraits/gatling.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1983-b6aba447b2.json"
     },
     {
       "id": "1987-巴勒斯坦大起義",
@@ -37596,7 +37597,8 @@
         "layer": "land",
         "history": "線膛砲（Muzzle-loading field gun）屬德軍野戰砲兵體系，以曲射火力支援步兵、壓制堡壘與封鎖道路，通常由砲兵連或營負責指揮。",
         "portrait": "portraits/muzzleloader.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1989-d5bd80a987.json"
     },
     {
       "id": "1983-莫洛西亞-東德的對外戰爭",
@@ -37699,7 +37701,8 @@
         "layer": "land",
         "history": "別丹步槍是俄羅斯帝國陸軍於1866年採用的栓動步槍，曾充當制式步兵武器，也是早期軍隊列裝及步兵訓練的標準槍械，後由蘇聯軍方延續使用相關型號。",
         "portrait": "portraits/berdan.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1986-504d38dead.json"
     },
     {
       "id": "1992-波斯尼亞戰爭",
@@ -38862,6 +38865,32 @@
         "layer": "land",
         "history": "別丹步槍是俄羅斯陸軍於1866年採用的制式步槍，主要供步兵使用，後轉為後備與教練武器，並在蘇聯時期仍保留於軍械體系。",
         "portrait": "portraits/berdan.jpg"
+      }
+    },
+    {
+      "id": "2024-以色列–黎巴嫩戰爭",
+      "added": "2026-11-29T05:17:45.737Z",
+      "span": "now",
+      "source": "https://zh.wikipedia.org/wiki/战争列表",
+      "place": {
+        "lng": 35.4,
+        "lat": 33.1
+      },
+      "battle": {
+        "y": 2024,
+        "m": 9,
+        "name": "以色列–黎巴嫩戰爭",
+        "theater": "黎巴嫩南部",
+        "brief": "2024年9月，以色列對黎巴嫩境內真主黨目標發動攻擊，黎巴嫩南部與以黎邊境隨之成為前線，戰事其後向貝卡谷地延伸，屬以色列–黎巴嫩戰爭。裝備欄以1865年已服役的美國制式步槍施拿甫步槍（Sharps rifle）作年代對照，不表示其參與本輪交火。"
+      },
+      "kit": {
+        "name": "施拿甫步槍",
+        "designation": "Sharps rifle",
+        "year": 1865,
+        "nation": "us",
+        "layer": "land",
+        "history": "施拿甫步槍是美國南北戰爭時期陸軍的制式地面步槍，配置於步兵班火力體系，擔任中遠距離射擊與單兵精準射擊任務。",
+        "portrait": "portraits/sharps.jpg"
       }
     }
   ]
