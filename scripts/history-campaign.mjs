@@ -18,7 +18,10 @@ const feed = JSON.parse(readFileSync(out, "utf8"));
 const hasDossier = (it) =>
   Boolean(it.dossier?.countries) ||
   Boolean(it.dossierUrl && existsSync(`${dir}/${dossierFile(it.id, it.battle?.y ?? it.kit?.year ?? 0)}`));
-const item = (feed.items ?? []).find((it) => it.battle?.name && !hasDossier(it));
+// Newest first: the campaigns a reader looks at are the recent ones, and
+// writing from the oldest end left the newest war (2024) without its text
+// for another twenty runs. Reverse the list, take the first that is missing.
+const item = [...(feed.items ?? [])].reverse().find((it) => it.battle?.name && !hasDossier(it));
 if (!item) {
   console.log("every campaign already has a dossier");
   process.exit(0);
