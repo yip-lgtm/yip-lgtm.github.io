@@ -37917,7 +37917,8 @@
         "layer": "land",
         "history": "惠氏步槍屬於美國陸軍的地面步兵武器體系，早期與騎兵及步兵編制搭配，並配給少量專職射手；十九世紀後期仍是軍方常備制式步槍，續用至二十世紀初。",
         "portrait": "portraits/winchester.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1997-7c7e039255.json"
     },
     {
       "id": "1997-剛果共和國內戰",
@@ -37943,7 +37944,8 @@
         "layer": "land",
         "history": "別丹步槍是十九世紀俄軍的制式步槍，位於陸軍步兵單位的標準武器序列，作為一般步兵制式槍械，後來由新型步槍接替。",
         "portrait": "portraits/berdan.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1997-e4d8bf241f.json"
     },
     {
       "id": "1998-乍得內戰(1998年-2002年)",
