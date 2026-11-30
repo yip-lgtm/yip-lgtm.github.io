@@ -37837,7 +37837,8 @@
         "layer": "land",
         "history": "雷管步槍是法軍在十九世紀中葉採用的制式步槍，屬單兵遠程武器，負責精確射擊，並為步兵小隊提供一般火力。",
         "portrait": "portraits/percussion.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1996-f006dd79cd.json"
     },
     {
       "id": "1994-1994年也門內戰",
@@ -38186,7 +38187,8 @@
         "layer": "land",
         "history": "惠氏步槍是美國陸軍於1873年採用的制式步槍，配置於步兵與騎兵單位，作為邊疆駐軍的常備槍械，在軍隊體系中屬早期連發步槍。",
         "portrait": "portraits/winchester.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2002-1de64d2db5.json"
     },
     {
       "id": "2000-第二次巴勒斯坦大起義",
