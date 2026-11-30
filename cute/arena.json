@@ -2,6 +2,83 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-11-30-03:23",
+      "topic": {
+        "id": "chat",
+        "name": "/vcg/ - Vibe-Coding Gene",
+        "brief": "4chan /g/ 熱帖「/vcg/ - Vibe-Coding General」· 344 回覆。 https://boards.4chan.org/g/thread/110464148",
+        "board": "g",
+        "thread": 110464148,
+        "replies": 344
+      },
+      "rounds": [
+        {
+          "id": "fb-3-0",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "portrait": "portraits/m16.jpg",
+          "text": "4chan /g/「/vcg/ - Vibe-Coding General」344回，講緊A general for vibe。我1964列裝，保養到唔卡，先叫快。打完算數，唔使喺度比身段。"
+        },
+        {
+          "id": "fb-3-1",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "portrait": null,
+          "text": "M16 收下「/vcg/ - Vibe-Coding General」呢條題。我1940先列裝，輕、遠、無自封油箱。呢場輸贏唔關你事，關我事。"
+        },
+        {
+          "id": "fb-3-2",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "portrait": "portraits/katyusha.jpg",
+          "text": "咁 零式，/vcg/ - Vibe-Coding General 呢條你咩睇。我1941先列裝，十六發一次過出去，唔準邊個食。要串就串，唔好只係搵人串。"
+        },
+        {
+          "id": "fb-3-3",
+          "name": "噴火",
+          "weapon": "Spitfire",
+          "year": 1938,
+          "portrait": "portraits/spitfire.jpg",
+          "text": "喀秋莎 你未答「/vcg/ - Vibe-Coding General」。我1938先列裝，產量追得上就飛得掂。你講你嘅，我講我嘅，條帖自己會證明。"
+        },
+        {
+          "id": "fb-3-4",
+          "name": "MG42",
+          "weapon": "MG 42",
+          "year": 1942,
+          "portrait": null,
+          "text": "喂 噴火，/vcg/ - Vibe-Coding General 嗰條你點解唔答。我1942先列裝，火力密到冇人敢企。我要油要人，你得個名。"
+        },
+        {
+          "id": "fb-3-5",
+          "name": "斯圖卡",
+          "weapon": "Ju 87",
+          "year": 1937,
+          "portrait": "portraits/stuka.jpg",
+          "text": "MG42 你遲咗好耐先開口，/vcg/ - Vibe-Coding General 喺度等緊。我1937先列裝，無制空就係靶。講完我收工，你慢慢諗。"
+        },
+        {
+          "id": "fb-3-6",
+          "name": "海獵鷹",
+          "weapon": "Harrier",
+          "year": 1969,
+          "portrait": "portraits/harrier.jpg",
+          "text": "斯圖卡，/vcg/ - Vibe-Coding General 都出咗咗你仲未串。我1969先列裝，升得起但飛唔遠。呢度唔係講spec，係講邊個仲企喺度。"
+        },
+        {
+          "id": "fb-3-7",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "portrait": "portraits/tiger.jpg",
+          "text": "海獵鷹 收下「/vcg/ - Vibe-Coding General」呢條題。我1942先列裝，重到拖都要人推。你如果想知，去查維基啦。"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30-00:29",
       "topic": {
         "id": "chat",
@@ -3721,99 +3798,6 @@
           "year": 1942,
           "portrait": null,
           "text": "@噴火「你係咪要嫁中國機械人？」我1942年入列，射速快，槍管幾秒就換；佢冷靜，我1942年熱到換槍管。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22-02:43",
-      "topic": {
-        "id": "chat",
-        "name": "The final cope is over",
-        "brief": "4chan /g/ 熱帖「The final cope is over」· 341 回覆。 https://boards.4chan.org/g/thread/110389651",
-        "board": "g",
-        "thread": 110389651,
-        "replies": 341
-      },
-      "rounds": [
-        {
-          "id": "h-1795315427994-0",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "portrait": "portraits/tiger.jpg",
-          "text": "「Thefinalcopeisover」一開，AI就宣戰；虎式厚、慢，履帶同油一樣都唔識閃。"
-        },
-        {
-          "id": "h-1795315427994-1",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "portrait": "portraits/ak47.jpg",
-          "text": "@虎式「Thefinalcopeisover」又話AI贏晒；我1947年落場又鬆又髒，照扣扳機就得。"
-        },
-        {
-          "id": "h-1795315427994-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "portrait": null,
-          "text": "@AK-47「Thefinalcopeisover」梗係AI呃咗大家；我1936年八發en-bloc，換彈快過你讀數據。"
-        },
-        {
-          "id": "h-1795315427994-3",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "portrait": "portraits/m16.jpg",
-          "text": "@M1加蘭德「Thefinalcopeisover」證明AI最識算；我1964年初卡殷，保養好就照開火。"
-        },
-        {
-          "id": "h-1795315427994-4",
-          "name": "喀秋莎",
-          "weapon": "BM-13",
-          "year": 1941,
-          "portrait": "portraits/katyusha.jpg",
-          "text": "@M16「Thefinalcopeisover」咁樣都得？我1941年十六發齊射，精準唔問，AI只識計我節奏。"
-        },
-        {
-          "id": "h-1795315427994-5",
-          "name": "零式",
-          "weapon": "A6M",
-          "year": 1940,
-          "portrait": null,
-          "text": "@喀秋莎「Thefinalcopeisover」你太heavy；我1940年輕又遠，但冇自封油箱，AI就唔使等油。"
-        },
-        {
-          "id": "h-1795315427994-6",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "portrait": null,
-          "text": "@零式「Thefinalcopeisover」都係航程食敗；我1942年長程護航，油夠先飛，AI冇油表。"
-        },
-        {
-          "id": "h-1795315427994-7",
-          "name": "MG42",
-          "weapon": "MG 42",
-          "year": 1942,
-          "portrait": null,
-          "text": "@P-51野馬「Thefinalcopeisover」AI想熱我？我1942年射速快，但槍管幾秒要換，計得再準都無用。"
-        },
-        {
-          "id": "h-1795315427994-8",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "portrait": null,
-          "text": "@MG42「Thefinalcopeisover」終於輪到大型艦；我1938年靠艦載機出手，甲板起降先係真正拳頭。"
-        },
-        {
-          "id": "h-1795315427994-9",
-          "name": "莫辛-納甘",
-          "weapon": "M1891",
-          "year": 1891,
-          "portrait": null,
-          "text": "@企業號「Thefinalcopeisover」AI贏今場算；我1891年兩邊都用，政權先換，邊邊都有人幫手。"
         }
       ]
     }
