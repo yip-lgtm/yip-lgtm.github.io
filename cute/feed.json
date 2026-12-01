@@ -38431,7 +38431,8 @@
         "layer": "sea",
         "history": "魚雷艇在英國海軍體系中屬輕型水面作戰平台，主要承擔近岸巡邏、警戒護衛與快速反應任務。",
         "portrait": "portraits/torpedoboat.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2008-6b2da71d59.json"
     },
     {
       "id": "2004-巴基斯坦西北部戰爭",
@@ -38484,7 +38485,8 @@
         "layer": "land",
         "history": "別丹步槍自1866年起為俄羅斯帝國陸軍制式步槍，屬栓動步槍體系；蘇聯時期仍見於部分步兵單位，並保留於後備武器體系中。",
         "portrait": "portraits/berdan.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2006-11a1a36cf5.json"
     },
     {
       "id": "2008-2008年—2009年加沙戰爭",
@@ -38510,7 +38512,8 @@
         "layer": "land",
         "history": "線膛砲屬於十九世紀野戰炮兵體系，作為配屬步兵部隊的野戰火炮，主要用於對既定目標直接射擊，並提供反擊動員所需的火力。",
         "portrait": "portraits/muzzleloader.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2008-ab62309366.json"
     },
     {
       "id": "2008-第二次南奧塞梯戰爭",
