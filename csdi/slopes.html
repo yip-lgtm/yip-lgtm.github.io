@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <title>CSDI Slopes Map · Live</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.9.0/proj4.js"></script>
   <style>
     body { margin:0; font-family: system-ui, sans-serif; }
     #map { height: 100vh; }
-    .panel { position: absolute; top: 10px; left: 50px; z-index: 1000; background: rgba(255,255,255,0.95); padding: 10px 14px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.2); font-size: 14px; max-width: 360px; }
-    .panel input { margin: 4px 0; padding: 4px 8px; width: 180px; }
+    .panel { position: absolute; top: 10px; left: 50px; z-index: 1000; background: rgba(255,255,255,0.95); padding: 10px 14px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.2); font-size: 14px; max-width: 380px; }
+    .panel input { margin: 4px 0; padding: 4px 8px; width: 200px; }
     .panel button { padding: 4px 10px; margin-left: 4px; }
     .status { font-size: 12px; color: #555; margin-top: 4px; }
   </style>
@@ -16,6 +17,8 @@
 <body>
   <div class="panel">
     CEDD Registered Man-made Slopes · <a href="https://portal.csdi.gov.hk/" target="_blank">CSDI</a><br>
+    <input id="addr" placeholder="輸入地址／地名 例如 尖沙咀" />
+    <button onclick="searchAddress()">跳到地址</button><br>
     <input id="search" placeholder="輸入 SLOPE_NO" />
     <button onclick="searchSlope()">搜尋／高亮</button>
     <button onclick="resetHighlight()">重置</button>
@@ -25,15 +28,20 @@
   <div id="map"></div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
+    // HK80 (EPSG:2326) to WGS84
+    proj4.defs('EPSG:2326', '+proj=tmerc +lat_0=22.3121333333333 +lon_0=114.178555555556 +k=1 +x_0=836694.05 +y_0=819069.8 +ellps=intl +towgs84=-162.619,-276.959,-161.764,0.067753,-2.24365,-1.15883,-1.09425 +units=m +no_defs');
+
     const map = L.map('map').setView([22.34, 114.05], 13);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '&copy; OpenStreetMap'
     }).addTo(map);
 
     const FEATURE_URL = 'https://portal.csdi.gov.hk/server/rest/services/common/cedd_rcd_1636517655915_91216/FeatureServer/0/query';
+    const LOC_SEARCH = 'https://www.map.gov.hk/gs/api/v1.0.0/locationSearch';
     let geoLayer = null;
     let highlighted = null;
     let loadTimer = null;
+    let marker = null;
 
     function defaultStyle() {
       return { color: '#e67e22', weight: 2, fillColor: '#f39c12', fillOpacity: 0.35 };
@@ -69,6 +77,32 @@
         found.openPopup();
       } else {
         alert('當前視野找不到：' + q + '\n請先移動地圖到相關區域');
+      }
+    }
+
+    async function searchAddress() {
+      const q = document.getElementById('addr').value.trim();
+      if (!q) return;
+      setStatus('搜尋地址…');
+      try {
+        const res = await fetch(LOC_SEARCH + '?q=' + encodeURIComponent(q));
+        const data = await res.json();
+        if (!Array.isArray(data) || data.length === 0) {
+          alert('找不到：' + q);
+          setStatus('找不到地址');
+          return;
+        }
+        const first = data[0];
+        const [lng, lat] = proj4('EPSG:2326', 'EPSG:4326', [first.x, first.y]);
+        map.setView([lat, lng], 16);
+        if (marker) map.removeLayer(marker);
+        marker = L.marker([lat, lng]).addTo(map)
+          .bindPopup(`<b>${first.nameZH || first.nameEN}</b><br>${first.addressZH || first.addressEN || ''}`)
+          .openPopup();
+        setStatus('已跳到：' + (first.nameZH || first.nameEN));
+      } catch (e) {
+        console.error(e);
+        setStatus('地址搜尋失敗');
       }
     }
 
@@ -150,6 +184,9 @@
     map.on('zoomend', scheduleLoad);
     document.getElementById('search').addEventListener('keydown', e => {
       if (e.key === 'Enter') searchSlope();
+    });
+    document.getElementById('addr').addEventListener('keydown', e => {
+      if (e.key === 'Enter') searchAddress();
     });
 
     loadBbox();
