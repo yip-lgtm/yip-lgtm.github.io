@@ -82,7 +82,7 @@
         '&geometryType=esriGeometryEnvelope' +
         '&inSR=4326' +
         '&spatialRel=esriSpatialRelIntersects' +
-        '&outFields=SLOPE_NO,DISTRICT,LOCATION,MAINT_PART,OVERALL_HT,OVERALL_AN,Shape_Area,Shape_Length' +
+        '&outFields=SLOPE_NO,DISTRICT,LOCATION,MAINT_PART,OVERALL_HT,OVERALL_AN,Shape__Area,Shape__Length' +
         '&returnGeometry=true' +
         '&f=geojson' +
         '&resultRecordCount=80';
@@ -97,9 +97,11 @@
             style: defaultStyle,
             onEachFeature: (f, layer) => {
               const p = f.properties || {};
-              const area = p.Shape_Area != null ? Number(p.Shape_Area).toFixed(1) + ' m²' : '-';
-              const length = p.Shape_Length != null ? Number(p.Shape_Length).toFixed(1) + ' m' : '-';
-              if (p.Shape_Area) totalArea += Number(p.Shape_Area);
+              const areaVal = p.Shape__Area != null ? Number(p.Shape__Area) : null;
+              const lengthVal = p.Shape__Length != null ? Number(p.Shape__Length) : null;
+              const area = areaVal != null ? areaVal.toFixed(1) + ' m²' : '-';
+              const length = lengthVal != null ? lengthVal.toFixed(1) + ' m' : '-';
+              if (areaVal) totalArea += areaVal;
 
               const html = `
                 <b>${p.SLOPE_NO || 'N/A'}</b><br>
@@ -112,7 +114,6 @@
                 周長：${length}
               `;
               layer.bindPopup(html);
-              // 自動顯示面積（hover tooltip）
               layer.bindTooltip(`${p.SLOPE_NO || ''} · ${area}`, { sticky: true, direction: 'top' });
             }
           }).addTo(map);
