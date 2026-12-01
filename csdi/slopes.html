@@ -7,7 +7,7 @@
   <style>
     body { margin:0; font-family: system-ui, sans-serif; }
     #map { height: 100vh; }
-    .panel { position: absolute; top: 10px; left: 50px; z-index: 1000; background: rgba(255,255,255,0.95); padding: 10px 14px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.2); font-size: 14px; max-width: 320px; }
+    .panel { position: absolute; top: 10px; left: 50px; z-index: 1000; background: rgba(255,255,255,0.95); padding: 10px 14px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.2); font-size: 14px; max-width: 340px; }
     .panel input { margin: 4px 0; padding: 4px 8px; width: 180px; }
     .panel button { padding: 4px 10px; margin-left: 4px; }
     .status { font-size: 12px; color: #555; margin-top: 4px; }
@@ -82,7 +82,7 @@
         '&geometryType=esriGeometryEnvelope' +
         '&inSR=4326' +
         '&spatialRel=esriSpatialRelIntersects' +
-        '&outFields=SLOPE_NO,DISTRICT,LOCATION,MAINT_PART,OVERALL_HT,OVERALL_AN' +
+        '&outFields=SLOPE_NO,DISTRICT,LOCATION,MAINT_PART,OVERALL_HT,OVERALL_AN,Shape_Area,Shape_Length' +
         '&returnGeometry=true' +
         '&f=geojson' +
         '&resultRecordCount=80';
@@ -92,23 +92,33 @@
         .then(r => r.json())
         .then(geojson => {
           if (geoLayer) map.removeLayer(geoLayer);
+          let totalArea = 0;
           geoLayer = L.geoJSON(geojson, {
             style: defaultStyle,
             onEachFeature: (f, layer) => {
               const p = f.properties || {};
+              const area = p.Shape_Area != null ? Number(p.Shape_Area).toFixed(1) + ' m²' : '-';
+              const length = p.Shape_Length != null ? Number(p.Shape_Length).toFixed(1) + ' m' : '-';
+              if (p.Shape_Area) totalArea += Number(p.Shape_Area);
+
               const html = `
                 <b>${p.SLOPE_NO || 'N/A'}</b><br>
                 地區：${p.DISTRICT || '-'}<br>
                 位置：${p.LOCATION || '-'}<br>
                 維修責任：${p.MAINT_PART || '-'}<br>
                 高度：${p.OVERALL_HT != null ? p.OVERALL_HT + ' m' : '-'}<br>
-                角度：${p.OVERALL_AN != null ? p.OVERALL_AN + '°' : '-'}
+                角度：${p.OVERALL_AN != null ? p.OVERALL_AN + '°' : '-'}<br>
+                <b>面積：${area}</b><br>
+                周長：${length}
               `;
               layer.bindPopup(html);
+              // 自動顯示面積（hover tooltip）
+              layer.bindTooltip(`${p.SLOPE_NO || ''} · ${area}`, { sticky: true, direction: 'top' });
             }
           }).addTo(map);
           const n = geojson.features ? geojson.features.length : 0;
-          setStatus('已載入 ' + n + ' 幅斜坡（最多 80）');
+          const totalStr = totalArea > 0 ? ' · 總面積 ' + totalArea.toFixed(0) + ' m²' : '';
+          setStatus('已載入 ' + n + ' 幅斜坡' + totalStr + '（最多 80）');
         })
         .catch(err => {
           console.error(err);
@@ -127,7 +137,6 @@
       if (e.key === 'Enter') searchSlope();
     });
 
-    // initial load
     loadBbox();
   </script>
 </body>
