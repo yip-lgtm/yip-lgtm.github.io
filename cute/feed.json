@@ -38080,7 +38080,8 @@
         "layer": "land",
         "history": "婆塞德後膛砲編入德國陸軍野戰砲隊，定位為中遠程直射支援火砲，通常由重砲單位掌握，負責壓制固定目標、支援步兵並執行反裝甲射擊。",
         "portrait": "portraits/breechcannon.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/1999-7db3bf07bc.json"
     },
     {
       "id": "1999-第二次車臣戰爭",
@@ -38456,7 +38457,8 @@
         "layer": "land",
         "history": "此槍於1873年列裝美國陸軍，作為槓桿式後膛步槍配發步兵與騎兵，置於當時地面部隊的制式武器體系中，主要承擔一般步騎兵射擊任務。",
         "portrait": "portraits/winchester.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2004-e9791c50e8.json"
     },
     {
       "id": "2006-第二次黎巴嫩戰爭",
