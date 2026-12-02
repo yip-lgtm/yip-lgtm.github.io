@@ -20,10 +20,18 @@ li{margin:6px 0;line-height:1.5;font-size:15px}
 .sec:last-child{border-bottom:0}
 .yt{position:relative;padding-top:56.25%;margin:12px 0}
 .yt iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:12px}
-a.btn{display:block;text-align:center;background:#fff;color:#000;text-decoration:none;border-radius:999px;padding:12px;font-weight:600;margin-top:12px}
+a.btn,button.btn{display:block;text-align:center;background:#fff;color:#000;text-decoration:none;border-radius:999px;padding:12px;font-weight:600;margin-top:12px;border:0;width:100%;font:inherit}
+button.ghost{background:#1a1a1a;color:#ddd;border:1px solid #2a2a2a}
 nav{position:fixed;left:0;right:0;bottom:0;background:#000;border-top:1px solid #222;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:8px 0 14px;font-size:11px}
 nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
 .muted{color:#8a8a8a;font-size:13px}
+.clock{font-size:72px;text-align:center;margin:8px 0;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.label{font-size:20px;text-align:center;margin:4px 0}
+.progress{height:4px;background:#1a1a1a;border-radius:99px;overflow:hidden;margin:12px 0}
+.progress>i{display:block;height:100%;background:#fff;width:0;transition:width .3s}
+.btns{display:flex;gap:8px;margin-top:12px}
+.btns button{flex:1}
+.next{text-align:center;color:#8a8a8a;font-size:12px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -32,6 +40,19 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
   <h1>20 分鐘居家拳擊訓練</h1>
   <p class="en">20-min home boxing · cardio boxing</p>
   <p class="muted">居家做，唔使器材。跟住片做。超哥主課仲洛馬，呢個係有氧補充。</p>
+
+  <div class="card" id="timerCard">
+    <p class="kicker" id="phase">準備</p>
+    <div class="clock" id="clock">20:00</div>
+    <div class="label" id="now">撳下面開始</div>
+    <p class="en" id="nowEn" style="text-align:center"></p>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="btns">
+      <button class="btn" id="start">開始</button>
+      <button class="btn ghost" id="pause" disabled>暫停</button>
+    </div>
+    <p class="next" id="next"></p>
+  </div>
 
   <div class="yt">
     <iframe src="https://www.youtube.com/embed/pMbB7JIdYL0" title="20 min home boxing" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -111,10 +132,140 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
   </div>
 </div>
 <nav>
-  <a href="/yipmma/?v=mc53">今日</a>
+  <a href="/yipmma/?v=mc54">今日</a>
   <a href="/yipmma/week/?v=mc50">週期</a>
   <a href="/yipmma/weight/?v=mc52">體重</a>
-  <a class="on" href="/yipmma/homebox/?v=mc53">居家</a>
+  <a class="on" href="/yipmma/homebox/?v=mc54">居家</a>
 </nav>
+<script>
+(function(){
+  var BLOCKS=[
+    {phase:"熱身",label:"折疊跳",en:"Jumping jacks",s:18},
+    {phase:"熱身",label:"原地彈跳，手臂畫圓",en:"Bounce + arm circles",s:18},
+    {phase:"熱身",label:"原地彈跳，手臂反向畫圈",en:"Bounce + reverse circles",s:18},
+    {phase:"熱身",label:"前、中、後摸地板",en:"Touch floor front / mid / back",s:18},
+    {phase:"熱身",label:"手臂風車輪動",en:"Windmill arms",s:18},
+    {phase:"熱身",label:"交叉側手脚相碰",en:"Cross toe touches",s:18},
+    {phase:"熱身",label:"反向箭步蹲",en:"Reverse lunge",s:18},
+    {phase:"熱身",label:"深蹲推舉",en:"Squat press",s:18},
+    {phase:"熱身",label:"向身體兩側出拳",en:"Side punches",s:18},
+    {phase:"熱身",label:"交替伸展手臂",en:"Alternate arm reaches",s:18},
+    {phase:"熱身",label:"開合跳",en:"Jumping jacks",s:18},
+    {phase:"熱身",label:"高抬腿",en:"High knees",s:18},
+    {phase:"熱身",label:"沖刺出拳",en:"Sprint punches",s:18},
+    {phase:"休",label:"熱身完，休一下",en:"Rest",s:12,rest:1},
+    {phase:"一",label:"雙刺拳 — 後撤/前進 — 側閃",en:"Double jab — step — slip",s:75},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"一",label:"雙刺拳 — 後直拳",en:"Double jab — rear straight",s:55},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"二",label:"3 組合拳",en:"3-punch combo",s:75},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"二",label:"兩組 3 組合拳",en:"Two sets of 3-punch",s:75},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"三",label:"以勾拳結尾的 3 組合拳",en:"3-punch ending in hook",s:75},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"三",label:"沖刺出拳",en:"Sprint punches",s:35},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"四",label:"步法 — 12 連擊",en:"Footwork — 12 punches",s:70},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"四",label:"步法 — 刺 — 勾 — 2 勾",en:"Footwork — jab — hook — double hook",s:70},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"四",label:"沖刺出拳",en:"Sprint punches",s:35},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"五",label:"組合拳並以勾拳收尾",en:"Combo ending in hook",s:70},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"五",label:"組合 — 勾 — 側閃 — 勾",en:"Combo — hook — slip — hook",s:70},
+    {phase:"休",label:"休",en:"Rest",s:10,rest:1},
+    {phase:"五",label:"沖刺出拳",en:"Sprint punches",s:35},
+    {phase:"放鬆",label:"放鬆回合",en:"Cool-down · nasal 4 / mouth 6",s:50}
+  ];
+  var total=BLOCKS.reduce(function(a,b){return a+b.s;},0);
+  var i=0, left=0, running=false, raf=null, last=0, ctx=null;
+  var clock=document.getElementById("clock");
+  var now=document.getElementById("now");
+  var nowEn=document.getElementById("nowEn");
+  var phase=document.getElementById("phase");
+  var bar=document.getElementById("bar");
+  var nextEl=document.getElementById("next");
+  var startBtn=document.getElementById("start");
+  var pauseBtn=document.getElementById("pause");
+  function fmt(s){s=Math.max(0,Math.ceil(s));var m=Math.floor(s/60),sec=s%60;return m+":"+(sec<10?"0":"")+sec;}
+  function bell(){
+    try{
+      if(!ctx) ctx=new (window.AudioContext||window.webkitAudioContext)();
+      var o=ctx.createOscillator(), g=ctx.createGain();
+      o.type="triangle"; o.frequency.value=880;
+      g.gain.setValueAtTime(0.15,ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.35);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(); o.stop(ctx.currentTime+0.4);
+    }catch(e){}
+  }
+  function show(){
+    var b=BLOCKS[i];
+    if(!b){clock.textContent="0:00";now.textContent="做完";nowEn.textContent="Done";phase.textContent="完";bar.style.width="100%";nextEl.textContent="";return;}
+    phase.textContent=b.phase;
+    now.textContent=b.label;
+    nowEn.textContent=b.en;
+    clock.textContent=fmt(left);
+    var done=BLOCKS.slice(0,i).reduce(function(a,x){return a+x.s;},0)+(BLOCKS[i].s-left);
+    bar.style.width=Math.min(100,(done/total)*100)+"%";
+    var nx=BLOCKS[i+1];
+    nextEl.textContent=nx?"下一："+nx.label:"快完";
+  }
+  function tick(t){
+    if(!running) return;
+    if(!last) last=t;
+    var dt=(t-last)/1000; last=t;
+    left-=dt;
+    if(left<=0){
+      i++;
+      if(i>=BLOCKS.length){running=false; show(); return;}
+      left=BLOCKS[i].s;
+      bell();
+      show();
+    } else {
+      clock.textContent=fmt(left);
+      var done=BLOCKS.slice(0,i).reduce(function(a,x){return a+x.s;},0)+(BLOCKS[i].s-left);
+      bar.style.width=Math.min(100,(done/total)*100)+"%";
+    }
+    raf=requestAnimationFrame(tick);
+  }
+  function start(){
+    if(i>=BLOCKS.length){i=0;}
+    if(!running){
+      left=BLOCKS[i].s;
+      running=true;
+      last=0;
+      startBtn.textContent="進行中";
+      pauseBtn.disabled=false;
+      pauseBtn.textContent="暫停";
+      bell();
+      show();
+      raf=requestAnimationFrame(tick);
+    }
+  }
+  function togglePause(){
+    if(!running){
+      running=true;
+      last=0;
+      pauseBtn.textContent="暫停";
+      raf=requestAnimationFrame(tick);
+    } else {
+      running=false;
+      cancelAnimationFrame(raf);
+      pauseBtn.textContent="繼續";
+    }
+  }
+  startBtn.onclick=start;
+  pauseBtn.onclick=togglePause;
+  document.body.addEventListener("pointerdown",function(){if(ctx&&ctx.state==="suspended") ctx.resume();},{once:true});
+  show();
+  clock.textContent=fmt(total);
+  now.textContent="撳下面開始";
+  nowEn.textContent="Tap start";
+  phase.textContent="總 "+fmt(total);
+})();
+</script>
 </body>
 </html>
