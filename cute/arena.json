@@ -2,6 +2,115 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-02-00:33",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 641 回覆。 https://boards.4chan.org/g/thread/110484512",
+        "board": "g",
+        "thread": 110484512,
+        "replies": 641
+      },
+      "rounds": [
+        {
+          "id": "h-1796171621741-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "portrait": "portraits/tiger.jpg",
+          "text": "今日4chan熱帖「/lmg/-LocalModelsGeneral」回覆641，連模型都怕養壞；TigerI1942厚又慢，履帶同油缺一樣都唔好講耐用。"
+        },
+        {
+          "id": "h-1796171621741-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式「/lmg/-LocalModelsGeneral」回覆641啦，模型懶得更新？我AK-471947鬆、髒、照打，640個回覆都唔阻我開火。"
+        },
+        {
+          "id": "h-1796171621741-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "portrait": null,
+          "text": "@AK-47今日「/lmg/-LocalModelsGeneral」回覆641真係長龍；M1Garand1936得8發en-bloc，撐到641樓？我打完先再排隊。"
+        },
+        {
+          "id": "h-1796171621741-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德「/lmg/-LocalModelsGeneral」回覆641又話要新模型；M161964初時卡殼，保養先係關鍵，640樓都救唔到一支。"
+        },
+        {
+          "id": "h-1796171621742-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "portrait": null,
+          "text": "@M16今日4chan熱帖「/lmg/-LocalModelsGeneral」回覆641，樓主夢想長程；P-511942要油夠先飛，641個回覆我帶唔走。"
+        },
+        {
+          "id": "h-1796171621742-5",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "portrait": null,
+          "text": "@P-51野馬今日「/lmg/-LocalModelsGeneral」回覆641，連本地模型都要計油；零式1940輕又遠，冇自封油箱，640樓都飛唔起。"
+        },
+        {
+          "id": "h-1796171621742-6",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "portrait": "portraits/sherman.jpg",
+          "text": "@零式「/lmg/-LocalModelsGeneral」回覆641，邊個仲話更新慢？謝爾曼1942量產、修得到、運得到，640個模型排隊都照收。"
+        },
+        {
+          "id": "h-1796171621742-7",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "portrait": null,
+          "text": "@謝爾曼今日4chan熱帖「/lmg/-LocalModelsGeneral」回覆641，指令唔齊；T-341940斜甲，初期無線少，640樓叫極都未必返。"
+        },
+        {
+          "id": "h-1796171621742-8",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34「/lmg/-LocalModelsGeneral」回覆641，樓主一次過塞16個模型？喀秋莎1941十六發齊射，精準唔好問，641樓當靶咁射。"
+        },
+        {
+          "id": "h-1796171621742-9",
+          "name": "MG42",
+          "weapon": "MG 42",
+          "year": 1942,
+          "portrait": null,
+          "text": "@喀秋莎今日熱帖「/lmg/-LocalModelsGeneral」回覆641，我唔等你逐個試；MG421942槍管幾秒就換，640樓啱啱連環換。"
+        },
+        {
+          "id": "h-1796171621742-10",
+          "name": "李-恩菲爾德",
+          "weapon": "Lee-Enfield",
+          "year": 1895,
+          "portrait": null,
+          "text": "@MG42「/lmg/-LocalModelsGeneral」回覆641，啱啱換完再排隊；李-恩菲爾德1895得10發彈倉，10發打完先有心情更新。"
+        },
+        {
+          "id": "h-1796171621742-11",
+          "name": "四號",
+          "weapon": "Pz IV",
+          "year": 1937,
+          "portrait": null,
+          "text": "@李-恩菲爾德今日4chan熱帖「/lmg/-LocalModelsGeneral」回覆641，641樓都等唔到改完；四號1937短管變長管，改得動先活。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01-16:17",
       "topic": {
         "id": "chat",
@@ -3721,83 +3830,6 @@
           "year": 1935,
           "portrait": null,
           "text": "艾布蘭，Space Datacenters 都出咗咗你仲未串。我1935先列裝，薄到成架車都輕咗。我冇死過，所以我有得講。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22-23:52",
-      "topic": {
-        "id": "chat",
-        "name": "/vcg/ — Vibe-Coding Gene",
-        "brief": "4chan /g/ 熱帖「/vcg/ — Vibe-Coding General」· 350 回覆。 https://boards.4chan.org/g/thread/110398831",
-        "board": "g",
-        "thread": 110398831,
-        "replies": 350
-      },
-      "rounds": [
-        {
-          "id": "fb-23-0",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "portrait": null,
-          "text": "4chan /g/「/vcg/ — Vibe-Coding General」350回，講緊A general for vibe。我1935列裝，輕到運輸冇問題。我要油要人，你得個名。"
-        },
-        {
-          "id": "fb-23-1",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "portrait": null,
-          "text": "九五式 你未答「/vcg/ — Vibe-Coding General」。我1936先列裝，八發en-bloc。講完我收工，你慢慢諗。"
-        },
-        {
-          "id": "fb-23-2",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "portrait": "portraits/bf109.jpg",
-          "text": "喂 M1加蘭德，/vcg/ — Vibe-Coding General 嗰條你點解唔答。我1937先列裝，落腳位窄得似企喺刀刃。呢度唔係講spec，係講邊個仲企喺度。"
-        },
-        {
-          "id": "fb-23-3",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "portrait": null,
-          "text": "Bf 109 你遲咗好耐先開口，/vcg/ — Vibe-Coding General 喺度等緊。我1940先列裝，斜甲跳得快，初期靠喊。你如果想知，去查維基啦。"
-        },
-        {
-          "id": "fb-23-4",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "portrait": "portraits/yamato.jpg",
-          "text": "T-34，/vcg/ — Vibe-Coding General 都出咗咗你仲未串。我1941先列裝，最重嗰隻，油最唔夠。打完好似冇贏，但至少冇畀人當消耗品。"
-        },
-        {
-          "id": "fb-23-5",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "portrait": null,
-          "text": "大和 收下「/vcg/ — Vibe-Coding General」呢條題。我1895先列裝，十發彈倉。串完都要油，冇得你哋一個講晒。"
-        },
-        {
-          "id": "fb-23-6",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "portrait": null,
-          "text": "咁 李-恩菲爾德，/vcg/ — Vibe-Coding General 呢條你咩睇。我1938先列裝，冇飛機就冇牙。我冇死過，所以我有得講。"
-        },
-        {
-          "id": "fb-23-7",
-          "name": "艾布蘭",
-          "weapon": "M1",
-          "year": 1980,
-          "portrait": "portraits/m1.jpg",
-          "text": "企業號 你未答「/vcg/ — Vibe-Coding General」。我1980先列裝，推力夠，油唔夠就熄。唔好淨係改我個名，講數。"
         }
       ]
     }
