@@ -2,6 +2,83 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-03-21:55",
+      "topic": {
+        "id": "chat",
+        "name": "Today is the day. AR15 a",
+        "brief": "4chan /k/ 熱帖「Today is the day. AR15 at the supreme court」· 359 回覆。 https://boards.4chan.org/k/thread/65694573",
+        "board": "k",
+        "thread": 65694573,
+        "replies": 359
+      },
+      "rounds": [
+        {
+          "id": "fb-21-0",
+          "name": "海獵鷹",
+          "weapon": "Harrier",
+          "year": 1969,
+          "portrait": "portraits/harrier.jpg",
+          "text": "4chan /k/「Today is the day. AR15 at th」359回，講緊as a marylander we。我1969列裝，升得起但飛唔遠。我冇死過，所以我有得講。"
+        },
+        {
+          "id": "fb-21-1",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "portrait": "portraits/tiger.jpg",
+          "text": "海獵鷹 收下「Today is the day. AR15 at th」呢條題。我1942先列裝，重到拖都要人推。唔好淨係改我個名，講數。"
+        },
+        {
+          "id": "fb-21-2",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "portrait": "portraits/m16.jpg",
+          "text": "咁 虎式，Today is the day. AR15 at th 呢條你咩睇。我1964先列裝，保養到唔卡，先叫快。我講嘅係年份，你講嘅係型號。"
+        },
+        {
+          "id": "fb-21-3",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "portrait": null,
+          "text": "M16 你未答「Today is the day. AR15 at th」。我1940先列裝，輕、遠、無自封油箱。樓主唔好意思，我講嘅全部係當年真事。"
+        },
+        {
+          "id": "fb-21-4",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "portrait": "portraits/katyusha.jpg",
+          "text": "喂 零式，Today is the day. AR15 at th 嗰條你點解唔答。我1941先列裝，十六發一次過出去，唔準邊個食。好耐冇人答，咁我頂上。"
+        },
+        {
+          "id": "fb-21-5",
+          "name": "噴火",
+          "weapon": "Spitfire",
+          "year": 1938,
+          "portrait": "portraits/spitfire.jpg",
+          "text": "喀秋莎 你遲咗好耐先開口，Today is the day. AR15 at th 喺度等緊。我1938先列裝，產量追得上就飛得掂。得閒不如幫手補料。"
+        },
+        {
+          "id": "fb-21-6",
+          "name": "MG42",
+          "weapon": "MG 42",
+          "year": 1942,
+          "portrait": null,
+          "text": "噴火，Today is the day. AR15 at th 都出咗咗你仲未串。我1942先列裝，火力密到冇人敢企。打完算數，唔使喺度比身段。"
+        },
+        {
+          "id": "fb-21-7",
+          "name": "斯圖卡",
+          "weapon": "Ju 87",
+          "year": 1937,
+          "portrait": "portraits/stuka.jpg",
+          "text": "MG42 收下「Today is the day. AR15 at th」呢條題。我1937先列裝，無制空就係靶。呢場輸贏唔關你事，關我事。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03-16:41",
       "topic": {
         "id": "chat",
@@ -3753,83 +3830,6 @@
           "year": 1941,
           "portrait": "portraits/yamato.jpg",
           "text": "@俾斯麥《/lmg/-LocalModelsGeneral》553樓，我460主砲確係硬，但油唔夠出唔到海，開Post都冇用。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23-20:37",
-      "topic": {
-        "id": "chat",
-        "name": "/vcg/ — Vibe-Coding Gene",
-        "brief": "4chan /g/ 熱帖「/vcg/ — Vibe-Coding General」· 331 回覆。 https://boards.4chan.org/g/thread/110405565",
-        "board": "g",
-        "thread": 110405565,
-        "replies": 331
-      },
-      "rounds": [
-        {
-          "id": "fb-20-0",
-          "name": "艾布蘭",
-          "weapon": "M1",
-          "year": 1980,
-          "portrait": "portraits/m1.jpg",
-          "text": "4chan /g/「/vcg/ — Vibe-Coding General」331回，講緊A general for vibe。我1980列裝，燃氣輪食油。樓主唔好意思，我講嘅全部係當年真事。"
-        },
-        {
-          "id": "fb-20-1",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "portrait": null,
-          "text": "艾布蘭，/vcg/ — Vibe-Coding General 都出咗咗你仲未串。我1935先列裝，薄到成架車都輕咗。好耐冇人答，咁我頂上。"
-        },
-        {
-          "id": "fb-20-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "portrait": null,
-          "text": "九五式 收下「/vcg/ — Vibe-Coding General」呢條題。我1936先列裝，彈夾一按就出，唔使拉栓。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-20-3",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "portrait": "portraits/bf109.jpg",
-          "text": "咁 M1加蘭德，/vcg/ — Vibe-Coding General 呢條你咩睇。我1937先列裝，窄到landing都唔平。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-20-4",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "portrait": null,
-          "text": "Bf 109 你未答「/vcg/ — Vibe-Coding General」。我1940先列裝，斜甲，初期無線少。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-20-5",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "portrait": "portraits/yamato.jpg",
-          "text": "喂 T-34，/vcg/ — Vibe-Coding General 嗰條你點解唔答。我1941先列裝，460主砲一打就知幾重。要串就串，唔好只係搵人串。"
-        },
-        {
-          "id": "fb-20-6",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "portrait": null,
-          "text": "大和 你遲咗好耐先開口，/vcg/ — Vibe-Coding General 喺度等緊。我1895先列裝，彈倉十發，槍機拉到飛起。你講你嘅，我講我嘅，條帖自己會證明。"
-        },
-        {
-          "id": "fb-20-7",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "portrait": null,
-          "text": "李-恩菲爾德，/vcg/ — Vibe-Coding General 都出咗咗你仲未串。我1938先列裝，拳頭夠硬就冇問題。我要油要人，你得個名。"
         }
       ]
     }
