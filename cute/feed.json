@@ -38539,7 +38539,8 @@
         "layer": "land",
         "history": "施拿甫步槍屬於美軍前線步兵與騎兵單位的單發後膛步槍，主要配置給射手；1870年代起逐步由可連發步槍取代。",
         "portrait": "portraits/sharps.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2008-6d85c5af49.json"
     },
     {
       "id": "2011-也門革命",
@@ -38618,7 +38619,8 @@
         "layer": "land",
         "history": "恩菲爾德步槍是英國陸軍的制式步槍，配置於營、連級步兵單位，作為步兵分隊的基本射擊武器，隸屬陸軍地面部隊。",
         "portrait": "portraits/enfieldrifle.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2011-39fb019cd6.json"
     },
     {
       "id": "2014-伊拉克北部內戰",
