@@ -50,6 +50,7 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
     <div class="btns">
       <button class="btn" id="start">開始</button>
       <button class="btn ghost" id="pause" disabled>暫停</button>
+      <button class="btn ghost" id="nextBtn" disabled>下一項</button>
     </div>
     <p class="next" id="next"></p>
   </div>
@@ -132,10 +133,10 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
   </div>
 </div>
 <nav>
-  <a href="/yipmma/?v=mc54">今日</a>
+  <a href="/yipmma/?v=mc55">今日</a>
   <a href="/yipmma/week/?v=mc50">週期</a>
   <a href="/yipmma/weight/?v=mc52">體重</a>
-  <a class="on" href="/yipmma/homebox/?v=mc54">居家</a>
+  <a class="on" href="/yipmma/homebox/?v=mc55">居家</a>
 </nav>
 <script>
 (function(){
@@ -189,6 +190,7 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
   var nextEl=document.getElementById("next");
   var startBtn=document.getElementById("start");
   var pauseBtn=document.getElementById("pause");
+  var nextBtn=document.getElementById("nextBtn");
   function fmt(s){s=Math.max(0,Math.ceil(s));var m=Math.floor(s/60),sec=s%60;return m+":"+(sec<10?"0":"")+sec;}
   function bell(){
     try{
@@ -203,7 +205,7 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
   }
   function show(){
     var b=BLOCKS[i];
-    if(!b){clock.textContent="0:00";now.textContent="做完";nowEn.textContent="Done";phase.textContent="完";bar.style.width="100%";nextEl.textContent="";return;}
+    if(!b){clock.textContent="0:00";now.textContent="做完";nowEn.textContent="Done";phase.textContent="完";bar.style.width="100%";nextEl.textContent="";nextBtn.disabled=true;return;}
     phase.textContent=b.phase;
     now.textContent=b.label;
     nowEn.textContent=b.en;
@@ -212,6 +214,7 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
     bar.style.width=Math.min(100,(done/total)*100)+"%";
     var nx=BLOCKS[i+1];
     nextEl.textContent=nx?"下一："+nx.label:"快完";
+    nextBtn.disabled=false;
   }
   function tick(t){
     if(!running) return;
@@ -240,6 +243,7 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
       startBtn.textContent="進行中";
       pauseBtn.disabled=false;
       pauseBtn.textContent="暫停";
+      nextBtn.disabled=false;
       bell();
       show();
       raf=requestAnimationFrame(tick);
@@ -257,14 +261,32 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
       pauseBtn.textContent="繼續";
     }
   }
+  function next(){
+    if(i>=BLOCKS.length) return;
+    i++;
+    if(i>=BLOCKS.length){
+      running=false;
+      cancelAnimationFrame(raf);
+      show();
+      return;
+    }
+    left=BLOCKS[i].s;
+    bell();
+    show();
+    if(running){
+      last=0;
+    }
+  }
   startBtn.onclick=start;
   pauseBtn.onclick=togglePause;
+  nextBtn.onclick=next;
   document.body.addEventListener("pointerdown",function(){if(ctx&&ctx.state==="suspended") ctx.resume();},{once:true});
   show();
   clock.textContent=fmt(total);
   now.textContent="撳下面開始";
   nowEn.textContent="Tap start";
   phase.textContent="總 "+fmt(total);
+  nextBtn.disabled=true;
 })();
 </script>
 </body>
