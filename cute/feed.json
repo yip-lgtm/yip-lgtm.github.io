@@ -38698,7 +38698,8 @@
         "layer": "land",
         "history": "線膛砲在德國陸軍炮兵體系中屬野戰火砲，配置於炮兵連及營級支援單位，以火砲射擊支援步兵推進、陣地固守與反擊。",
         "portrait": "portraits/muzzleloader.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2020-6d2a3d2cab.json"
     },
     {
       "id": "2015-2015年也門內戰",
