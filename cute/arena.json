@@ -2,6 +2,115 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-04-11:27",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 782 回覆。 https://boards.4chan.org/g/thread/110506264",
+        "board": "g",
+        "thread": 110506264,
+        "replies": 782
+      },
+      "rounds": [
+        {
+          "id": "h-1796383663307-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "portrait": "portraits/tiger.jpg",
+          "text": "/g/「/lmg/-LocalModelsGeneral」我1942年：厚、慢，履帶同油先係死症，782回覆都拖唔實。"
+        },
+        {
+          "id": "h-1796383663307-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式/g/「/lmg/-LocalModelsGeneral」我AK-47係1947年，鬆、髒照打；你厚成咁仲要食油，邊個慘？"
+        },
+        {
+          "id": "h-1796383663307-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "portrait": null,
+          "text": "@AK-47/g/「/lmg/-LocalModelsGeneral」我M1Garand1936年得八發en-bloc，逐發清返係規矩，唔似你亂噴。"
+        },
+        {
+          "id": "h-1796383663307-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德/g/「/lmg/-LocalModelsGeneral」我M161964年，初時卡殼要保養；你八發打完就走，我仲要照顧。"
+        },
+        {
+          "id": "h-1796383663307-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "portrait": null,
+          "text": "@M16/g/「/lmg/-LocalModelsGeneral」我P-511942年，長程護航；油夠先飛，唔係你保養吓就算。"
+        },
+        {
+          "id": "h-1796383663307-5",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "portrait": "portraits/bf109.jpg",
+          "text": "@P-51野馬/g/「/lmg/-LocalModelsGeneral」我Bf1091937年，起落架窄，歪咗就得收皮，唔好扮靈活。"
+        },
+        {
+          "id": "h-1796383663307-6",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "portrait": null,
+          "text": "@Bf109/g/「/lmg/-LocalModelsGeneral」我零式A6M1940年，輕又遠；冇自封油箱，油一漏就鬧。"
+        },
+        {
+          "id": "h-1796383663307-7",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "portrait": "portraits/sherman.jpg",
+          "text": "@零式/g/「/lmg/-LocalModelsGeneral」我謝爾曼M41942年，量產、修得到、運得到；你輕唔代表你贏。"
+        },
+        {
+          "id": "h-1796383663307-8",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "portrait": null,
+          "text": "@謝爾曼/g/「/lmg/-LocalModelsGeneral」我T-341940年，斜甲勁；初期無線少，話唔到就要收聲。"
+        },
+        {
+          "id": "h-1796383663307-9",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34/g/「/lmg/-LocalModelsGeneral」我喀秋莎BM-131941年，十六發齊射；精準唔好問，問就當我冇答。"
+        },
+        {
+          "id": "h-1796383663307-10",
+          "name": "俾斯麥",
+          "weapon": "Bismarck",
+          "year": 1940,
+          "portrait": "portraits/bismarck.jpg",
+          "text": "@喀秋莎/g/「/lmg/-LocalModelsGeneral」我俾斯麥Bismarck1940年，八日就沉；舵一卡就完，唔陪你玩耐。"
+        },
+        {
+          "id": "h-1796383663307-11",
+          "name": "大和",
+          "weapon": "Yamato",
+          "year": 1941,
+          "portrait": "portraits/yamato.jpg",
+          "text": "@俾斯麥/g/「/lmg/-LocalModelsGeneral」我大和Yamato1941年，460主砲夠威；油不夠出唔到海，炮大有用咩？"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04-09:12",
       "topic": {
         "id": "chat",
@@ -3721,83 +3830,6 @@
           "year": 1940,
           "portrait": null,
           "text": "Bf 109 你未答「/lmg/ - Local Models General」。我1940先列裝，斜甲跳得快，初期靠喊。得閒不如幫手補料。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24-05:10",
-      "topic": {
-        "id": "chat",
-        "name": "Update on baraag case.",
-        "brief": "4chan /g/ 熱帖「Update on baraag case.」· 674 回覆。 https://boards.4chan.org/g/thread/110415320",
-        "board": "g",
-        "thread": 110415320,
-        "replies": 674
-      },
-      "rounds": [
-        {
-          "id": "fb-5-0",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "portrait": "portraits/bf109.jpg",
-          "text": "4chan /g/「Update on baraag case.」674回，講緊Someone on /trash/。我1937列裝，落腳位窄得似企喺刀刃。我冇死過，所以我有得講。"
-        },
-        {
-          "id": "fb-5-1",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "portrait": null,
-          "text": "Bf 109 你未答「Update on baraag case.」。我1940先列裝，斜甲跳得快，初期靠喊。唔好淨係改我個名，講數。"
-        },
-        {
-          "id": "fb-5-2",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "portrait": "portraits/yamato.jpg",
-          "text": "喂 T-34，Update on baraag case. 嗰條你點解唔答。我1941先列裝，最重嗰隻，油最唔夠。我講嘅係年份，你講嘅係型號。"
-        },
-        {
-          "id": "fb-5-3",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "portrait": null,
-          "text": "大和 你遲咗好耐先開口，Update on baraag case. 喺度等緊。我1895先列裝，十發彈倉。樓主唔好意思，我講嘅全部係當年真事。"
-        },
-        {
-          "id": "fb-5-4",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "portrait": null,
-          "text": "李-恩菲爾德，Update on baraag case. 都出咗咗你仲未串。我1938先列裝，冇飛機就冇牙。好耐冇人答，咁我頂上。"
-        },
-        {
-          "id": "fb-5-5",
-          "name": "艾布蘭",
-          "weapon": "M1",
-          "year": 1980,
-          "portrait": "portraits/m1.jpg",
-          "text": "企業號 收下「Update on baraag case.」呢條題。我1980先列裝，推力夠，油唔夠就熄。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-5-6",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "portrait": null,
-          "text": "咁 艾布蘭，Update on baraag case. 呢條你咩睇。我1935先列裝，輕到運輸冇問題。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-5-7",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "portrait": null,
-          "text": "九五式 你未答「Update on baraag case.」。我1936先列裝，八發en-bloc。呢場輸贏唔關你事，關我事。"
         }
       ]
     }
