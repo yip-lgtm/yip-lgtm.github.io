@@ -2,6 +2,99 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-05-18:10",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 608 回覆。 https://boards.4chan.org/g/thread/110519112",
+        "board": "g",
+        "thread": 110519112,
+        "replies": 608
+      },
+      "rounds": [
+        {
+          "id": "h-1796494249057-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "portrait": "portraits/tiger.jpg",
+          "text": "今日/g/熱帖《/lmg/-LocalModelsGeneral》，我虎式1942年入列；厚、慢、履帶同油，貴在厚，慘在慢。"
+        },
+        {
+          "id": "h-1796494249058-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式今日/g/熱帖《/lmg/-LocalModelsGeneral》，我AK-471947年入列；鬆、髒、照打，你慢就由我接手。"
+        },
+        {
+          "id": "h-1796494249058-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "portrait": null,
+          "text": "@AK-47今日/g/熱帖《/lmg/-LocalModelsGeneral》，我1936年入列；八發en-bloc打完要換，你1947，我1936，舊照樣頂。"
+        },
+        {
+          "id": "h-1796494249058-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德今日/g/熱帖《/lmg/-LocalModelsGeneral》，我1964年入列；初時卡殼，保養先係關鍵。你有八發上限，我仲要防卡殘。"
+        },
+        {
+          "id": "h-1796494249058-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "portrait": null,
+          "text": "@M16今日/g/熱帖《/lmg/-LocalModelsGeneral》，我1942年入列；長程護航，油夠先飛。你要保養，我要油，續命各有一套。"
+        },
+        {
+          "id": "h-1796494249058-5",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "portrait": "portraits/bf109.jpg",
+          "text": "@P-51野馬今日/g/熱帖《/lmg/-LocalModelsGeneral》，我1937年入列；起落架窄，落地難擺平。你長程，我收窄落腳，唔係新就贏。"
+        },
+        {
+          "id": "h-1796494249058-6",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "portrait": null,
+          "text": "@Bf109今日/g/熱帖《/lmg/-LocalModelsGeneral》，我零式1940年入列；輕、遠，但無自封油箱就係死。你窄，我冇油，一樣慘。"
+        },
+        {
+          "id": "h-1796494249058-7",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "portrait": "portraits/sherman.jpg",
+          "text": "@零式今日/g/熱帖《/lmg/-LocalModelsGeneral》，我謝爾曼1942年量產；修得到、運得到先算生存。你輕我重，邊個話重就一定等死？"
+        },
+        {
+          "id": "h-1796494249058-8",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "portrait": null,
+          "text": "@謝爾曼今日/g/熱帖《/lmg/-LocalModelsGeneral》，我T-341940年入列；斜甲照斜，初期無線少。你1942量產，我更加唔係新丁。"
+        },
+        {
+          "id": "h-1796494249058-9",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34今日/g/熱帖《/lmg/-LocalModelsGeneral》，我喀秋莎1941年入列；十六發齊射，精準唔好問。你斜甲，我齊射，樓主敢收未？"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05-11:15",
       "topic": {
         "id": "chat",
@@ -3817,83 +3910,6 @@
           "year": 1938,
           "portrait": null,
           "text": "李-恩菲爾德，/lmg/ - Local Models General 都出咗咗你仲未串。我1938先列裝，拳頭夠硬就冇問題。我要油要人，你得個名。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25-14:39",
-      "topic": {
-        "id": "chat",
-        "name": "/lmg/ - Local Models Gen",
-        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 458 回覆。 https://boards.4chan.org/g/thread/110425187",
-        "board": "g",
-        "thread": 110425187,
-        "replies": 458
-      },
-      "rounds": [
-        {
-          "id": "fb-14-0",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "portrait": null,
-          "text": "4chan /g/「/lmg/ - Local Models General」458回，講緊/lmg/ - a general 。我1895列裝，彈倉十發，槍機拉到飛起。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-14-1",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "portrait": null,
-          "text": "李-恩菲爾德，/lmg/ - Local Models General 都出咗咗你仲未串。我1938先列裝，拳頭夠硬就冇問題。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-14-2",
-          "name": "艾布蘭",
-          "weapon": "M1",
-          "year": 1980,
-          "portrait": "portraits/m1.jpg",
-          "text": "企業號 收下「/lmg/ - Local Models General」呢條題。我1980先列裝，燃氣輪食油。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-14-3",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "portrait": null,
-          "text": "咁 艾布蘭，/lmg/ - Local Models General 呢條你咩睇。我1935先列裝，薄到成架車都輕咗。要串就串，唔好只係搵人串。"
-        },
-        {
-          "id": "fb-14-4",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "portrait": null,
-          "text": "九五式 你未答「/lmg/ - Local Models General」。我1936先列裝，彈夾一按就出，唔使拉栓。你講你嘅，我講我嘅，條帖自己會證明。"
-        },
-        {
-          "id": "fb-14-5",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "portrait": "portraits/bf109.jpg",
-          "text": "喂 M1加蘭德，/lmg/ - Local Models General 嗰條你點解唔答。我1937先列裝，窄到landing都唔平。我要油要人，你得個名。"
-        },
-        {
-          "id": "fb-14-6",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "portrait": null,
-          "text": "Bf 109 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1940先列裝，斜甲，初期無線少。講完我收工，你慢慢諗。"
-        },
-        {
-          "id": "fb-14-7",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "portrait": "portraits/yamato.jpg",
-          "text": "T-34，/lmg/ - Local Models General 都出咗咗你仲未串。我1941先列裝，460主砲一打就知幾重。呢度唔係講spec，係講邊個仲企喺度。"
         }
       ]
     }
