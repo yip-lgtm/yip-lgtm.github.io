@@ -38566,7 +38566,8 @@
         "layer": "sea",
         "history": "鐵甲艦是英國海軍以蒸汽動力驅動、裝甲防禦的海上主力，承擔遠洋巡航、護航與封鎖，反映海軍由木帆艦向鐵甲蒸汽艦轉型。",
         "portrait": "portraits/ironclad.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2011-7a1830bd7e.json"
     },
     {
       "id": "2008-科摩羅民主行動",
@@ -38646,7 +38647,8 @@
         "layer": "land",
         "history": "別丹步槍是俄國陸軍於1866年採用的制式步槍，後來成為步兵部隊的標準武器，並由蘇聯軍隊沿用，長期與騎槍及軍刀共同配發。",
         "portrait": "portraits/berdan.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2014-3e411e8e89.json"
     },
     {
       "id": "2012-中非內戰",
@@ -38672,7 +38674,8 @@
         "layer": "land",
         "history": "雷管步槍是法軍步兵的制式步槍，主要用於線列步兵作戰，負責中遠距射擊；在十九世紀步兵體系中，它是核心的單兵武器，與部隊編制及火力運用直接相連。",
         "portrait": "portraits/percussion.jpg"
-      }
+      },
+      "dossierUrl": "dossiers/2012-dc84c8fe90.json"
     },
     {
       "id": "2020-2020年納戈爾諾-卡拉巴赫戰爭",
