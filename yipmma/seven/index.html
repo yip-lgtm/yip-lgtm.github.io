@@ -19,14 +19,34 @@ p{margin:6px 0;line-height:1.6;font-size:15px}
 nav{position:fixed;left:0;right:0;bottom:0;background:#000;border-top:1px solid #222;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:8px 0 14px;font-size:11px}
 nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
 .muted{color:#8a8a8a;font-size:13px}
+.clock{font-size:64px;text-align:center;margin:6px 0;font-variant-numeric:tabular-nums}
+.label{font-size:22px;text-align:center;margin:4px 0}
+.btns{display:flex;gap:8px;margin-top:10px}
+button{flex:1;border:0;border-radius:999px;padding:12px;font-weight:600;font:inherit;background:#fff;color:#000}
+button.ghost{background:#1a1a1a;color:#ddd;border:1px solid #2a2a2a}
+.progress{height:4px;background:#1a1a1a;border-radius:99px;overflow:hidden;margin:10px 0}
+.progress>i{display:block;height:100%;background:#fff;width:0;transition:width .2s}
 </style>
 </head>
 <body>
 <div class="wrap">
   <p class="kicker">CHAO · 7 SWORDS</p>
   <h1>超哥 7劍下天山</h1>
-  <p class="en">Seven styles. Practice one at a time. Do not invent.</p>
-  <p class="muted">跟住做，唔好自作聰明改。每次專注一個風格。</p>
+  <p class="en">Seven styles. 30 seconds each. Do not invent.</p>
+  <p class="muted">每種練 30 秒。跟住做，唔好自作聰明改。</p>
+
+  <div class="card" id="timerCard">
+    <p class="kicker" id="phase">準備</p>
+    <div class="clock" id="clock">0:30</div>
+    <div class="label" id="now">撳下面開始</div>
+    <p class="en" id="nowEn" style="text-align:center"></p>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="btns">
+      <button id="start">開始</button>
+      <button class="ghost" id="pause" disabled>暫停</button>
+      <button class="ghost" id="nextBtn" disabled>下一項</button>
+    </div>
+  </div>
 
   <div class="card">
     <p class="num">01</p>
@@ -85,14 +105,135 @@ nav a{color:#888;text-decoration:none;padding:6px}nav a.on{color:#fff}
   </div>
 
   <div class="card">
-    <p class="muted">超哥：唔好自作聰明改動作。跟住做。每日選一個風格練，唔好七個一次過。</p>
+    <p class="muted">超哥：唔好自作聰明改動作。跟住做。每種 30 秒。</p>
   </div>
 </div>
 <nav>
-  <a href="/yipmma/?v=mc56">今日</a>
+  <a href="/yipmma/?v=mc57">今日</a>
   <a href="/yipmma/week/?v=mc50">週期</a>
   <a href="/yipmma/weight/?v=mc52">體重</a>
-  <a class="on" href="/yipmma/seven/?v=mc56">7劍</a>
+  <a class="on" href="/yipmma/seven/?v=mc57">7劍</a>
 </nav>
+<script>
+(function(){
+  var STYLES=[
+    {name:"搖擺式",en:"Sway"},
+    {name:"貓貓拳",en:"Cat"},
+    {name:"跳舞式",en:"Dance"},
+    {name:"迷蹤拳",en:"Lost track"},
+    {name:"氣功拳",en:"Qi"},
+    {name:"超越泰臣",en:"Beyond Tyson"},
+    {name:"超級阿里",en:"Super Ali"}
+  ];
+  var DUR=30;
+  var i=0, left=DUR, running=false, raf=null, last=0, ctx=null;
+  var clock=document.getElementById("clock");
+  var now=document.getElementById("now");
+  var nowEn=document.getElementById("nowEn");
+  var phase=document.getElementById("phase");
+  var bar=document.getElementById("bar");
+  var startBtn=document.getElementById("start");
+  var pauseBtn=document.getElementById("pause");
+  var nextBtn=document.getElementById("nextBtn");
+  function fmt(s){s=Math.max(0,Math.ceil(s));return "0:"+(s<10?"0":"")+s;}
+  function bell(){
+    try{
+      if(!ctx) ctx=new (window.AudioContext||window.webkitAudioContext)();
+      var o=ctx.createOscillator(), g=ctx.createGain();
+      o.type="triangle"; o.frequency.value=880;
+      g.gain.setValueAtTime(0.15,ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.35);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(); o.stop(ctx.currentTime+0.4);
+    }catch(e){}
+  }
+  function show(){
+    if(i>=STYLES.length){
+      clock.textContent="0:00";
+      now.textContent="做完";
+      nowEn.textContent="Done";
+      phase.textContent="完";
+      bar.style.width="100%";
+      nextBtn.disabled=true;
+      return;
+    }
+    var s=STYLES[i];
+    phase.textContent=(i+1)+" / 7";
+    now.textContent=s.name;
+    nowEn.textContent=s.en;
+    clock.textContent=fmt(left);
+    bar.style.width=Math.min(100,((DUR-left)/DUR)*100)+"%";
+    nextBtn.disabled=false;
+  }
+  function tick(t){
+    if(!running) return;
+    if(!last) last=t;
+    var dt=(t-last)/1000; last=t;
+    left-=dt;
+    if(left<=0){
+      i++;
+      if(i>=STYLES.length){running=false; show(); return;}
+      left=DUR;
+      bell();
+      show();
+    } else {
+      clock.textContent=fmt(left);
+      bar.style.width=Math.min(100,((DUR-left)/DUR)*100)+"%";
+    }
+    raf=requestAnimationFrame(tick);
+  }
+  function start(){
+    if(i>=STYLES.length) i=0;
+    if(!running){
+      left=DUR;
+      running=true;
+      last=0;
+      startBtn.textContent="進行中";
+      pauseBtn.disabled=false;
+      pauseBtn.textContent="暫停";
+      nextBtn.disabled=false;
+      bell();
+      show();
+      raf=requestAnimationFrame(tick);
+    }
+  }
+  function togglePause(){
+    if(!running){
+      running=true;
+      last=0;
+      pauseBtn.textContent="暫停";
+      raf=requestAnimationFrame(tick);
+    } else {
+      running=false;
+      cancelAnimationFrame(raf);
+      pauseBtn.textContent="繼續";
+    }
+  }
+  function next(){
+    if(i>=STYLES.length) return;
+    i++;
+    if(i>=STYLES.length){
+      running=false;
+      cancelAnimationFrame(raf);
+      show();
+      return;
+    }
+    left=DUR;
+    bell();
+    show();
+    if(running) last=0;
+  }
+  startBtn.onclick=start;
+  pauseBtn.onclick=togglePause;
+  nextBtn.onclick=next;
+  document.body.addEventListener("pointerdown",function(){if(ctx&&ctx.state==="suspended") ctx.resume();},{once:true});
+  show();
+  clock.textContent="0:30";
+  now.textContent="撳下面開始";
+  nowEn.textContent="30s each";
+  phase.textContent="7 × 30s";
+  nextBtn.disabled=true;
+})();
+</script>
 </body>
 </html>
