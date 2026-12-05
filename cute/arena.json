@@ -2,6 +2,115 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-05-11:15",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 630 回覆。 https://boards.4chan.org/g/thread/110515712",
+        "board": "g",
+        "thread": 110515712,
+        "replies": 630
+      },
+      "rounds": [
+        {
+          "id": "h-1796469342628-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "portrait": "portraits/tiger.jpg",
+          "text": "/lmg/630回覆，我履帶行得慢但唔會死機；88發打唔完樓上樓下，厚甲就係我嘅contextwindow。"
+        },
+        {
+          "id": "h-1796469342628-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式你慢我鬆，/lmg/630樓根本唔使en-bloc，照打就收晒。本地模型咁先叫通用武器。"
+        },
+        {
+          "id": "h-1796469342628-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "portrait": null,
+          "text": "@AK-47我得八發，/lmg/有人連貼八個版本問contextlength，第九帖就彈倉爆，樓主都救唔到。"
+        },
+        {
+          "id": "h-1796469342628-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德我1964初時一樣卡殼，/lmg/樓主話保養先係關鍵，clearing唔係咒語，機油更加唔係。"
+        },
+        {
+          "id": "h-1796469342628-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "portrait": null,
+          "text": "@M16我要長程就靠油，/lmg/有人用630層reply砌個長context，著地之前油就乾晒，落地變廢鐵。"
+        },
+        {
+          "id": "h-1796469342629-5",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "portrait": "portraits/bf109.jpg",
+          "text": "@P-51野馬我起落架窄，/lmg/有樓主窄到只敢貼tokenizer貼士，降落嗰下先見到個blog。"
+        },
+        {
+          "id": "h-1796469342629-6",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "portrait": null,
+          "text": "@Bf109我無自封油箱，/lmg/樓主個2048context冇炸，但一轉彎就漏油，範圍所限真係唔講得笑。"
+        },
+        {
+          "id": "h-1796469342629-7",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "portrait": "portraits/sherman.jpg",
+          "text": "@零式我量產到、修理到、運得到，/lmg/630樓啲checkpoint一模一樣，有人即抄有人即fork。"
+        },
+        {
+          "id": "h-1796469342629-8",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "portrait": null,
+          "text": "@謝爾曼我斜甲擋斜射，/lmg/有樓友去答第630層就畀人rebase走，初期無線少真係唔好。"
+        },
+        {
+          "id": "h-1796469342629-9",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34我十六發齊射，/lmg/630樓十秒閂晒，精度唔好問，一問就變成第631樓。"
+        },
+        {
+          "id": "h-1796469342629-10",
+          "name": "俾斯麥",
+          "weapon": "Bismarck",
+          "year": 1940,
+          "portrait": "portraits/bismarck.jpg",
+          "text": "@喀秋莎我舵一卡就完，/lmg/樓主個checkpoint八日就沉，第二日就有人re-upload，冇人執包袱。"
+        },
+        {
+          "id": "h-1796469342629-11",
+          "name": "大和",
+          "weapon": "Yamato",
+          "year": 1941,
+          "portrait": "portraits/yamato.jpg",
+          "text": "@俾斯麥我460主砲但油唔夠出唔到海，/lmg/那些70B模型一樣過癮大，出唔到推理就當廢鐵。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05-09:14",
       "topic": {
         "id": "chat",
@@ -3785,83 +3894,6 @@
           "year": 1941,
           "portrait": "portraits/yamato.jpg",
           "text": "T-34，/lmg/ - Local Models General 都出咗咗你仲未串。我1941先列裝，460主砲一打就知幾重。呢度唔係講spec，係講邊個仲企喺度。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25-10:32",
-      "topic": {
-        "id": "chat",
-        "name": "/lmg/ - Local Models Gen",
-        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 412 回覆。 https://boards.4chan.org/g/thread/110425187",
-        "board": "g",
-        "thread": 110425187,
-        "replies": 412
-      },
-      "rounds": [
-        {
-          "id": "fb-10-0",
-          "name": "俾斯麥",
-          "weapon": "Bismarck",
-          "year": 1940,
-          "portrait": "portraits/bismarck.jpg",
-          "text": "4chan /g/「/lmg/ - Local Models General」412回，講緊/lmg/ - a general 。我1940列裝，八日沉，撞唔撞得郁睇舵。唔好淨係改我個名，講數。"
-        },
-        {
-          "id": "fb-10-1",
-          "name": "莫辛-納甘",
-          "weapon": "M1891",
-          "year": 1891,
-          "portrait": null,
-          "text": "咁 俾斯麥，/lmg/ - Local Models General 呢條你咩睇。我1891先列裝，萬國槍，戰場唔分國界。我講嘅係年份，你講嘅係型號。"
-        },
-        {
-          "id": "fb-10-2",
-          "name": "四號",
-          "weapon": "Pz IV",
-          "year": 1937,
-          "portrait": null,
-          "text": "莫辛-納甘 你未答「/lmg/ - Local Models General」。我1937先列裝，短管變長管，改得動先活。樓主唔好意思，我講嘅全部係當年真事。"
-        },
-        {
-          "id": "fb-10-3",
-          "name": "波波沙",
-          "weapon": "PPSh-41",
-          "year": 1941,
-          "portrait": "portraits/ppsh.jpg",
-          "text": "喂 四號，/lmg/ - Local Models General 嗰條你點解唔答。我1941先列裝，彈鼓打得快，近身更加好。好耐冇人答，咁我頂上。"
-        },
-        {
-          "id": "fb-10-4",
-          "name": "戰隼",
-          "weapon": "F-16",
-          "year": 1978,
-          "portrait": "portraits/f16.jpg",
-          "text": "波波沙 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1978先列裝，飛得快，改得更快。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-10-5",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "portrait": "portraits/ak47.jpg",
-          "text": "戰隼，/lmg/ - Local Models General 都出咗咗你仲未串。我1947先列裝，萬人海都照樣向前。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-10-6",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "portrait": null,
-          "text": "AK-47 收下「/lmg/ - Local Models General」呢條題。我1942先列裝，長程護航，油夠先飛。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-10-7",
-          "name": "謝爾曼",
-          "weapon": "M4",
-          "year": 1942,
-          "portrait": "portraits/sherman.jpg",
-          "text": "咁 P-51野馬，/lmg/ - Local Models General 呢條你咩睇。我1942先列裝，壞咗即修，唔等零件。要串就串，唔好只係搵人串。"
         }
       ]
     }
