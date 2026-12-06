@@ -36045,7 +36045,10 @@
       "added": "2026-11-12T18:52:08.431Z",
       "span": "cold",
       "source": "https://zh.wikipedia.org/wiki/战争列表",
-      "place": null,
+      "place": {
+        "lng": -22.25,
+        "lat": 65.32
+      },
       "battle": {
         "y": 1958,
         "m": 3,
