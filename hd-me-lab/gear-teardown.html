@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>齒輪比 3D</title>
 <style>
-  :root { --bg:#0f181b; --panel:#152024; --accent:#43c2cb; --text:#e3ecec; --muted:#93a4a9; }
+  :root { --bg:#152024; --panel:#1a2a30; --accent:#43c2cb; --text:#e3ecec; --muted:#93a4a9; }
   * { box-sizing: border-box; }
   html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font-family: system-ui, "Noto Sans TC", sans-serif; }
   #wrap { display:flex; flex-direction:column; height:100%; }
-  #c { flex:1; min-height:0; width:100%; display:block; }
+  #c { flex:1; min-height:240px; width:100%; display:block; }
   #bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:8px 10px; background:var(--panel); border-top:1px solid #2a3b40; font-size:13px; }
   label { display:flex; align-items:center; gap:6px; color:var(--muted); }
   input[type=range] { width:90px; accent-color:var(--accent); }
@@ -38,30 +38,30 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
 const canvas = document.getElementById('c');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-renderer.shadowMap.enabled = true;
+renderer.setClearColor(0x1a2830, 1);
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0f181b);
+scene.background = new THREE.Color(0x1a2830);
 
-const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
-camera.position.set(0, 2.8, 6.5);
+const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+camera.position.set(0, 2.4, 5.8);
 
 const controls = new OrbitControls(camera, canvas);
 controls.enableDamping = true;
-controls.target.set(0, 0.2, 0);
+controls.target.set(0, 0.15, 0);
 
-scene.add(new THREE.HemisphereLight(0x8899bb, 0x222233, 0.75));
-const key = new THREE.DirectionalLight(0xffffff, 1.1);
-key.position.set(4, 8, 6);
+scene.add(new THREE.HemisphereLight(0xaabbcc, 0x334455, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 1.4);
+key.position.set(3, 6, 5);
 scene.add(key);
-scene.add(Object.assign(new THREE.DirectionalLight(0x43c2cb, 0.3), { position: new THREE.Vector3(-5, 3, -4) }));
+scene.add(new THREE.AmbientLight(0xffffff, 0.35));
 
 function gearGeo(teeth, module = 0.08, width = 0.18) {
   const rp = (teeth * module) / 2;
   const ra = rp + module;
-  const rr = rp - 1.25 * module;
+  const rr = Math.max(0.02, rp - 1.25 * module);
   const sh = new THREE.Shape();
   for (let i = 0; i < teeth; i++) {
     const a0 = (i / teeth) * Math.PI * 2;
@@ -74,31 +74,30 @@ function gearGeo(teeth, module = 0.08, width = 0.18) {
   }
   sh.closePath();
   const hole = new THREE.Path();
-  hole.absarc(0, 0, rp*0.28, 0, Math.PI*2, true);
+  hole.absarc(0, 0, Math.min(rp*0.28, rr*0.5), 0, Math.PI*2, true);
   sh.holes.push(hole);
-  const g = new THREE.ExtrudeGeometry(sh, { depth: width, bevelEnabled: true, bevelThickness: 0.008, bevelSize: 0.006, bevelSegments: 1, curveSegments: 6 });
+  const g = new THREE.ExtrudeGeometry(sh, { depth: width, bevelEnabled: true, bevelThickness: 0.006, bevelSize: 0.004, bevelSegments: 1, curveSegments: 4 });
   g.translate(0, 0, -width/2);
   g.rotateX(Math.PI/2);
   return g;
 }
 
-const mat1 = new THREE.MeshStandardMaterial({ color: 0xd0d4dc, metalness: 0.65, roughness: 0.35 });
-const mat2 = new THREE.MeshStandardMaterial({ color: 0x43c2cb, metalness: 0.5, roughness: 0.4 });
-const shaftMat = new THREE.MeshStandardMaterial({ color: 0x4a5160, metalness: 0.7, roughness: 0.4 });
+const mat1 = new THREE.MeshStandardMaterial({ color: 0xe8eaed, metalness: 0.4, roughness: 0.45 });
+const mat2 = new THREE.MeshStandardMaterial({ color: 0x43c2cb, metalness: 0.35, roughness: 0.45 });
+const shaftMat = new THREE.MeshStandardMaterial({ color: 0x6a7580, metalness: 0.5, roughness: 0.45 });
 const g1 = new THREE.Group(), g2 = new THREE.Group();
 scene.add(g1, g2);
 
 function rebuild(z1, z2) {
   g1.clear(); g2.clear();
-  const m = 0.08;
-  const m1 = new THREE.Mesh(gearGeo(z1, m), mat1);
-  const m2 = new THREE.Mesh(gearGeo(z2, m), mat2);
-  g1.add(m1); g2.add(m2);
+  const m = 0.07;
+  g1.add(new THREE.Mesh(gearGeo(z1, m), mat1));
+  g2.add(new THREE.Mesh(gearGeo(z2, m), mat2));
   const r1 = (z1*m)/2, r2 = (z2*m)/2, gap = r1+r2;
   g1.position.x = -gap/2; g2.position.x = gap/2;
-  const s1 = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.7, 12), shaftMat);
-  const s2 = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.7, 12), shaftMat);
-  s1.position.y = 0.2; s2.position.y = 0.2;
+  const s1 = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.55, 12), shaftMat);
+  const s2 = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.55, 12), shaftMat);
+  s1.position.y = 0.15; s2.position.y = 0.15;
   g1.add(s1); g2.add(s2);
   return { gap };
 }
@@ -124,23 +123,29 @@ document.getElementById('spin').onclick = () => {
 };
 
 function resize() {
-  const w = canvas.clientWidth, h = canvas.clientHeight;
-  if (w && h) { renderer.setSize(w, h, false); camera.aspect = w/h; camera.updateProjectionMatrix(); }
+  const w = canvas.clientWidth || canvas.parentElement.clientWidth || 640;
+  const h = canvas.clientHeight || 360;
+  if (w < 2 || h < 2) return;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
 }
+window.addEventListener('resize', resize);
 new ResizeObserver(resize).observe(canvas);
-resize();
+requestAnimationFrame(resize);
 
 const clock = new THREE.Clock();
 function loop() {
   requestAnimationFrame(loop);
-  const dt = clock.getDelta();
-  if (spinning) angle += dt * 1.2;
+  if (canvas.width < 100 || canvas.height < 100) resize();
+  const dt = Math.min(clock.getDelta(), 0.05);
+  if (spinning) angle += dt * 1.1;
   const z1 = +document.getElementById('z1').value, z2 = +document.getElementById('z2').value;
   g1.rotation.y = angle;
-  g2.rotation.y = -angle * (z1/z2);
-  const target = exploded ? state.gap + 1.2 : state.gap;
-  g1.position.x = THREE.MathUtils.lerp(g1.position.x, -target/2, 0.1);
-  g2.position.x = THREE.MathUtils.lerp(g2.position.x,  target/2, 0.1);
+  g2.rotation.y = -angle * (z1 / z2);
+  const target = exploded ? state.gap + 1.1 : state.gap;
+  g1.position.x = THREE.MathUtils.lerp(g1.position.x, -target/2, 0.12);
+  g2.position.x = THREE.MathUtils.lerp(g2.position.x,  target/2, 0.12);
   controls.update();
   renderer.render(scene, camera);
 }
