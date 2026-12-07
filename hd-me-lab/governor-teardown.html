@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>調速器 · 可拆開</title>
+<style>
+  :root { --bg:#152024; --panel:#1a2a30; --accent:#43c2cb; --text:#e3ecec; --muted:#93a4a9; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font-family: system-ui, "Noto Sans TC", sans-serif; }
+  #wrap { display:flex; flex-direction:column; height:100%; }
+  #c { flex:1; min-height:240px; width:100%; display:block; }
+  #bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:8px 10px; background:var(--panel); border-top:1px solid #2a3b40; font-size:13px; }
+  label { display:flex; align-items:center; gap:6px; color:var(--muted); }
+  input[type=range] { width:100px; accent-color:var(--accent); }
+  b { color:var(--accent); font-variant-numeric: tabular-nums; }
+  button { background:var(--accent); color:#0e1618; border:none; border-radius:6px; padding:6px 10px; font-weight:600; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--text); border:1px solid #2a3b40; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c"></canvas>
+  <div id="bar">
+    <label>轉速 <input id="rpm" type="range" min="60" max="400" value="180"> <b id="rpmv">180</b></label>
+    <span>飛球角 <b id="ang">0°</b></span>
+    <span>套筒 <b id="sleeve">低</b></span>
+    <button id="explode">拆開</button>
+    <button id="spin" class="ghost">暫停</button>
+  </div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x1a2830, 1);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1a2830);
+
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+camera.position.set(2.4, 1.6, 3.2);
+
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.target.set(0, 0.6, 0);
+
+scene.add(new THREE.HemisphereLight(0xaabbcc, 0x334455, 0.85));
+const key = new THREE.DirectionalLight(0xffffff, 1.3);
+key.position.set(3, 5, 4);
+scene.add(key);
+scene.add(new THREE.AmbientLight(0xffffff, 0.3));
+
+const metal = new THREE.MeshStandardMaterial({ color: 0xc8ccd0, metalness: 0.55, roughness: 0.4 });
+const brass = new THREE.MeshStandardMaterial({ color: 0xd4a84b, metalness: 0.6, roughness: 0.35 });
+const dark = new THREE.MeshStandardMaterial({ color: 0x4a5560, metalness: 0.4, roughness: 0.5 });
+const accent = new THREE.MeshStandardMaterial({ color: 0x43c2cb, metalness: 0.4, roughness: 0.4 });
+
+const root = new THREE.Group();
+scene.add(root);
+
+const base = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.7, 0.12, 24), dark);
+base.position.y = 0.06;
+root.add(base);
+
+const column = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 1.4, 16), metal);
+column.position.y = 0.7;
+root.add(column);
+
+const topPlate = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.18, 0.06, 16), metal);
+topPlate.position.y = 1.38;
+root.add(topPlate);
+
+const sleeve = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.18, 16), accent);
+sleeve.position.y = 0.45;
+root.add(sleeve);
+
+const armL = new THREE.Group();
+const armR = new THREE.Group();
+root.add(armL, armR);
+armL.position.y = 1.15;
+armR.position.y = 1.15;
+
+const armGeo = new THREE.BoxGeometry(0.04, 0.55, 0.04);
+const ballGeo = new THREE.SphereGeometry(0.1, 16, 16);
+const linkGeo = new THREE.BoxGeometry(0.025, 0.4, 0.025);
+
+const aL = new THREE.Mesh(armGeo, metal);
+aL.position.y = -0.22;
+armL.add(aL);
+const bL = new THREE.Mesh(ballGeo, brass);
+bL.position.y = -0.5;
+armL.add(bL);
+const lL = new THREE.Mesh(linkGeo, dark);
+lL.position.set(0.02, -0.35, 0);
+armL.add(lL);
+
+const aR = new THREE.Mesh(armGeo, metal);
+aR.position.y = -0.22;
+armR.add(aR);
+const bR = new THREE.Mesh(ballGeo, brass);
+bR.position.y = -0.5;
+armR.add(bR);
+const lR = new THREE.Mesh(linkGeo, dark);
+lR.position.set(-0.02, -0.35, 0);
+armR.add(lR);
+
+let exploded = false, spinning = true, angle = 0;
+
+function updatePose(rpm) {
+  const t = (rpm - 60) / 340;
+  const fly = 0.15 + t * 0.95;
+  armL.rotation.z = fly;
+  armR.rotation.z = -fly;
+  const sleeveY = 0.38 + t * 0.42;
+  sleeve.position.y = sleeveY;
+  document.getElementById('ang').textContent = Math.round(fly * 180 / Math.PI) + '°';
+  document.getElementById('sleeve').textContent = t < 0.35 ? '低' : t < 0.7 ? '中' : '高';
+}
+
+document.getElementById('rpm').oninput = e => {
+  document.getElementById('rpmv').textContent = e.target.value;
+  updatePose(+e.target.value);
+};
+document.getElementById('explode').onclick = () => {
+  exploded = !exploded;
+  document.getElementById('explode').textContent = exploded ? '合上' : '拆開';
+};
+document.getElementById('spin').onclick = () => {
+  spinning = !spinning;
+  document.getElementById('spin').textContent = spinning ? '暫停' : '轉動';
+};
+
+function resize() {
+  const w = canvas.clientWidth || 640;
+  const h = canvas.clientHeight || 360;
+  if (w < 2 || h < 2) return;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', resize);
+new ResizeObserver(resize).observe(canvas);
+requestAnimationFrame(resize);
+
+const clock = new THREE.Clock();
+function loop() {
+  requestAnimationFrame(loop);
+  if (canvas.width < 100) resize();
+  const dt = Math.min(clock.getDelta(), 0.05);
+  if (spinning) angle += dt * (+document.getElementById('rpm').value / 60) * 2;
+  root.rotation.y = angle;
+  const spread = exploded ? 0.55 : 0;
+  armL.position.x = THREE.MathUtils.lerp(armL.position.x, -0.12 - spread, 0.1);
+  armR.position.x = THREE.MathUtils.lerp(armR.position.x,  0.12 + spread, 0.1);
+  updatePose(+document.getElementById('rpm').value);
+  controls.update();
+  renderer.render(scene, camera);
+}
+loop();
+</script>
+</body>
+</html>
