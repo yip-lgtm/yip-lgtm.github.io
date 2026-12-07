@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>輸送帶 · 可拆開</title>
+<style>
+  :root { --bg:#152024; --panel:#1a2a30; --accent:#43c2cb; --text:#e3ecec; --muted:#93a4a9; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font-family: system-ui, "Noto Sans TC", sans-serif; }
+  #wrap { display:flex; flex-direction:column; height:100%; }
+  #c { flex:1; min-height:240px; width:100%; display:block; }
+  #bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:8px 10px; background:var(--panel); border-top:1px solid #2a3b40; font-size:13px; }
+  label { display:flex; align-items:center; gap:6px; color:var(--muted); }
+  input[type=range] { width:100px; accent-color:var(--accent); }
+  b { color:var(--accent); font-variant-numeric: tabular-nums; }
+  button { background:var(--accent); color:#0e1618; border:none; border-radius:6px; padding:6px 10px; font-weight:600; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--text); border:1px solid #2a3b40; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c"></canvas>
+  <div id="bar">
+    <label>速度 <input id="spd" type="range" min="0" max="200" value="60"> <b id="spdv">60</b></label>
+    <span>貨物 <b id="boxpos">中</b></span>
+    <button id="explode">拆開</button>
+    <button id="run" class="ghost">暫停</button>
+  </div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x1a2830, 1);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1a2830);
+
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+camera.position.set(2.6, 1.6, 3.2);
+
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.target.set(0, 0.4, 0);
+
+scene.add(new THREE.HemisphereLight(0xaabbcc, 0x334455, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 1.2);
+key.position.set(3, 5, 4);
+scene.add(key);
+scene.add(new THREE.AmbientLight(0xffffff, 0.3));
+
+const metal = new THREE.MeshStandardMaterial({ color: 0xc8ccd0, metalness: 0.5, roughness: 0.4 });
+const beltMat = new THREE.MeshStandardMaterial({ color: 0x3a4a40, roughness: 0.7 });
+const boxMat = new THREE.MeshStandardMaterial({ color: 0xd4a84b, roughness: 0.5 });
+const dark = new THREE.MeshStandardMaterial({ color: 0x4a5560, metalness: 0.4, roughness: 0.5 });
+
+const root = new THREE.Group();
+scene.add(root);
+
+const frameL = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.35, 1.8), dark);
+frameL.position.set(-0.7, 0.2, 0);
+root.add(frameL);
+const frameR = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.35, 1.8), dark);
+frameR.position.set(0.7, 0.2, 0);
+root.add(frameR);
+
+const rollerL = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 1.4, 20), metal);
+rollerL.rotation.z = Math.PI / 2;
+rollerL.position.set(-1.2, 0.35, 0);
+root.add(rollerL);
+const rollerR = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 1.4, 20), metal);
+rollerR.rotation.z = Math.PI / 2;
+rollerR.position.set(1.2, 0.35, 0);
+root.add(rollerR);
+
+const belt = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.04, 1.2), beltMat);
+belt.position.y = 0.42;
+root.add(belt);
+
+const box = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.22, 0.28), boxMat);
+box.position.set(-0.6, 0.55, 0);
+root.add(box);
+
+let exploded = false, running = true, t = 0;
+
+document.getElementById('spd').oninput = e => {
+  document.getElementById('spdv').textContent = e.target.value;
+};
+document.getElementById('explode').onclick = () => {
+  exploded = !exploded;
+  document.getElementById('explode').textContent = exploded ? '合上' : '拆開';
+};
+document.getElementById('run').onclick = () => {
+  running = !running;
+  document.getElementById('run').textContent = running ? '暫停' : '運行';
+};
+
+function resize() {
+  const w = canvas.clientWidth || 640;
+  const h = canvas.clientHeight || 360;
+  if (w < 2 || h < 2) return;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', resize);
+new ResizeObserver(resize).observe(canvas);
+requestAnimationFrame(resize);
+
+const clock = new THREE.Clock();
+function loop() {
+  requestAnimationFrame(loop);
+  if (canvas.width < 100) resize();
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const spd = +document.getElementById('spd').value;
+  if (running) t += dt * (spd / 60);
+  const x = ((t % 2.4) - 1.2);
+  box.position.x = x;
+  rollerL.rotation.x = t * 4;
+  rollerR.rotation.x = t * 4;
+  document.getElementById('boxpos').textContent = x < -0.4 ? '左' : x > 0.4 ? '右' : '中';
+  const spread = exploded ? 0.4 : 0;
+  frameL.position.x = THREE.MathUtils.lerp(frameL.position.x, -0.7 - spread, 0.1);
+  frameR.position.x = THREE.MathUtils.lerp(frameR.position.x,  0.7 + spread, 0.1);
+  rollerL.position.x = THREE.MathUtils.lerp(rollerL.position.x, -1.2 - spread * 0.6, 0.1);
+  rollerR.position.x = THREE.MathUtils.lerp(rollerR.position.x,  1.2 + spread * 0.6, 0.1);
+  controls.update();
+  renderer.render(scene, camera);
+}
+loop();
+</script>
+</body>
+</html>
