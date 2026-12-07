@@ -31,6 +31,9 @@ input[type=range]{width:100%;accent-color:var(--accent);height:36px}
 .card{border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--chip)}
 .card .k{font-size:.78rem;color:var(--muted)}
 .card .v{font:600 1.15rem "IBM Plex Mono",monospace}
+.gear3d{width:100%;height:420px;border:0;border-radius:8px;background:#0f181b;display:block}
+.gear-note{margin:8px 0 0;font-size:.85rem;color:var(--muted)}
+.gear-note a{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -54,7 +57,7 @@ input[type=range]{width:100%;accent-color:var(--accent);height:36px}
   <div class="sec-no">基礎底座 · 60 min</div>
   <h2>傳統機械與經典力學</h2>
   <div class="book"><div class="title">《機械原理》孫桓</div><div class="note">機構運動學（齒輪、連桿、凸輪）</div></div>
-  <div class="book"><div class="title">《材料力學》劉鴻文</div><div class="note">單杆件拉壓剪扭彎的強度與剛度</div></div>
+  <div class="book"><div class="title">《材料力學》劉鴻文</div><div class="note">單桿件拉壓剪扭彎的強度與剛度</div></div>
   <div class="book"><div class="title">《機械設計》濮良貴</div><div class="note">標準件選型（螺栓、軸承、帶傳動）</div></div>
   <div class="book"><div class="title">《機械設計手冊》聞邦業</div><div class="note">公差、標準件、GB 查閱</div></div>
 </section>
@@ -110,13 +113,11 @@ input[type=range]{width:100%;accent-color:var(--accent);height:36px}
 </section>
 
 <section id="gear">
-  <div class="sec-no">互動</div>
+  <div class="sec-no">互動 · 3D 可拆開</div>
   <h2>齒輪比</h2>
   <div class="bench">
-    <div class="ctl"><label>z1 <output id="oz1">20</output></label><input type="range" id="iz1" min="12" max="40" value="20"></div>
-    <div class="ctl"><label>z2 <output id="oz2">40</output></label><input type="range" id="iz2" min="20" max="80" value="40"></div>
-    <div class="fig"><svg id="fg" viewBox="0 0 360 80"></svg></div>
-    <div class="cards"><div class="card"><div class="k">i</div><div class="v" id="ri"></div></div></div>
+    <iframe class="gear3d" src="gear-teardown.html" title="齒輪比 3D 模擬器"></iframe>
+    <p class="gear-note">拖曳轉視角、滾輪縮放。拆開後可以單獨看主動輪同被動輪。<a href="gear-teardown.html" target="_blank">全螢開</a></p>
   </div>
 </section>
 
@@ -139,9 +140,6 @@ ik.oninput=ix.oninput=spring;spring();
 
 function beam(){var F=+if.value,L=+il.value;of.textContent=F;ol.textContent=L;var d=F*Math.pow(L,3)/(48*200000*1e5);rd.textContent=d.toFixed(2)+' mm';var drop=Math.min(30,d*4);fb.innerHTML='<line x1="20" y1="40" x2="340" y2="40" stroke="#2a3b40"/><path d="M40 40 Q180 '+(40+drop)+' 320 40" fill="none" stroke="#43c2cb" stroke-width="3"/>';}
 if.oninput=il.oninput=beam;beam();
-
-function gear(){var z1=+iz1.value,z2=+iz2.value;oz1.textContent=z1;oz2.textContent=z2;ri.textContent=(z2/z1).toFixed(2);fg.innerHTML='<circle cx="100" cy="40" r="'+(8+z1*0.35)+'" fill="none" stroke="#43c2cb"/><circle cx="260" cy="40" r="'+(8+z2*0.22)+'" fill="none" stroke="#eb9b4c"/>';}
-iz1.oninput=iz2.oninput=gear;gear();
 
 function vib(){var r=+ir.value,z=+iz.value;or.textContent=r;oz.textContent=z;var A=1/Math.sqrt(Math.pow(1-r*r,2)+Math.pow(2*z*r,2));ra.textContent=A.toFixed(2)+'x';var pts='';for(var i=0;i<=50;i++){var rr=0.2+i*1.8/50;var aa=1/Math.sqrt(Math.pow(1-rr*rr,2)+Math.pow(2*z*rr,2));pts+=(i===0?'M':'L')+(30+i*6)+' '+(75-Math.min(aa,6)*9);}fv.innerHTML='<path d="'+pts+'" fill="none" stroke="#43c2cb" stroke-width="2"/>';}
 ir.oninput=iz.oninput=vib;vib();
