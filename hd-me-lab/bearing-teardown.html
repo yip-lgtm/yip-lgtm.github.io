@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>滾動軸承 · 可拆開</title>
+<style>
+  :root { --bg:#152024; --panel:#1a2a30; --accent:#43c2cb; --text:#e3ecec; --muted:#93a4a9; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font-family: system-ui, "Noto Sans TC", sans-serif; }
+  #wrap { display:flex; flex-direction:column; height:100%; }
+  #c { flex:1; min-height:240px; width:100%; display:block; }
+  #bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:8px 10px; background:var(--panel); border-top:1px solid #2a3b40; font-size:13px; }
+  label { display:flex; align-items:center; gap:6px; color:var(--muted); }
+  input[type=range] { width:100px; accent-color:var(--accent); }
+  b { color:var(--accent); font-variant-numeric: tabular-nums; }
+  button { background:var(--accent); color:#0e1618; border:none; border-radius:6px; padding:6px 10px; font-weight:600; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--text); border:1px solid #2a3b40; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c"></canvas>
+  <div id="bar">
+    <label>轉速 <input id="rpm" type="range" min="0" max="600" value="120"> <b id="rpmv">120</b></label>
+    <span>滾珠數 <b id="nb">8</b></span>
+    <button id="explode">拆開</button>
+    <button id="spin" class="ghost">暫停</button>
+  </div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x1a2830, 1);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1a2830);
+
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+camera.position.set(1.8, 1.2, 2.4);
+
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.target.set(0, 0.3, 0);
+
+scene.add(new THREE.HemisphereLight(0xaabbcc, 0x334455, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 1.2);
+key.position.set(3, 5, 4);
+scene.add(key);
+scene.add(new THREE.AmbientLight(0xffffff, 0.3));
+
+const metal = new THREE.MeshStandardMaterial({ color: 0xd0d4d8, metalness: 0.65, roughness: 0.3 });
+const ring = new THREE.MeshStandardMaterial({ color: 0x8a9298, metalness: 0.55, roughness: 0.4 });
+const ballMat = new THREE.MeshStandardMaterial({ color: 0xf2d27a, metalness: 0.5, roughness: 0.25 });
+const dark = new THREE.MeshStandardMaterial({ color: 0x3a4450, metalness: 0.4, roughness: 0.5 });
+
+const root = new THREE.Group();
+scene.add(root);
+
+const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 1.6, 20), dark);
+shaft.rotation.z = Math.PI / 2;
+shaft.position.y = 0.3;
+root.add(shaft);
+
+const outer = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.08, 12, 32), ring);
+outer.rotation.y = Math.PI / 2;
+outer.position.y = 0.3;
+root.add(outer);
+
+const inner = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.06, 12, 32), metal);
+inner.rotation.y = Math.PI / 2;
+inner.position.y = 0.3;
+root.add(inner);
+
+const cage = new THREE.Group();
+cage.position.y = 0.3;
+root.add(cage);
+const n = 8;
+for (let i = 0; i < n; i++) {
+  const b = new THREE.Mesh(new THREE.SphereGeometry(0.055, 14, 14), ballMat);
+  const a = (i / n) * Math.PI * 2;
+  b.position.set(0, Math.cos(a) * 0.43, Math.sin(a) * 0.43);
+  cage.add(b);
+}
+
+let exploded = false, spinning = true, ang = 0;
+
+document.getElementById('rpm').oninput = e => {
+  document.getElementById('rpmv').textContent = e.target.value;
+};
+document.getElementById('explode').onclick = () => {
+  exploded = !exploded;
+  document.getElementById('explode').textContent = exploded ? '合上' : '拆開';
+};
+document.getElementById('spin').onclick = () => {
+  spinning = !spinning;
+  document.getElementById('spin').textContent = spinning ? '暫停' : '轉動';
+};
+
+function resize() {
+  const w = canvas.clientWidth || 640;
+  const h = canvas.clientHeight || 360;
+  if (w < 2 || h < 2) return;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', resize);
+new ResizeObserver(resize).observe(canvas);
+requestAnimationFrame(resize);
+
+const clock = new THREE.Clock();
+function loop() {
+  requestAnimationFrame(loop);
+  if (canvas.width < 100) resize();
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const rpm = +document.getElementById('rpm').value;
+  if (spinning) ang += dt * (rpm / 60) * Math.PI * 2;
+  shaft.rotation.x = ang;
+  inner.rotation.z = ang * 0.5;
+  cage.rotation.x = ang * 0.3;
+  const spread = exploded ? 0.45 : 0;
+  outer.position.z = THREE.MathUtils.lerp(outer.position.z, spread, 0.1);
+  inner.position.z = THREE.MathUtils.lerp(inner.position.z, -spread * 0.4, 0.1);
+  cage.position.z = THREE.MathUtils.lerp(cage.position.z, -spread * 0.15, 0.1);
+  controls.update();
+  renderer.render(scene, camera);
+}
+loop();
+</script>
+</body>
+</html>
