@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>滾珠螺桿 · 可拆開</title>
+<style>
+  :root { --bg:#152024; --panel:#1a2a30; --accent:#43c2cb; --text:#e3ecec; --muted:#93a4a9; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font-family: system-ui, "Noto Sans TC", sans-serif; }
+  #wrap { display:flex; flex-direction:column; height:100%; }
+  #c { flex:1; min-height:240px; width:100%; display:block; }
+  #bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:8px 10px; background:var(--panel); border-top:1px solid #2a3b40; font-size:13px; }
+  label { display:flex; align-items:center; gap:6px; color:var(--muted); }
+  input[type=range] { width:110px; accent-color:var(--accent); }
+  b { color:var(--accent); font-variant-numeric: tabular-nums; }
+  button { background:var(--accent); color:#0e1618; border:none; border-radius:6px; padding:6px 10px; font-weight:600; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--text); border:1px solid #2a3b40; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c"></canvas>
+  <div id="bar">
+    <label>旋轉 <input id="turns" type="range" min="0" max="8" value="2" step="0.1"> <b id="tv">2.0</b></label>
+    <span>螺母行程 <b id="travel">0 mm</b></span>
+    <button id="explode">拆開</button>
+    <button id="spin" class="ghost">自動</button>
+  </div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x1a2830, 1);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1a2830);
+
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+camera.position.set(2.2, 1.4, 3.0);
+
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.target.set(0, 0.4, 0);
+
+scene.add(new THREE.HemisphereLight(0xaabbcc, 0x334455, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 1.2);
+key.position.set(3, 5, 4);
+scene.add(key);
+scene.add(new THREE.AmbientLight(0xffffff, 0.3));
+
+const metal = new THREE.MeshStandardMaterial({ color: 0xd0d4d8, metalness: 0.6, roughness: 0.35 });
+const nutMat = new THREE.MeshStandardMaterial({ color: 0x43c2cb, metalness: 0.4, roughness: 0.4 });
+const ballMat = new THREE.MeshStandardMaterial({ color: 0xf2d27a, metalness: 0.5, roughness: 0.3 });
+const dark = new THREE.MeshStandardMaterial({ color: 0x4a5560, metalness: 0.4, roughness: 0.5 });
+
+const root = new THREE.Group();
+scene.add(root);
+
+const supportL = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.5, 0.5), dark);
+supportL.position.set(-1.6, 0.25, 0);
+root.add(supportL);
+const supportR = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.5, 0.5), dark);
+supportR.position.set(1.6, 0.25, 0);
+root.add(supportR);
+
+const screw = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 2.8, 24), metal);
+screw.rotation.z = Math.PI / 2;
+screw.position.y = 0.35;
+root.add(screw);
+
+const groove = new THREE.Mesh(new THREE.TorusGeometry(0.14, 0.025, 8, 48), metal);
+groove.rotation.y = Math.PI / 2;
+groove.position.set(0, 0.35, 0);
+root.add(groove);
+
+const nut = new THREE.Group();
+nut.position.y = 0.35;
+root.add(nut);
+const nutBody = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.42, 24), nutMat);
+nutBody.rotation.z = Math.PI / 2;
+nut.add(nutBody);
+const flange = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.38, 0.08, 24), nutMat);
+flange.rotation.z = Math.PI / 2;
+flange.position.x = 0.18;
+nut.add(flange);
+
+for (let i = 0; i < 8; i++) {
+  const b = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 12), ballMat);
+  const a = (i / 8) * Math.PI * 2;
+  b.position.set(0, Math.cos(a) * 0.16, Math.sin(a) * 0.16);
+  nut.add(b);
+}
+
+const lead = 0.22;
+let exploded = false, auto = false, autoT = 2;
+
+function update(turns) {
+  const x = (turns - 4) * lead;
+  nut.position.x = x;
+  screw.rotation.x = turns * Math.PI * 2;
+  document.getElementById('tv').textContent = turns.toFixed(1);
+  document.getElementById('travel').textContent = Math.round(x * 1000) + ' mm';
+}
+
+document.getElementById('turns').oninput = e => {
+  auto = false;
+  update(+e.target.value);
+};
+document.getElementById('explode').onclick = () => {
+  exploded = !exploded;
+  document.getElementById('explode').textContent = exploded ? '合上' : '拆開';
+};
+document.getElementById('spin').onclick = () => {
+  auto = !auto;
+  document.getElementById('spin').textContent = auto ? '手動' : '自動';
+};
+
+function resize() {
+  const w = canvas.clientWidth || 640;
+  const h = canvas.clientHeight || 360;
+  if (w < 2 || h < 2) return;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', resize);
+new ResizeObserver(resize).observe(canvas);
+requestAnimationFrame(resize);
+
+const clock = new THREE.Clock();
+function loop() {
+  requestAnimationFrame(loop);
+  if (canvas.width < 100) resize();
+  const dt = Math.min(clock.getDelta(), 0.05);
+  if (auto) {
+    autoT += dt * 0.8;
+    if (autoT > 8) autoT = 0;
+    document.getElementById('turns').value = autoT;
+  }
+  update(+document.getElementById('turns').value);
+  const spread = exploded ? 0.35 : 0;
+  supportL.position.x = THREE.MathUtils.lerp(supportL.position.x, -1.6 - spread, 0.1);
+  supportR.position.x = THREE.MathUtils.lerp(supportR.position.x,  1.6 + spread, 0.1);
+  nut.scale.y = THREE.MathUtils.lerp(nut.scale.y, exploded ? 1.15 : 1, 0.1);
+  controls.update();
+  renderer.render(scene, camera);
+}
+loop();
+</script>
+</body>
+</html>
