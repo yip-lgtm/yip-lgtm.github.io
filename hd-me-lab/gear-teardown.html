@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>齒輪比 3D</title>
+<style>
+  :root { --bg:#0f181b; --panel:#152024; --accent:#43c2cb; --text:#e3ecec; --muted:#93a4a9; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font-family: system-ui, "Noto Sans TC", sans-serif; }
+  #wrap { display:flex; flex-direction:column; height:100%; }
+  #c { flex:1; min-height:0; width:100%; display:block; }
+  #bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:8px 10px; background:var(--panel); border-top:1px solid #2a3b40; font-size:13px; }
+  label { display:flex; align-items:center; gap:6px; color:var(--muted); }
+  input[type=range] { width:90px; accent-color:var(--accent); }
+  b { color:var(--accent); font-variant-numeric: tabular-nums; }
+  button { background:var(--accent); color:#0e1618; border:none; border-radius:6px; padding:6px 10px; font-weight:600; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--text); border:1px solid #2a3b40; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c"></canvas>
+  <div id="bar">
+    <label>z1 <input id="z1" type="range" min="12" max="40" value="20"> <b id="z1v">20</b></label>
+    <label>z2 <input id="z2" type="range" min="12" max="60" value="40"> <b id="z2v">40</b></label>
+    <span>i = <b id="i">2.00</b></span>
+    <span>n2 ≈ <b id="n2">150</b></span>
+    <button id="explode">拆開</button>
+    <button id="spin" class="ghost">暫停</button>
+  </div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0f181b);
+
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+camera.position.set(0, 2.8, 6.5);
+
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.target.set(0, 0.2, 0);
+
+scene.add(new THREE.HemisphereLight(0x8899bb, 0x222233, 0.75));
+const key = new THREE.DirectionalLight(0xffffff, 1.1);
+key.position.set(4, 8, 6);
+scene.add(key);
+scene.add(Object.assign(new THREE.DirectionalLight(0x43c2cb, 0.3), { position: new THREE.Vector3(-5, 3, -4) }));
+
+function gearGeo(teeth, module = 0.08, width = 0.18) {
+  const rp = (teeth * module) / 2;
+  const ra = rp + module;
+  const rr = rp - 1.25 * module;
+  const sh = new THREE.Shape();
+  for (let i = 0; i < teeth; i++) {
+    const a0 = (i / teeth) * Math.PI * 2;
+    const da = (Math.PI * 2) / teeth;
+    const pts = [[rr, a0+da*0.05],[rr, a0+da*0.22],[ra, a0+da*0.38],[ra, a0+da*0.62],[rr, a0+da*0.78],[rr, a0+da*0.95]];
+    pts.forEach(([r, a], k) => {
+      const x = r*Math.cos(a), y = r*Math.sin(a);
+      if (i===0 && k===0) sh.moveTo(x, y); else sh.lineTo(x, y);
+    });
+  }
+  sh.closePath();
+  const hole = new THREE.Path();
+  hole.absarc(0, 0, rp*0.28, 0, Math.PI*2, true);
+  sh.holes.push(hole);
+  const g = new THREE.ExtrudeGeometry(sh, { depth: width, bevelEnabled: true, bevelThickness: 0.008, bevelSize: 0.006, bevelSegments: 1, curveSegments: 6 });
+  g.translate(0, 0, -width/2);
+  g.rotateX(Math.PI/2);
+  return g;
+}
+
+const mat1 = new THREE.MeshStandardMaterial({ color: 0xd0d4dc, metalness: 0.65, roughness: 0.35 });
+const mat2 = new THREE.MeshStandardMaterial({ color: 0x43c2cb, metalness: 0.5, roughness: 0.4 });
+const shaftMat = new THREE.MeshStandardMaterial({ color: 0x4a5160, metalness: 0.7, roughness: 0.4 });
+const g1 = new THREE.Group(), g2 = new THREE.Group();
+scene.add(g1, g2);
+
+function rebuild(z1, z2) {
+  g1.clear(); g2.clear();
+  const m = 0.08;
+  const m1 = new THREE.Mesh(gearGeo(z1, m), mat1);
+  const m2 = new THREE.Mesh(gearGeo(z2, m), mat2);
+  g1.add(m1); g2.add(m2);
+  const r1 = (z1*m)/2, r2 = (z2*m)/2, gap = r1+r2;
+  g1.position.x = -gap/2; g2.position.x = gap/2;
+  const s1 = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.7, 12), shaftMat);
+  const s2 = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.7, 12), shaftMat);
+  s1.position.y = 0.2; s2.position.y = 0.2;
+  g1.add(s1); g2.add(s2);
+  return { gap };
+}
+let state = rebuild(20, 40);
+let exploded = false, spinning = true, angle = 0;
+
+function updateUI(z1, z2) {
+  document.getElementById('z1v').textContent = z1;
+  document.getElementById('z2v').textContent = z2;
+  const i = z2/z1;
+  document.getElementById('i').textContent = i.toFixed(2);
+  document.getElementById('n2').textContent = Math.round(300/i);
+}
+document.getElementById('z1').oninput = e => { const z1=+e.target.value, z2=+document.getElementById('z2').value; state=rebuild(z1,z2); updateUI(z1,z2); };
+document.getElementById('z2').oninput = e => { const z2=+e.target.value, z1=+document.getElementById('z1').value; state=rebuild(z1,z2); updateUI(z1,z2); };
+document.getElementById('explode').onclick = () => {
+  exploded = !exploded;
+  document.getElementById('explode').textContent = exploded ? '合上' : '拆開';
+};
+document.getElementById('spin').onclick = () => {
+  spinning = !spinning;
+  document.getElementById('spin').textContent = spinning ? '暫停' : '轉動';
+};
+
+function resize() {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  if (w && h) { renderer.setSize(w, h, false); camera.aspect = w/h; camera.updateProjectionMatrix(); }
+}
+new ResizeObserver(resize).observe(canvas);
+resize();
+
+const clock = new THREE.Clock();
+function loop() {
+  requestAnimationFrame(loop);
+  const dt = clock.getDelta();
+  if (spinning) angle += dt * 1.2;
+  const z1 = +document.getElementById('z1').value, z2 = +document.getElementById('z2').value;
+  g1.rotation.y = angle;
+  g2.rotation.y = -angle * (z1/z2);
+  const target = exploded ? state.gap + 1.2 : state.gap;
+  g1.position.x = THREE.MathUtils.lerp(g1.position.x, -target/2, 0.1);
+  g2.position.x = THREE.MathUtils.lerp(g2.position.x,  target/2, 0.1);
+  controls.update();
+  renderer.render(scene, camera);
+}
+loop();
+</script>
+</body>
+</html>
