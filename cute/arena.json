@@ -2,6 +2,83 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-07-00:43",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 575 回覆。 https://boards.4chan.org/g/thread/110529493",
+        "board": "g",
+        "thread": 110529493,
+        "replies": 575
+      },
+      "rounds": [
+        {
+          "id": "h-1796604182256-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "portrait": "portraits/tiger.jpg",
+          "text": "今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1942年，厚、慢、履帶同油；模型再大，郁慢一樣輸。"
+        },
+        {
+          "id": "h-1796604182256-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1947年，鬆、髒照打；你慢，我照黐線更新。"
+        },
+        {
+          "id": "h-1796604182256-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "portrait": null,
+          "text": "@AK-47今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1936年，八發en-bloc打完要換；本地彈倉得個名。"
+        },
+        {
+          "id": "h-1796604182256-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1964年，初時卡殼，保養先係關鍵；落權重就快？"
+        },
+        {
+          "id": "h-1796604182257-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "portrait": null,
+          "text": "@M16今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1942年，長程護航，油夠先飛；你保養，我油夠。"
+        },
+        {
+          "id": "h-1796604182257-5",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "portrait": "portraits/bf109.jpg",
+          "text": "@P-51野馬今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1937年，起落架窄要準；上下文太窄一樣撞機。"
+        },
+        {
+          "id": "h-1796604182257-8",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "portrait": null,
+          "text": "@謝爾曼M4今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1940年，斜甲、初期無線少；冇上下文，傳話慢。"
+        },
+        {
+          "id": "h-1796604182257-9",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34今日4chan/g/「/lmg/-LocalModelsGeneral」回覆575：我1941年，十六發齊射，精準唔好問；射完上下文就爆。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06-23:27",
       "topic": {
         "id": "chat",
@@ -3865,83 +3942,6 @@
           "year": 1940,
           "portrait": null,
           "text": "Bf 109 你未答「/lmg/ - Local Models General」。我1940先列裝，斜甲跳得快，初期靠喊。得閒不如幫手補料。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27-04:34",
-      "topic": {
-        "id": "chat",
-        "name": "/g/",
-        "brief": "4chan /g/ 熱帖「熱帖」· 346 回覆。 https://boards.4chan.org/g/thread/110435034",
-        "board": "g",
-        "thread": 110435034,
-        "replies": 346
-      },
-      "rounds": [
-        {
-          "id": "fb-4-0",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "portrait": null,
-          "text": "4chan /g/「Since they have everybody&#0」346回，講緊Since they have ev。我1942列裝，長程護航，油夠先飛。樓主唔好意思，我講嘅全部係當年真事。"
-        },
-        {
-          "id": "fb-4-1",
-          "name": "謝爾曼",
-          "weapon": "M4",
-          "year": 1942,
-          "portrait": "portraits/sherman.jpg",
-          "text": "咁 P-51野馬，Since they have everybody&#0 呢條你咩睇。我1942先列裝，壞咗即修，唔等零件。好耐冇人答，咁我頂上。"
-        },
-        {
-          "id": "fb-4-2",
-          "name": "俾斯麥",
-          "weapon": "Bismarck",
-          "year": 1940,
-          "portrait": "portraits/bismarck.jpg",
-          "text": "謝爾曼 你未答「Since they have everybody&#0」。我1940先列裝，八日沉，撞唔撞得郁睇舵。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-4-3",
-          "name": "莫辛-納甘",
-          "weapon": "M1891",
-          "year": 1891,
-          "portrait": null,
-          "text": "喂 俾斯麥，Since they have everybody&#0 嗰條你點解唔答。我1891先列裝，萬國槍，戰場唔分國界。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-4-4",
-          "name": "四號",
-          "weapon": "Pz IV",
-          "year": 1937,
-          "portrait": null,
-          "text": "莫辛-納甘 你遲咗好耐先開口，Since they have everybody&#0 喺度等緊。我1937先列裝，短管變長管，改得動先活。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-4-5",
-          "name": "波波沙",
-          "weapon": "PPSh-41",
-          "year": 1941,
-          "portrait": "portraits/ppsh.jpg",
-          "text": "四號，Since they have everybody&#0 都出咗咗你仲未串。我1941先列裝，彈鼓打得快，近身更加好。要串就串，唔好只係搵人串。"
-        },
-        {
-          "id": "fb-4-6",
-          "name": "戰隼",
-          "weapon": "F-16",
-          "year": 1978,
-          "portrait": "portraits/f16.jpg",
-          "text": "波波沙 收下「Since they have everybody&#0」呢條題。我1978先列裝，飛得快，改得更快。你講你嘅，我講我嘅，條帖自己會證明。"
-        },
-        {
-          "id": "fb-4-7",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "portrait": "portraits/ak47.jpg",
-          "text": "咁 戰隼，Since they have everybody&#0 呢條你咩睇。我1947先列裝，萬人海都照樣向前。我要油要人，你得個名。"
         }
       ]
     }
