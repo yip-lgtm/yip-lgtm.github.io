@@ -19,7 +19,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "001-fusil-d-infanterie-mod-le-1777.png",
-      "url": "/cute/covers/001-fusil-d-infanterie-mod-le-1777.png"
+      "url": "/cute/covers/001-fusil-d-infanterie-mod-le-1777.png",
+      "gallery_portrait_url": "/cute/portraits/feed-fusildinfanteriemodele17.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 2,
@@ -31,7 +33,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "002-pattern-1795-musket.png",
-      "url": "/cute/covers/002-pattern-1795-musket.png"
+      "url": "/cute/covers/002-pattern-1795-musket.png",
+      "gallery_portrait_url": "/cute/portraits/feed-pattern1795musket.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 3,
@@ -43,7 +47,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "003-pattern-1757-musket.png",
-      "url": "/cute/covers/003-pattern-1757-musket.png"
+      "url": "/cute/covers/003-pattern-1757-musket.png",
+      "gallery_portrait_url": "/cute/portraits/feed-pattern1757musket.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 4,
@@ -55,7 +61,9 @@
       "layer": "sea",
       "kind": "infantry",
       "filename": "004-uss-constitution.png",
-      "url": "/cute/covers/004-uss-constitution.png"
+      "url": "/cute/covers/004-uss-constitution.png",
+      "gallery_portrait_url": "/cute/portraits/feed-ussconstitution.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 5,
@@ -67,7 +75,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "005-merkava-iv.png",
-      "url": "/cute/covers/005-merkava-iv.png"
+      "url": "/cute/covers/005-merkava-iv.png",
+      "gallery_portrait_url": "/cute/portraits/merkava-iv-cover.jpg",
+      "replacement_mode": "dedicated_path_shared_source_preserved"
     },
     {
       "index": 31,
@@ -79,7 +89,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "031-vickers-303.png",
-      "url": "/cute/covers/031-vickers-303.png"
+      "url": "/cute/covers/031-vickers-303.png",
+      "gallery_portrait_url": "/cute/portraits/feed-vickers303.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 32,
@@ -91,7 +103,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "032-i-go.png",
-      "url": "/cute/covers/032-i-go.png"
+      "url": "/cute/covers/032-i-go.png",
+      "gallery_portrait_url": "/cute/portraits/feed-igo-fc5100.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 33,
@@ -103,7 +117,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "033-ft.png",
-      "url": "/cute/covers/033-ft.png"
+      "url": "/cute/covers/033-ft.png",
+      "gallery_portrait_url": "/cute/portraits/feed-ft-edd91a.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 34,
@@ -115,7 +131,9 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "034-fiat-revelli-mod-1914.png",
-      "url": "/cute/covers/034-fiat-revelli-mod-1914.png"
+      "url": "/cute/covers/034-fiat-revelli-mod-1914.png",
+      "gallery_portrait_url": "/cute/portraits/feed-fiatrevellimod1914.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     },
     {
       "index": 35,
@@ -127,7 +145,13 @@
       "layer": "land",
       "kind": "infantry",
       "filename": "035-m4.png",
-      "url": "/cute/covers/035-m4.png"
+      "url": "/cute/covers/035-m4.png",
+      "gallery_portrait_url": "/cute/portraits/feed-m4-4f474e.jpg",
+      "replacement_mode": "replaced_existing_unique_portrait"
     }
-  ]
+  ],
+  "gallery_portraits_updated": 10,
+  "replaced_unique_portraits": 9,
+  "shared_portrait_preserved": true,
+  "note": "Nine dedicated portrait files were replaced. The shared merkava.jpg was preserved; Merkava IV now points to portraits/merkava-iv-cover.jpg."
 }
