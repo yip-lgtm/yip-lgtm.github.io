@@ -1,0 +1,133 @@
+{
+  "title": "銅與碲｜鑑賞館角色封面插圖",
+  "generated_at": "2026-12-08",
+  "style": "二次元動漫輕小說封面插圖",
+  "aspect_ratio": "2:3",
+  "resolution": "1664x2496",
+  "total_gallery_models": 232,
+  "published": 10,
+  "pending": 222,
+  "generation_status": "暫停：免費方案當日圖片生成額度已達上限；重置時間 2026-12-09 08:00 UTC+08:00",
+  "items": [
+    {
+      "index": 1,
+      "id": "feed-1803-反法同盟戰爭",
+      "name": "法國陸軍1777年型步兵燒火槍",
+      "designation": "Fusil d'infanterie modèle 1777",
+      "year": 1777,
+      "nation": "fr",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "001-fusil-d-infanterie-mod-le-1777.png",
+      "url": "/cute/covers/001-fusil-d-infanterie-mod-le-1777.png"
+    },
+    {
+      "index": 2,
+      "id": "feed-1802-第二次馬拉塔戰爭",
+      "name": "一七九五年式滑膛槍",
+      "designation": "Pattern 1795 Musket",
+      "year": 1795,
+      "nation": "uk",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "002-pattern-1795-musket.png",
+      "url": "/cute/covers/002-pattern-1795-musket.png"
+    },
+    {
+      "index": 3,
+      "id": "feed-1801-橘子戰爭",
+      "name": "一七五七年式步槍",
+      "designation": "Pattern 1757 Musket",
+      "year": 1757,
+      "nation": "uk",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "003-pattern-1757-musket.png",
+      "url": "/cute/covers/003-pattern-1757-musket.png"
+    },
+    {
+      "index": 4,
+      "id": "feed-1801-第一次巴巴利戰爭",
+      "name": "憲法號巡航艦",
+      "designation": "USS Constitution",
+      "year": 1797,
+      "nation": "us",
+      "layer": "sea",
+      "kind": "infantry",
+      "filename": "004-uss-constitution.png",
+      "url": "/cute/covers/004-uss-constitution.png"
+    },
+    {
+      "index": 5,
+      "id": "feed-2023-以色列—哈馬斯戰爭",
+      "name": "梅卡瓦四型主戰坦克",
+      "designation": "Merkava IV",
+      "year": 1990,
+      "nation": "il",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "005-merkava-iv.png",
+      "url": "/cute/covers/005-merkava-iv.png"
+    },
+    {
+      "index": 31,
+      "id": "feed-1932-查科戰爭",
+      "name": "維克斯.303水冷式機槍",
+      "designation": "Vickers .303",
+      "year": 1912,
+      "nation": "uk",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "031-vickers-303.png",
+      "url": "/cute/covers/031-vickers-303.png"
+    },
+    {
+      "index": 32,
+      "id": "feed-1931-一二八事變",
+      "name": "八九式戰車",
+      "designation": "八九式 I-Go",
+      "year": 1929,
+      "nation": "jp",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "032-i-go.png",
+      "url": "/cute/covers/032-i-go.png"
+    },
+    {
+      "index": 33,
+      "id": "feed-1930-中原大戰",
+      "name": "雷諾FT輕坦克",
+      "designation": "FT",
+      "year": 1917,
+      "nation": "fr",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "033-ft.png",
+      "url": "/cute/covers/033-ft.png"
+    },
+    {
+      "index": 34,
+      "id": "feed-1915-伊孫佐戰役",
+      "name": "菲亞特·雷維利Mod.1914機",
+      "designation": "Fiat Revelli Mod. 1914",
+      "year": 1914,
+      "nation": "it",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "034-fiat-revelli-mod-1914.png",
+      "url": "/cute/covers/034-fiat-revelli-mod-1914.png"
+    },
+    {
+      "index": 35,
+      "id": "feed-1948-第一次中東戰爭",
+      "name": "M4謝爾曼",
+      "designation": "M4",
+      "year": 1942,
+      "nation": "us",
+      "layer": "land",
+      "kind": "infantry",
+      "filename": "035-m4.png",
+      "url": "/cute/covers/035-m4.png"
+    }
+  ]
+}
