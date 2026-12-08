@@ -16,6 +16,7 @@
   "name": "羅馬標槍",
   "designation": "Pilum",
   "year": -100,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "半米長的投槍，槍幹中空。捅穿盾之後就折斷，敵人只能帶著半截槍退回掩體。",

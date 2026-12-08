@@ -11,6 +11,7 @@
   "name": "雷管步槍",
   "designation": "Percussion rifle",
   "year": 1840,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "雷管步槍是法軍在十九世紀中葉採用的制式步槍，屬單兵遠程武器，負責精確射擊，並為步兵小隊提供一般火力。",

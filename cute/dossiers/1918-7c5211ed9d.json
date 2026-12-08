@@ -16,6 +16,7 @@
   "name": "莫辛-納甘M1891步槍",
   "designation": "M1891",
   "year": 1891,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "1891年已列裝的栓式步槍，一次大戰同內戰都係紅軍同白軍的底子。內戰裡決定鐵路樞紐的係機槍、野砲同裝甲列車，唔係呢支槍的改型。",

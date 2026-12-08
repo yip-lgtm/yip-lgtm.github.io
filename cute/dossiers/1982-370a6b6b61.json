@@ -16,6 +16,7 @@
   "name": "梅卡瓦主戰坦克",
   "designation": "Merkava Mark 1",
   "year": 1979,
+  "yearBasis": "service_entry",
   "nation": "il",
   "layer": "land",
   "history": "梅卡瓦主戰坦克是以色列陸軍當時的核心裝甲載具，負責正面突破與裝甲防衛，並可和步兵、裝甲車及炮兵協同，構成地面部隊的主要坦克火力。",

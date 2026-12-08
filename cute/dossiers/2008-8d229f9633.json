@@ -16,6 +16,7 @@
   "name": "主戰坦克",
   "designation": "T-72",
   "year": 1973,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-72是蘇聯陸軍的主力中型坦克，編入坦克部隊，負責正面突破、攻堅與伴隨步兵作戰，並提供直接的火力支援。",

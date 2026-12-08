@@ -16,6 +16,7 @@
   "name": "MG 08重機槍",
   "designation": "MG 08",
   "year": 1908,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "MG 08在一次大戰的西線和東線被廣泛部署，其持續的火力在防守與進攻中均發揮了重要作用。",

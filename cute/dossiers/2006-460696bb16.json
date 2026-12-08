@@ -16,6 +16,7 @@
   "name": "梅卡瓦三型主戰坦克",
   "designation": "Merkava III",
   "year": 1992,
+  "yearBasis": "service_entry",
   "nation": "il",
   "layer": "land",
   "history": "梅卡瓦三型是以色列陸軍的主戰坦克，負責裝甲正面作戰、突破與護衛，並與步兵及支援車輛協同行動。",

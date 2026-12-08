@@ -16,6 +16,7 @@
   "name": "BM-21「Grad」多管火箭炮",
   "designation": "BM-21 Grad",
   "year": 1967,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "BM-21「Grad」是蘇聯陸軍炮兵體系中的122毫米多管火箭炮，負責提供較炮兵射程更遠的火箭火力，並與自行加榴炮共同構成縱深打擊能力。",

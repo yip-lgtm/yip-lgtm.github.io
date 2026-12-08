@@ -16,6 +16,7 @@
   "name": "雷諾FT輕坦克",
   "designation": "Renault FT",
   "year": 1917,
+  "yearBasis": "service_entry",
   "nation": "pl",
   "layer": "land",
   "history": "1917年已列裝的輕坦克，波蘇戰爭期間配屬波蘭裝甲單位，用於步兵支援與短促機動。",

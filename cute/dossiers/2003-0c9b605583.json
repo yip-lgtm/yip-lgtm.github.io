@@ -16,6 +16,7 @@
   "name": "M1艾布拉姆斯",
   "designation": "M1",
   "year": 1980,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "作為美國陸軍的主戰坦克，M1自1980年起服役，具備先進的複合裝甲與120公厘滑膛炮，為師級單位的突擊與防禦主力。",

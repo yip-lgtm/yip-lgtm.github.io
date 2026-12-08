@@ -16,6 +16,7 @@
   "name": "維克斯.303水冷式機槍",
   "designation": "Vickers .303",
   "year": 1912,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "作為英國軍的標準中型機槍，維克斯.303在一次大戰與後續衝突中被廣泛使用，以其水冷式結構提供持續火力支援，成為步兵與火力支援的主力裝備。",

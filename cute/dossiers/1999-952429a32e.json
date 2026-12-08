@@ -11,6 +11,7 @@
   "name": "施拿甫步槍",
   "designation": "Sharps rifle",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "施拿甫步槍是美國陸軍在19世紀步兵體系中的制式射手步槍，主要配給精射手與守備分隊，負責中遠距離精確射擊，並非全營通用制式武器。",

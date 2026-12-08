@@ -11,6 +11,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "惠氏步槍屬美國陸軍制式武器體系中的個人步槍，採槍機閉鎖與金屬彈殼，可重複使用，並能讓步兵進行快速連續射擊。",

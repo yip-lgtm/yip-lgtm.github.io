@@ -16,6 +16,7 @@
   "name": "亞述長弓",
   "designation": "Assyrian bow",
   "year": -700,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "亞述人靠弓和鐵的組合征服兩河流域。弓兵在車上射，車兵靠弓兵開路。",

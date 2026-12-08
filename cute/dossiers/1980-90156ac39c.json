@@ -16,6 +16,7 @@
   "name": "T-72主力戰車",
   "designation": "T-72",
   "year": 1971,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-72是蘇聯於1970年代研製的主力戰車，採用125mm滑膛炮與自動裝填機，屬於第三代主力戰車，供蘇聯及多國陸軍使用。",

@@ -16,6 +16,7 @@
   "name": "希臘火",
   "designation": "Greek fire",
   "year": 670,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "配在銅管裡的燃燒劑。配方是帝國的機密，配方和船一起沉了。",

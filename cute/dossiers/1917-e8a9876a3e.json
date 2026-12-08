@@ -11,6 +11,7 @@
   "name": "鐵甲艦",
   "designation": "Ironclad",
   "year": 1862,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "鐵甲艦是英國皇家海軍的重裝甲水面艦艇類型，1862年已列裝，置於海軍主力序列，主要承擔遠海巡弋、海上封鎖與岸防支援任務，並參與艦隊作戰。",

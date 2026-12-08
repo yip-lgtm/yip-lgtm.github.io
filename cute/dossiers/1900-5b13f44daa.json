@@ -11,6 +11,7 @@
   "name": "鐵甲艦",
   "designation": "Ironclad",
   "year": 1862,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "鐵甲艦是英國皇家海軍遠洋戰鬥力量的核心裝甲艦種，負責護航、封鎖與岸轟，並為後續主力艦的海上控制提供基礎。",

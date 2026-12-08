@@ -11,6 +11,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "Winchester Model 1873是希臘軍隊早期引進的槓桿式連發步槍，1944年仍屬舊式步兵武器，與制式栓動步槍並存，並非當時最新的主力型號。",

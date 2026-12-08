@@ -16,6 +16,7 @@
   "name": "M60A1巴頓戰車",
   "designation": "M60A1",
   "year": 1971,
+  "yearBasis": "service_entry",
   "nation": "il",
   "layer": "land",
   "history": "1971年以色列自美國接收並列裝的M60A1，1973年配屬西奈與戈蘭方向的裝甲部隊，用於前線火力支援。",

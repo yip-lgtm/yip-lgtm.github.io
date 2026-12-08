@@ -11,6 +11,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "英國海軍將Torpedo boat編入近海快速反應與警戒兵力，執行巡邏、護航、追擊及對水面目標發射魚雷的任務，並接受主力部隊的指揮與支援。",

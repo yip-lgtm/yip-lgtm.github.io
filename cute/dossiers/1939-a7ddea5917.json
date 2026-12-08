@@ -16,6 +16,7 @@
   "name": "索米衝鋒槍",
   "designation": "KP/-31",
   "year": 1931,
+  "yearBasis": "service_entry",
   "nation": "fi",
   "layer": "land",
   "history": "1931年列裝後，索米衝鋒槍成為芬蘭步兵的主要近戰武器，冬季戰爭期間廣泛配屬於步兵班與滑雪兵，用於近距離火力。",

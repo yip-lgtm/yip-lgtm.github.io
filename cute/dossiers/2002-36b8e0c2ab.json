@@ -11,6 +11,7 @@
   "name": "雷管步槍",
   "designation": "Percussion rifle",
   "year": 1840,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "法國 1840 年制式雷管步槍是 19 世紀中葉法軍線列步兵的制式火器，與線列騎兵卡賓槍區分，後由 1866 年 Chassepot 刺刀步槍取代。",

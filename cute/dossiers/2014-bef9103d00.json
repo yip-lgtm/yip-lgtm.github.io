@@ -16,6 +16,7 @@
   "name": "T-72主戰坦克",
   "designation": "T-72",
   "year": 1973,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-72是蘇聯陸軍的主戰坦克，位於裝甲部隊的作戰核心，負責正面突破、反裝甲與佔領重要地形，並協同步兵作戰。",

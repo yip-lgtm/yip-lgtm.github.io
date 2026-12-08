@@ -16,6 +16,7 @@
   "name": "霹靂火砲",
   "designation": "宋制霹靂砲",
   "year": 1004,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "霹靂砲位於宋代遠程火力體系，以爆炸作用攻擊城防、人員與器材，通常配置於攻城或守城陣列，與弓弩及砲石相互配合。",

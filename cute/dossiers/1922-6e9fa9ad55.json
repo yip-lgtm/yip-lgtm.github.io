@@ -11,6 +11,7 @@
   "name": "施拿甫步槍",
   "designation": "Sharps rifle",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "施拿甫步槍在美國陸軍體系中是早期步兵制式武器，1865年列裝後供步兵單位使用，後因槍械更新退出主力，改列後備與民兵裝備。",

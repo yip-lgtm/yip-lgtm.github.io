@@ -16,6 +16,7 @@
   "name": "M3 斯圖亞特輕型坦克",
   "designation": "M3",
   "year": 1941,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "M3 Stuart為二戰期間廣泛使用的輕型坦克，具備高速機動與可靠火力，主要用於偵察、快速突破及支援步兵，是美國裝甲兵力的骨幹之一。",

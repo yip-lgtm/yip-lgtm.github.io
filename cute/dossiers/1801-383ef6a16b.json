@@ -16,6 +16,7 @@
   "name": "憲法號巡航艦",
   "designation": "USS Constitution",
   "year": 1797,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "sea",
   "history": "隸屬美國海軍，屬早期大型帆船巡航艦兵力，負責遠洋航行、商船護航與戰區封鎖，並可搭載艦載火炮執行海上作戰。",

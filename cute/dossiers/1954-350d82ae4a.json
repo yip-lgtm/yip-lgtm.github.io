@@ -16,6 +16,7 @@
   "name": "MAS-36步槍",
   "designation": "MAS-36",
   "year": 1936,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "MAS‑36是法國軍隊在二戰期間採用的標準栓式步槍，採用7.5mm口徑，於步兵班中作為主要單兵武器，提供中距離精確射擊能力。",

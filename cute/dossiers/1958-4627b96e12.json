@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍是美國陸軍早期制式的旋轉式多管機槍，配置於步兵支援與固定陣位，負責持續壓制及據點防禦；重型機槍普及後，主要轉作後方警戒。",

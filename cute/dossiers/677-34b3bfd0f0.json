@@ -16,6 +16,7 @@
   "name": "秦連弩",
   "designation": "Repeating crossbow",
   "year": -200,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "弩機把拉力存起來，一踩一發。守城的一方靠它把攻城的人壓在牆外。",

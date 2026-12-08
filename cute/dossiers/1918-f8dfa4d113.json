@@ -16,6 +16,7 @@
   "name": "毛瑟G98步槍",
   "designation": "Gewehr 98",
   "year": 1898,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "作為德國國防軍的制式步槍，Gewehr 98 在一次大戰期間被廣泛配發至步兵排，並被多國軍隊引進或仿製。",

@@ -16,6 +16,7 @@
   "name": "長槍",
   "designation": "Pike",
   "year": 1600,
+  "yearBasis": "service_entry",
   "nation": "es",
   "layer": "land",
   "history": "方陣的長矛讓火槍隊站在後面。密西西比之後，長矛和火槍一起站住了。",

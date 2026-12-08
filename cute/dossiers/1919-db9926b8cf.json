@@ -11,6 +11,7 @@
   "name": "別丹步槍",
   "designation": "Berdan rifle",
   "year": 1866,
+  "yearBasis": "service_entry",
   "nation": "ussr",
   "layer": "land",
   "history": "別丹步槍在1870年代成為俄國陸軍步兵的制式槍械，主要由步兵連配發；莫辛—納甘特步槍服役後，它仍留在後備與戰時補充體系，並見於蘇聯早期地面部隊。",

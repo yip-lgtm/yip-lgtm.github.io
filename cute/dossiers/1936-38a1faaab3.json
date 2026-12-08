@@ -16,6 +16,7 @@
   "name": "T-26輕型坦克",
   "designation": "T-26",
   "year": 1931,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "作為共和軍的主力輕型坦克，T-26在西班牙內戰中於城市防守與機動支援中提供裝甲火力。",

@@ -16,6 +16,7 @@
   "name": "秦連弩",
   "designation": "Repeating crossbow",
   "year": -200,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "秦連弩是中國古代陸軍弩類射手裝備，配置於步軍，負責連續射擊與定點火力壓制，在遠程兵器體系中用於持續支援。",

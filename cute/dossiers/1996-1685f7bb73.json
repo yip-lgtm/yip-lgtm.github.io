@@ -11,6 +11,7 @@
   "name": "恩菲爾德步槍",
   "designation": "Enfield rifle",
   "year": 1858,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "Enfield rifle屬英國陸軍步兵武器體系的制式步槍，供營、連步兵單位的步槍手使用，負責中距離射擊，並與近戰武器及輕武器分工作業。",

@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍（Gatling gun）是美國陸軍早期採用的旋轉式機槍，可配置於固定陣位或車載武器位置，在陸軍火力體系中負責持續壓制與防衛。",

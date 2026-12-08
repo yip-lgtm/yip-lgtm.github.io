@@ -16,6 +16,7 @@
   "name": "雷管步槍",
   "designation": "Percussion rifle",
   "year": 1840,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "雷管步槍屬於十九世紀步兵制式輕武器體系，作為前膛槍械用於一般射擊，並納入部隊標準配發與訓練。",

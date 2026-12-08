@@ -16,6 +16,7 @@
   "name": "火繩槍",
   "designation": "Matchlock musket",
   "year": 1520,
+  "yearBasis": "service_entry",
   "nation": "es",
   "layer": "land",
   "history": "火繩槍要點火、要瞄、要排隊。方陣把這些弱點變成了整齊的彈幕。"

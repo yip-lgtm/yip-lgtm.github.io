@@ -16,6 +16,7 @@
   "name": "59式中型坦克",
   "designation": "59式",
   "year": 1959,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "59式中型坦克是中國人民解放軍陸軍裝甲兵的第一款國產中型主戰坦克，承擔正面突擊與裝甲支援任務，是當時陸軍機械化部隊的重要骨幹。",

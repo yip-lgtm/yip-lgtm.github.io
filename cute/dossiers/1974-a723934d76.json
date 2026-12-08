@@ -16,6 +16,7 @@
   "name": "鐵甲艦",
   "designation": "Ironclad",
   "year": 1862,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "鐵甲艦是英國海軍十九世紀的主力裝甲蒸汽戰艦類型，以艦體裝甲抵禦砲火，並以舷側重砲進行遠程打擊，負責護衛與海上控制。",

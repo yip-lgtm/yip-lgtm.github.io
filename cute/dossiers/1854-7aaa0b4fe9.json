@@ -16,6 +16,7 @@
   "name": "雷管步槍",
   "designation": "Percussion rifle",
   "year": 1840,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "雷管取代火燧之後，底火在霧裡也打得響。射程變長，隊形就散了。",

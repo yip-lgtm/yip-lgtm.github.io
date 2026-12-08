@@ -16,6 +16,7 @@
   "name": "T-72主力戰車",
   "designation": "T-72",
   "year": 1973,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-72是蘇聯於1970年代研製的主力戰車，具備120毫米滑膛炮與複合裝甲，成為俄軍機械化步兵師的核心突擊力量，至今仍在多國服役。",

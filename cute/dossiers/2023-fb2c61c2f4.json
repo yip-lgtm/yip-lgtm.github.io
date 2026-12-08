@@ -16,6 +16,7 @@
   "name": "別丹步槍",
   "designation": "Berdan rifle",
   "year": 1866,
+  "yearBasis": "service_entry",
   "nation": "ussr",
   "layer": "land",
   "history": "別丹步槍是俄羅斯陸軍於1866年採用的制式步槍，主要供步兵使用，後轉為後備與教練武器，並在蘇聯時期仍保留於軍械體系。",

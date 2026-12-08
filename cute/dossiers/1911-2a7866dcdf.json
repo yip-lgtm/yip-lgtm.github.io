@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍自1860年起列入美國陸軍裝備，作為固定式重機槍部署於港口、要塞及野戰陣地，以高速連射提供遠程火力壓制。",

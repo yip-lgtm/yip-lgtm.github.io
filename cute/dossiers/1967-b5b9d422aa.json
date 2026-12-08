@@ -16,6 +16,7 @@
   "name": "卡莫夫突擊步槍",
   "designation": "AK-47",
   "year": 1949,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "AK-47是蘇聯制式突擊步槍，隸屬步兵分隊的輕武器系統，擔任班與排的自動射擊火力，位階低於通用機槍與火炮。",

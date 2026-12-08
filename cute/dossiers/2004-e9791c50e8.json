@@ -11,6 +11,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "此槍於1873年列裝美國陸軍，作為槓桿式後膛步槍配發步兵與騎兵，置於當時地面部隊的制式武器體系中，主要承擔一般步騎兵射擊任務。",

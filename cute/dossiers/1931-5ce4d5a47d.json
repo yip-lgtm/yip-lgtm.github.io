@@ -16,6 +16,7 @@
   "name": "八九式戰車",
   "designation": "八九式 I-Go",
   "year": 1929,
+  "yearBasis": "service_entry",
   "nation": "jp",
   "layer": "land",
   "history": "作為日本帝國陸軍首款大規模生產的中型戰車，於1932年的一二八事變中投入上海戰場，提供機動火力支援。",

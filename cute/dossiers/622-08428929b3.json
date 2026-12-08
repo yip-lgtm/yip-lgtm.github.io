@@ -16,6 +16,7 @@
   "name": "亞述長弓",
   "designation": "Assyrian bow",
   "year": -700,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "亞述長弓是亞述軍隊制式的步兵遠射弓，與箭矢、箭袋及盾牌配套，主要供前排步兵在接戰前拋射，也可由車上射手與城防部隊使用。",

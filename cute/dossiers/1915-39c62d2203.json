@@ -16,6 +16,7 @@
   "name": "菲亞特·瑞維利重機槍",
   "designation": "Mod. 1914",
   "year": 1914,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "作為義大利第一款制式氣冷重機槍，與步兵連協同作戰，主要配備於前線火力點，提供持續壓制火力。",

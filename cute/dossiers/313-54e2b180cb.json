@@ -16,6 +16,7 @@
   "name": "斯巴達長矛",
   "designation": "Dory",
   "year": -800,
+  "yearBasis": "service_entry",
   "nation": "gr",
   "layer": "land",
   "history": "兩米長的木槍，槍尾帶銅套。方陣裡它比劍更早決定誰站住了。",

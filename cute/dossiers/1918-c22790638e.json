@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍是美國陸軍早期制式速射武器，1860年列裝，常置於固定陣位、要塞或車載平台，負責對遠距離目標提供持續火力支援。",

@@ -16,6 +16,7 @@
   "name": "T-34坦克",
   "designation": "T-34",
   "year": 1940,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-34是蘇聯在二戰中期部署的主力中型坦克，以傾斜裝甲與76公厘炮提升生存性與火力，成為蘇軍突破防線的骨幹。",

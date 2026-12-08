@@ -11,6 +11,7 @@
   "name": "鐵甲艦",
   "designation": "Ironclad",
   "year": 1862,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "鐵甲艦是英國皇家海軍早期裝甲蒸汽主力艦，配置於遠洋艦隊，擔任旗艦並執行巡邏、護航及海外駐防，屬當時海軍水面兵力的核心。",

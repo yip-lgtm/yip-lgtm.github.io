@@ -11,6 +11,7 @@
   "name": "別丹步槍",
   "designation": "Berdan rifle",
   "year": 1866,
+  "yearBasis": "service_entry",
   "nation": "ussr",
   "layer": "land",
   "history": "別丹步槍是蘇軍承接的制式步槍體系，主要置於步兵班組，提供步兵的通用射擊能力，並非裝甲、航空或海軍裝備。",

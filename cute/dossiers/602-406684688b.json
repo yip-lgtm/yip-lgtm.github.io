@@ -16,6 +16,7 @@
   "name": "希臘重步兵",
   "designation": "Hoplite",
   "year": -500,
+  "yearBasis": "service_entry",
   "nation": "gr",
   "layer": "land",
   "history": "方陣的重心不是個人，是互相遮蔽。盾牌接在一起時，一支軍隊的正面比一個人結實。",

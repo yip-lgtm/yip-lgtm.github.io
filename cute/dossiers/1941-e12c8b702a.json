@@ -16,6 +16,7 @@
   "name": "T-34/76坦克",
   "designation": "T-34/76",
   "year": 1939,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "1939年列裝蘇聯紅軍，1941年廣泛配屬於東歐機械化師團。",

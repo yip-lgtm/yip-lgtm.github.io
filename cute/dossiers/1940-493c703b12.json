@@ -15,6 +15,7 @@
     "nation": "fr",
     "layer": "land",
     "year": 1917,
+    "yearBasis": "service_entry",
     "history": "一戰量產輕戰車。可旋轉砲塔成為後來戰車的基本語法，而不是移動碉堡。",
     "portrait": "portraits/ft.jpg"
   },

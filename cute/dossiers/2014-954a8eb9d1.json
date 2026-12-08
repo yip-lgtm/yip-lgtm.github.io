@@ -16,6 +16,7 @@
   "name": "蒸汽鐵甲艦",
   "designation": "Steam ironclad",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "蒸汽鐵甲艦是英國皇家海軍早期裝甲主力艦的海上作戰類別，兼具蒸汽自航、裝甲防護與艦載火炮，負責遠洋巡航、封鎖及岸轟，並構成當時海軍編隊的重裝核心。",

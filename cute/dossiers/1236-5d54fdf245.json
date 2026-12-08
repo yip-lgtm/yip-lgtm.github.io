@@ -16,6 +16,7 @@
   "name": "配重投石車",
   "designation": "Trebuchet",
   "year": 1100,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "配重投石車屬於攻城體系中的遠程拋射兵器，通常部署於圍城陣線或防線後方，以石彈打擊城牆、塔樓及集結部隊，支援地面部隊推進。",

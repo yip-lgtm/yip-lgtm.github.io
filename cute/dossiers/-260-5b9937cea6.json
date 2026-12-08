@@ -16,6 +16,7 @@
   "name": "科林斯青銅盔",
   "designation": "Corinthian helmet",
   "year": -650,
+  "yearBasis": "service_entry",
   "nation": "gr",
   "layer": "land",
   "history": "全正面開眼的青銅盔。看得見的代價是：戴它的人只能靠隊形活。"

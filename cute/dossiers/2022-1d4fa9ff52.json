@@ -16,6 +16,7 @@
   "name": "主戰坦克",
   "designation": "T-72B",
   "year": 1985,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-72B是俄羅斯地面部隊的主戰坦克，位於裝甲作戰核心，負責突破防線、護送步兵及提供機動火力，並與自走榴彈砲協同作戰。",

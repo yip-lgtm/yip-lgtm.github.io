@@ -15,6 +15,7 @@
     "nation": "us",
     "layer": "land",
     "year": 1911,
+    "yearBasis": "service_entry",
     "history": "0.45 口徑半自動手槍。一戰到越戰都在美軍副武器名冊上。",
     "portrait": "portraits/m1911.jpg"
   },

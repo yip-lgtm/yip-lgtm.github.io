@@ -16,6 +16,7 @@
   "name": "李-恩菲爾德 Mk III 步槍",
   "designation": "No. 1 Mk III",
   "year": 1907,
+  "yearBasis": "service_entry",
   "nation": "gb",
   "layer": "land",
   "history": "該步槍是英國在第一次世界大戰中的主力栓式步槍，於愛爾蘭獨立戰爭期間被英軍與愛爾蘭武裝廣泛使用。",

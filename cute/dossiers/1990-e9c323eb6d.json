@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲在一八五〇年前後的德國諸邦軍隊中，編入陸軍野戰砲兵，作為步兵營的直射支援火力，亦隸屬旅級指揮，參與野外會戰與攻城。",

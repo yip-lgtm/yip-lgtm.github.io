@@ -11,6 +11,7 @@
   "name": "蒸汽鐵甲艦",
   "designation": "Steam ironclad",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "蒸汽鐵甲艦是英國海軍在1860年代確立的裝甲主力艦類型，以蒸汽輪機替代風帆、鐵甲包覆舷側並保留側向炮位，代表由風帆重炮艦向現代主力艦過渡的階段。",

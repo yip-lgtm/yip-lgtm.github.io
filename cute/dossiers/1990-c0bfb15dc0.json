@@ -16,6 +16,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "惠氏步槍是美國早期陸軍採用的制式後膛步槍，以槓桿式重複射擊機構與單排彈倉供彈，主要配給步兵執行一般遠射任務，在栓動步槍普及後逐步退居次要地位。",

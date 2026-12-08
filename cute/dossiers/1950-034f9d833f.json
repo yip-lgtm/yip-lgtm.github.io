@@ -16,6 +16,7 @@
   "name": "M26潘興坦克",
   "designation": "M26",
   "year": 1944,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "1944年列裝的美軍重型坦克，韓戰期間配屬地面部隊，用於近距火力支援與對抗對方中型坦克。",

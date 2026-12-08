@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲屬於十九世紀野戰炮兵體系，作為配屬步兵部隊的野戰火炮，主要用於對既定目標直接射擊，並提供反擊動員所需的火力。",

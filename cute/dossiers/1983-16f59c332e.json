@@ -11,6 +11,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "惠氏步槍是1873年推出的單發後膛步槍，長期充當美國陸軍與多國軍隊的制式步槍，屬早期槍械體系的代表型號，後續仍被各類邊疆與殖民地部隊沿用。",

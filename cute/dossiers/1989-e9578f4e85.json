@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍是美國陸軍早期制式連發重武器，由炮手操縱多管旋轉機構；重量與人工供彈限制使其主要置於固定陣位，負責據點火力壓制。",

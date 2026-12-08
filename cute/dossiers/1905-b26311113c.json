@@ -11,6 +11,7 @@
   "name": "施拿甫步槍",
   "designation": "Sharps rifle",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "施拿甫步槍是美國陸軍於南北戰爭末期列裝的制式後膛單發步槍，主要供步兵射擊，並曾供遠程射手採用；隨栓動步槍普及，逐漸退居替補地位。",

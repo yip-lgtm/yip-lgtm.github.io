@@ -16,6 +16,7 @@
   "name": "M4A1雪曼坦克",
   "designation": "M4A1",
   "year": 1942,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "M4A1雪曼坦克是二戰期間美國主力中型坦克，後來退役或轉讓至盟友，1965年巴基斯坦軍隊在印巴戰爭中將其作為裝甲突擊骨幹使用。",

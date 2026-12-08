@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲（Muzzle-loading field gun）屬於野戰砲兵與步兵支援火砲，採前裝式設計，以火藥推動彈丸攻擊地面目標。它是十九世紀野戰砲兵體系中的常見重火力裝備，並非本世紀才出現的型號。",

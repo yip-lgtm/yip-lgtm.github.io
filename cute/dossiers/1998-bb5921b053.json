@@ -16,6 +16,7 @@
   "name": "T-55主力戰車",
   "designation": "T-55",
   "year": 1958,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-55是蘇聯第二代中型戰車，設計用于提供可靠的火力與裝甲支援，于冷戰期間大量裝備蘇聯及受援國家，成爲地面部隊的主力裝甲平台。",

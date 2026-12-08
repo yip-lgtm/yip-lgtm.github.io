@@ -11,6 +11,7 @@
   "name": "別丹步槍",
   "designation": "Berdan rifle",
   "year": 1866,
+  "yearBasis": "service_entry",
   "nation": "ussr",
   "layer": "land",
   "history": "別丹步槍於一八六六年成為俄軍制式步槍，配發步兵連，負責一般步兵射擊；其後雖逐步被新式步槍取代，仍退居俄軍後備與防衛裝備之列。",

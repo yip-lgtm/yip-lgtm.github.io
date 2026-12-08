@@ -16,6 +16,7 @@
   "name": "婆塞德後膛砲",
   "designation": "Breech-loading cannon",
   "year": 1870,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "婆塞德後膛砲是德國陸軍野戰砲兵體系中的後膛火砲，負責提供曲射火力，支援步兵進攻與封鎖敵方陣地，並與其他砲兵單位協同作業。",

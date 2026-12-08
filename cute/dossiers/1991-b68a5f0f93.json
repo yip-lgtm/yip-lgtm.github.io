@@ -11,6 +11,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "惠氏步槍屬於地面力量中的早期步槍類，配置於基層步兵分隊，負責一般射擊與警戒任務；在索馬里衝突相關武裝中，其定位是個人及小隊層級的基礎槍械。",

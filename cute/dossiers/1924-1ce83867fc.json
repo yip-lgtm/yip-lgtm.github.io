@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲在德軍陸軍體系中屬野戰砲兵裝備，負責對地面目標提供直射火力支援，並納入步兵協同作戰的火力編組，層級為陸上軍用。",

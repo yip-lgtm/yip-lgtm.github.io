@@ -16,6 +16,7 @@
   "name": "梅塞施密特Bf 109戰鬥機",
   "designation": "Bf 109",
   "year": 1937,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "air",
   "history": "做為納粹德國空軍的主力單座戰鬥機，Bf 109在歐洲戰場上肩負制空任務，與盟軍戰機交戰。",

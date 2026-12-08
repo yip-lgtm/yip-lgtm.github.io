@@ -16,6 +16,7 @@
   "name": "M1888步槍",
   "designation": "M1888",
   "year": 1888,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "德國1888年研製的栓式步槍，清末引進，廣泛配用於中國內戰。",

@@ -16,6 +16,7 @@
   "name": "配重投石車",
   "designation": "Trebuchet",
   "year": 1100,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "長臂配重把石頭甩過城牆。工程比攻城武器更早決定勝負。",

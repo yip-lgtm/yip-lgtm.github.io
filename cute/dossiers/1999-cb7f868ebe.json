@@ -16,6 +16,7 @@
   "name": "BMP-2步兵戰鬥車",
   "designation": "BMP-2",
   "year": 1985,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "蘇聯陸軍機械化步兵的核心裝甲載具，負責伴隨坦克輸送兵員，並以機炮提供伴隨步兵火力支援。",

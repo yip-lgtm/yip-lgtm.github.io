@@ -16,6 +16,7 @@
   "name": "M4謝爾曼",
   "designation": "M4",
   "year": 1942,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "M4謝爾曼是二戰期間美國大量生產的中型坦克，以火力與機動性兼備著稱，成為盟軍裝甲兵力的骨幹。",

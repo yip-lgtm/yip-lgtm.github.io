@@ -16,6 +16,7 @@
   "name": "M4卡賓槍",
   "designation": "M4",
   "year": 1994,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "1994年定型，2001年部署至阿富汗山區，取代M16。",

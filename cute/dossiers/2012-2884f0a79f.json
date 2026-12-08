@@ -16,6 +16,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "惠氏步槍是美國陸軍早期採用的槍機拉桿步槍，由騎兵與步兵單位使用，亦是美國外銷槍械的重要型號，長期見於多國軍警及武裝團體。",

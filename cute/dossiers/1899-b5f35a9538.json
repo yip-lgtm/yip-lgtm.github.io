@@ -16,6 +16,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "六根管子用人力轉動。它的後坐力分散在六次上，所以能壓住一個師。",

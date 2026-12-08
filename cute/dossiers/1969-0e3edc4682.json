@@ -16,6 +16,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "英國海軍把Torpedo boat納入近海與沿岸作戰體系，以高速、淺吃水和魚雷武器執行巡邏、追擊、警戒及封鎖任務，是海防力量中重要的高速海上反應單位。",

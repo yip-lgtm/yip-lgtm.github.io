@@ -11,6 +11,7 @@
   "name": "維京長斧",
   "designation": "Dane axe",
   "year": 1050,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "刃很長，斧面窄。北歐的船隊帶著它，也帶著它上岸。",

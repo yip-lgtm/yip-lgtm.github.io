@@ -16,6 +16,7 @@
   "name": "投石機",
   "designation": "Onager",
   "year": -250,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "把絞盤的勢能換成一塊石頭。攻城從此有了可以計算的破壞力。"

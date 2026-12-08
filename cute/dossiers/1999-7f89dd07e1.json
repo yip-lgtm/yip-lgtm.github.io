@@ -16,6 +16,7 @@
   "name": "F-16戰鬥機",
   "designation": "F-16A",
   "year": 1978,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "air",
   "history": "1978年已列裝的美軍戰鬥機，科索沃戰爭期間配屬北約空中部隊，用於制空與對地打擊。",

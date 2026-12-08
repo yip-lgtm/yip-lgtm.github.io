@@ -11,6 +11,7 @@
   "name": "別丹步槍",
   "designation": "Berdan rifle",
   "year": 1866,
+  "yearBasis": "service_entry",
   "nation": "ussr",
   "layer": "land",
   "history": "別丹步槍是蘇聯陸軍早期採用的栓動式制式步槍，主要配發給步兵分隊，作為營連層級地面作戰中的直線射擊武器。",

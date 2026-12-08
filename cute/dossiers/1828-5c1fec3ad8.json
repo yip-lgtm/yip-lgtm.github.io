@@ -16,6 +16,7 @@
   "name": "輪發手槍",
   "designation": "Wheellock pistol",
   "year": 1500,
+  "yearBasis": "service_entry",
   "nation": "es",
   "layer": "land",
   "history": "最早的後膛手槍。機械太貴，只給火槍隊的軍官與近衛。",

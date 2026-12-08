@@ -11,6 +11,7 @@
   "name": "蒸汽鐵甲艦",
   "designation": "Steam ironclad",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "Steam ironclad於1865年服役於英國皇家海軍，定位為蒸汽動力鐵甲戰艦，負責遠洋兵力投射、護航與海上作戰。",

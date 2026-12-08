@@ -16,6 +16,7 @@
   "name": "十字弩",
   "designation": "Crossbow",
   "year": 1100,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "弩把射速交給了機械，代價是裝填慢。城牆上它比長弓可靠，野戰裡它比長弓脆弱。",

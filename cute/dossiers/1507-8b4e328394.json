@@ -16,6 +16,7 @@
   "name": "蒙斯梅格攻城臼炮",
   "designation": "Mons Meg",
   "year": 1449,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "蒙斯梅格屬於英格蘭王國的重型攻城臼炮，歸入王室攻城砲兵，部署於圍城陣地，主要任務是攻擊城牆及堡壘。",

@@ -16,6 +16,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "魚雷艇在英國皇家海軍體系中屬輕型近海快速襲擊艦艇，負責前沿偵察、追擊敵艦與巡邏高危海域，並可掩護登陸或協助主力艦隊作戰。",

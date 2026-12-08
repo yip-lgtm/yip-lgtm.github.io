@@ -16,6 +16,7 @@
   "name": "59式中型坦克",
   "designation": "Type 59",
   "year": 1959,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "中國人民解放軍機械化步兵師與裝甲師的主力中型坦克，承擔機動作戰、火力支援及反裝甲任務，並作為友好國家裝甲部隊的制式裝備。",

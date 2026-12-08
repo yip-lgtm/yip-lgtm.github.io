@@ -206,6 +206,7 @@ function buildThread(war, seed) {
       name: w.name,
       weapon: w.designation,
       year: w.year,
+      yearBasis: "service_entry",
       portrait: w.portrait ?? null,
       text: `${text}${closer}`,
     };

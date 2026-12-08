@@ -11,6 +11,7 @@
   "name": "婆塞德後膛砲",
   "designation": "Breech-loading cannon",
   "year": 1870,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "婆塞德後膛砲是德國在十九世紀後期火砲體系中由前裝轉向後膛射擊的代表，屬野戰與堡壘砲兵使用的陸軍重裝備，並成為後續火炮設計的重要基礎。",

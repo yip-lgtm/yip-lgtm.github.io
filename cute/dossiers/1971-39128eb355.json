@@ -16,6 +16,7 @@
   "name": "F-86F佩刀式戰鬥機",
   "designation": "F-86F",
   "year": 1949,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "air",
   "history": "F-86F是美國空軍早期單座後掠翼噴氣戰鬥機，憑高速性能與俯衝能力擔任制空、攔截及對地支援，主要編入空軍戰鬥機聯隊。",

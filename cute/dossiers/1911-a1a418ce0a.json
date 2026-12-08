@@ -11,6 +11,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "魚雷艇編入英國皇家海軍水面艦隊，定位為近海快速反艦與巡邏力，以輕型水面艦艇承擔突擊任務，隸屬沿岸防衛與艦隊支援體系。",

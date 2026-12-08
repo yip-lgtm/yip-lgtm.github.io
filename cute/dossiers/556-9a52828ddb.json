@@ -16,6 +16,7 @@
   "name": "埃及月牙劍",
   "designation": "Khopesh",
   "year": -1500,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "外彎的單刃劍，砍下去不用拔。它比直劍更早出現在埃及人的手上。"

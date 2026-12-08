@@ -229,6 +229,7 @@ await pool(wars, WORKERS, async ({ war, repeat }, slot = 0) => {
         name: kitName,
         designation: kitDesignation,
         year: kitYearFinal,
+        yearBasis: "service_entry",
         nation: nationFinal,
         layer: layerFinal,
         history: (history || libraryKit?.history || "").slice(0, 120),

@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "Gatling gun是十九世紀多管旋轉式機槍的先驅設計，早期主要作為固定式地面或岸防武器，置於軍隊火力體系的支援位置，以連續射擊提供壓制並支援防禦。",

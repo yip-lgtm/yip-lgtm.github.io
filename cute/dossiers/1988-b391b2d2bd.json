@@ -16,6 +16,7 @@
   "name": "殲八II戰鬥機",
   "designation": "J-8 II",
   "year": 1980,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "air",
   "history": "J-8 II是中國人民解放軍空軍的單座全天候截擊機，編入航空兵師下屬殲擊機團，主要執行高空高速攔截、警戒與制空任務。",

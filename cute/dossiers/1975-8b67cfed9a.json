@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍屬美國陸軍的旋轉式地面火器，配置於部隊與陣地火力支援，透過多管同時發射提供持續性火力。",

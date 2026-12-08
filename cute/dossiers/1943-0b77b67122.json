@@ -13,6 +13,7 @@
     "name": "T-34-85",
     "designation": "T-34-85",
     "year": 1944,
+    "yearBasis": "service_entry",
     "nation": "ussr",
     "layer": "land",
     "history": "85 公厘砲改善對虎式與豹式的劣勢。斜面裝甲與可量產性，比任何單車決鬥更決定東線。",

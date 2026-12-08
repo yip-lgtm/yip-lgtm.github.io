@@ -18,6 +18,7 @@
     "nation": "us",
     "layer": "air",
     "year": 1949,
+    "yearBasis": "service_entry",
     "history": "北美的後掠翼噴射機。交換比常被講成神話，雷達瞄準和飛行員經驗是可以核對的部分。",
     "portrait": "portraits/f86.jpg"
   },

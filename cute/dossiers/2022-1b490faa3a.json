@@ -13,6 +13,7 @@
     "name": "T-72",
     "designation": "T-72",
     "year": 1973,
+    "yearBasis": "service_entry",
     "nation": "ussr",
     "layer": "land",
     "history": "大量生產的主戰戰車。自動裝彈機省下一個人，也讓車體內的彈藥成為被擊穿後的風險。",

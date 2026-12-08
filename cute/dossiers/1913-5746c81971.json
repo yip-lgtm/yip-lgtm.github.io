@@ -16,6 +16,7 @@
   "name": "別丹步槍",
   "designation": "Berdan rifle",
   "year": 1866,
+  "yearBasis": "service_entry",
   "nation": "ussr",
   "layer": "land",
   "history": "別丹步槍是俄羅斯帝國陸軍的制式步槍，配發於步兵與後備部隊，後來仍見於蘇聯軍方的舊式裝備體系。",

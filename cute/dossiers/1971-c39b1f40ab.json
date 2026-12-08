@@ -11,6 +11,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "惠氏步槍是美軍早期制式地面步槍，配備連發槍機，主要用於中遠距程射擊，作為步兵與支援部隊的個人直射武器，而非車載或航空裝備。",

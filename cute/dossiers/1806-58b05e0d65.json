@@ -11,6 +11,7 @@
   "name": "燧發槍",
   "designation": "Flintlock musket",
   "year": 1710,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "擊錘打火比火繩穩。線性列陣的射速和精度都靠它撐著。",

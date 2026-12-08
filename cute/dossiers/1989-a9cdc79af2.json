@@ -16,6 +16,7 @@
   "name": "M1A1艾布拉姆斯主戰坦克",
   "designation": "M1A1",
   "year": 1985,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "M1A1是美國陸軍裝甲師的主要主戰坦克，與裝甲步兵協同執行突破、防禦及要點占領任務，並構成師級裝甲骨幹。",

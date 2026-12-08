@@ -16,6 +16,7 @@
   "name": "051型導彈驅逐艦",
   "designation": "051型",
   "year": 1971,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "sea",
   "history": "051型是中國人民解放軍海軍水面艦艇部隊的導彈驅逐艦，執行編隊防空、反艦、警戒與護航，是早期海上防空作戰體系的骨幹。",

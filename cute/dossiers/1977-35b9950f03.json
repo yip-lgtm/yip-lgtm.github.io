@@ -11,6 +11,7 @@
   "name": "雷管步槍",
   "designation": "Percussion rifle",
   "year": 1840,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "雷管步槍於一八四〇年列裝後，作為法國陸軍步兵單位的制式肩射長槍，位於步兵裝備序列的核心位置，主要承擔線列步兵的單兵射擊任務。",

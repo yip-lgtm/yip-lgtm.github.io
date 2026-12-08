@@ -16,6 +16,7 @@
   "name": "B1 重戰車",
   "designation": "Char B1 bis",
   "year": 1936,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "裝甲厚、車體 75 砲加砲塔 47 砲。單人砲塔讓車長過載——結構問題，不是士氣問題。",

@@ -16,6 +16,7 @@
   "name": "羅馬短劍",
   "designation": "Gladius",
   "year": -100,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "刺劍不是用來揮砍的。短兵相接靠的是盾的邊緣和刺突的節奏。",

@@ -11,6 +11,7 @@
   "name": "別丹步槍",
   "designation": "Berdan rifle",
   "year": 1866,
+  "yearBasis": "service_entry",
   "nation": "ussr",
   "layer": "land",
   "history": "別丹步槍在蘇聯地面步兵體系中屬早期制式步槍，配置於連、排級步兵分隊，位於基層單兵火力位置，並由射手及警戒單位配發。",

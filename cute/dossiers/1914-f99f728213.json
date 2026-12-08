@@ -17,6 +17,7 @@
     "designation": "Canon de 75 modèle 1897",
     "nation": "fr",
     "year": 1897,
+    "yearBasis": "service_entry",
     "history": "液壓駐退讓射速遠超舊砲。馬恩河的勝算裡有它，也有把砲運到對的車站的鐵路。",
     "portrait": "portraits/soixante.jpg"
   },

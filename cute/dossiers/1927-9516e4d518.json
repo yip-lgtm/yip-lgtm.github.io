@@ -16,6 +16,7 @@
   "name": "婆塞德後膛砲",
   "designation": "Breech-loading cannon",
   "year": 1870,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "Breech-loading cannon是德國陸軍近代化砲兵體系中的後膛火砲，1870年列裝，配置於野戰砲兵單位，負責以曲射火力支援地面作戰。",

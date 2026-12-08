@@ -11,6 +11,7 @@
   "name": "婆塞德後膛砲",
   "designation": "Breech-loading cannon",
   "year": 1870,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "婆塞德後膛砲是十九世紀德國海軍沿岸與近海警戒船隻採用的後膛火砲，屬艦載岸防型別，負責近岸防禦與警告射擊，非主力艦砲。",

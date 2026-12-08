@@ -16,6 +16,7 @@
   "name": "亞述長矛",
   "designation": "Assyrian spear",
   "year": -900,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "短柄、長刃，配著鐵鏨。亞述人把它和弓、鐵器綁在一起，兩河流域的城一個接一個陷落。",

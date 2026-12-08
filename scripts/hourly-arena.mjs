@@ -150,6 +150,7 @@ function parseRounds(raw) {
           name,
           weapon: g[1],
           year: g[2],
+          yearBasis: "service_entry",
           portrait: PORTRAIT_BY_NAME.get(name) ?? null,
           text,
         };
@@ -213,6 +214,7 @@ function fallback(topic, hour) {
       name: g[0],
       weapon: g[1],
       year: g[2],
+      yearBasis: "service_entry",
       portrait: PORTRAIT_BY_NAME.get(g[0]) ?? null,
       text,
     };

@@ -11,6 +11,7 @@
   "name": "鐵甲艦",
   "designation": "Ironclad",
   "year": 1862,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "Ironclad 是英國皇家海軍十九世紀的鐵甲戰艦類別，置於戰鬥艦隊序列，承擔海上警戒、封鎖與遠洋部署，是當時海軍火力的重要構成。",

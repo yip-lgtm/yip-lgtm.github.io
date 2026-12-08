@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲（Muzzle-loading field gun）在德軍早期野戰炮兵體系中配置於步兵師或炮兵單位，以中程火力支援步兵攻勢與防禦，並配合部隊機動作戰。",

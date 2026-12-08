@@ -16,6 +16,7 @@
   "name": "九五式輕戰車",
   "designation": "Ha-Go",
   "year": 1935,
+  "yearBasis": "service_entry",
   "nation": "jp",
   "layer": "land",
   "history": "1935年已列裝的日本輕戰車，抗日戰爭期間配屬在華地面部隊，用於步兵支援與短促機動。",

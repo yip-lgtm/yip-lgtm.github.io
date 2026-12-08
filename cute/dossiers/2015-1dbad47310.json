@@ -16,6 +16,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍在美國陸軍體系中屬於地面火力支援裝備，通常配置於固定陣地或車載平台，負責在戰術層面提供持續火力與壓制支援。",

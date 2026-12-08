@@ -11,6 +11,7 @@
   "name": "蒸汽鐵甲艦",
   "designation": "Steam ironclad",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "蒸汽鐵甲艦是英國皇家海軍艦隊中的裝甲戰鬥艦類，正式型號Steam ironclad，1865年納入海軍序列，作為艦隊作戰主力承擔海上警戒與護衛任務。",

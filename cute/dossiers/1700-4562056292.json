@@ -16,6 +16,7 @@
   "name": "野砲",
   "designation": "Field gun",
   "year": 1550,
+  "yearBasis": "service_entry",
   "nation": "es",
   "layer": "land",
   "history": "能拆成幾件馬車拉走的砲。它讓野戰第一次有了可以計算的砲火。",

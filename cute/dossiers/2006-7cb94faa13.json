@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍在美軍早期地面火力體系中屬旋轉多管重機槍，主要任務是持續投射彈藥、支援步兵，並壓制固定目標與暴露火力點。",

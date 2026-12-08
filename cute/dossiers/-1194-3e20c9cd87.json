@@ -11,6 +11,7 @@
   "name": "瑙厄二型短劍",
   "designation": "Naue II",
   "year": -1300,
+  "yearBasis": "service_entry",
   "nation": "gr",
   "layer": "land",
   "history": "瑙厄二型是晚期邁錫尼陸軍武器體系中的主要短劍型式，配置於重裝步兵的近身戰鬥裝備，負責盾陣進攻中的突刺任務。",

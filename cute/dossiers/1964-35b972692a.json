@@ -11,6 +11,7 @@
   "name": "鐵甲艦",
   "designation": "Ironclad",
   "year": 1862,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "鐵甲艦是英國皇家海軍十九世紀中葉重裝主力艦的類別，裝有蒸汽動力、鐵製防護與重型火炮，置於戰列艦編隊核心。",

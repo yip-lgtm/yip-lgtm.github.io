@@ -15,6 +15,7 @@
     "nation": "us",
     "layer": "sea",
     "year": 1938,
+    "yearBasis": "service_entry",
     "history": "約克鎮級。中途島、東所羅門、聖克魯斯與之後几乎所有太平洋艦隊行動都有她。倖存是損傷管制與美國補艦能力，不是幸運咒語。",
     "portrait": "portraits/enterprise.jpg"
   },

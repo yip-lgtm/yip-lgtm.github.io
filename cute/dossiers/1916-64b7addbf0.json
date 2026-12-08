@@ -16,6 +16,7 @@
   "name": "李-恩菲爾德步槍",
   "designation": "SMLE Mk III",
   "year": 1907,
+  "yearBasis": "service_entry",
   "nation": "gb",
   "layer": "land",
   "history": "英軍於1907年採用此步槍，裝備步兵與支援單位，廣泛用於一次大戰。",

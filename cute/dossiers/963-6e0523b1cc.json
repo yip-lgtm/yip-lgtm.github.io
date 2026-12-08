@@ -16,6 +16,7 @@
   "name": "羅馬方陣盾",
   "designation": "Scutum",
   "year": -100,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "凸面的長方盾。羅馬的防線靠盾緣咬住盾緣，不是靠盾牌多厚。",

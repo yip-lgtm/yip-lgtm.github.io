@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "加特林機槍是美國陸軍用於近程持續壓制的旋轉多管武器，可裝於車載與固定槍位，憑高射速及彈幕形成打擊敵方步兵與輕型車輛的火力。",

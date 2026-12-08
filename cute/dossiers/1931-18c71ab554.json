@@ -11,6 +11,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "魚雷艇為皇家海軍早期水面小艇分類，以快速接近敵艦並施放魚雷為主要任務，平時用於近岸巡邏、警戒與護航。",

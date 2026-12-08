@@ -11,6 +11,7 @@
   "name": "恩菲爾德步槍",
   "designation": "Enfield rifle",
   "year": 1858,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "它是英國陸軍的制式步槍，由營、連所屬步兵分隊配發，擔任步兵班的主要射擊武器；厄瓜多爾軍隊也曾沿用此槍。",

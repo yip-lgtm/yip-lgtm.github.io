@@ -16,6 +16,7 @@
   "name": "神臂弓",
   "designation": "Shenbi crossbow",
   "year": 1130,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "以絞弦張臂的強弩，一發穿重甲。宋的邊軍靠它守住了自己的邊界。",

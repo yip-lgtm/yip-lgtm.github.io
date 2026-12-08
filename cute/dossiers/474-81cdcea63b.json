@@ -16,6 +16,7 @@
   "name": "羅馬重步兵",
   "designation": "Legionary",
   "year": -100,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "分段鎧甲配重盾。羅馬的戰力靠的是補充兵源與補給線，不是靠重裝。"

@@ -11,6 +11,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "Torpedo boat是英國海軍早期魚雷艇，主要執行近海巡弋、沿岸警戒與魚雷突擊，憑藉高速小噸位打擊近岸小型艦艇，並支援封鎖與偵察。",

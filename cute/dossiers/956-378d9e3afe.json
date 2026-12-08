@@ -16,6 +16,7 @@
   "name": "秦連弩",
   "designation": "Repeating crossbow",
   "year": -200,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "秦連弩是秦軍步卒的弩類裝備，以重複弩機進行連續射擊，屬軍隊遠程火力的一環，並可與弓兵及城防火力協同。",

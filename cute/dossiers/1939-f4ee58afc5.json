@@ -13,6 +13,7 @@
     "name": "四號坦克",
     "designation": "Panzerkampfwagen IV",
     "year": 1937,
+    "yearBasis": "service_entry",
     "nation": "de",
     "layer": "land",
     "history": "四號坦克是德軍在二戰初期的主力中坦，負責支援步兵與對抗敵方裝甲，並參與閃擊戰術的實施。",

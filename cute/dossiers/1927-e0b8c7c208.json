@@ -16,6 +16,7 @@
   "name": "惠氏步槍",
   "designation": "Winchester Model 1873",
   "year": 1873,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "惠氏步槍是美國陸軍制式步槍，配備於步兵連與騎兵連的射手單位，隸屬分隊至連級編制，作為主要單兵槍械使用。",

@@ -16,6 +16,7 @@
   "name": "一七五七年式步槍",
   "designation": "Pattern 1757 Musket",
   "year": 1757,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "一七五七年式步槍是英國陸軍線列步兵的制式火槍，配置於步兵連與營的射擊單位，屬於步兵部隊的基本地面槍械。",

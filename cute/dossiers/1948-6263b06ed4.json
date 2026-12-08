@@ -13,6 +13,7 @@
     "name": "謝爾曼",
     "designation": "M4 Sherman",
     "year": 1942,
+    "yearBasis": "service_entry",
     "nation": "us",
     "layer": "land",
     "history": "可靠、好修、數量大，後期 76 公厘與螢火蟲等改裝補穿深。單車對虎常吃虧，師的妥善率則相反。",

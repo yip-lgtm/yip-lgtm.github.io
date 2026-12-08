@@ -11,6 +11,7 @@
   "name": "婆塞德後膛砲",
   "designation": "Breech-loading cannon",
   "year": 1870,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "婆塞德後膛砲屬德軍後膛砲兵系統，是一八七〇年已列裝的舊式重砲，可用於野戰及要塞防禦，並在第二次世界大戰砲兵編制中提供曲射火力。",

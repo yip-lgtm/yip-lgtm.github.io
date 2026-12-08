@@ -11,6 +11,7 @@
   "name": "鐵甲艦",
   "designation": "Ironclad",
   "year": 1862,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "鐵甲艦是英國皇家海軍以厚重裝甲和蒸汽輪機構成的主力遠洋戰艦，負責護衛本土、殖民地航線及海上貿易。",

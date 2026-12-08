@@ -16,6 +16,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "Torpedo boat在英國海軍中屬小型高速水面作戰平台，配置於近岸部隊，以魚雷攻擊水面目標，並執行追擊、護航、巡邏與警戒任務。",

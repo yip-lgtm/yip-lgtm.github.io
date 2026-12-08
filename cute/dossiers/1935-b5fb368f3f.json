@@ -16,6 +16,7 @@
   "name": "菲亞特B.R.20轟炸機",
   "designation": "B.R.20",
   "year": 1935,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "air",
   "history": "菲亞特B.R.20是義大利空軍在1930年代中期引進的雙發動機中型轟炸機，隸屬於轟炸航空團，主要負責對敵方縱深目標的轟炸與戰術支援。",

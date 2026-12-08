@@ -16,6 +16,7 @@
   "name": "雷諾FT輕坦克",
   "designation": "FT",
   "year": 1917,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "雷諾FT輕坦克是第一款採用旋轉炮塔與履帶底盤的輕型坦克，1917年法國研製後廣泛用於一戰，並在1930年代被中國軍閥引進，成為當時重要的機械化裝備。",

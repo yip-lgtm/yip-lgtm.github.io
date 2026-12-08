@@ -16,6 +16,7 @@
   "name": "AK-47自動步槍",
   "designation": "AK-47",
   "year": 1947,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "AK-47是蘇聯於1947年研製的5.45×39mm口徑自動步槍，以可靠性聞名，成為華約及多國游擊隊的主要步兵武器。",

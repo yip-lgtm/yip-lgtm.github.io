@@ -16,6 +16,7 @@
   "name": "AMX-13輕型坦克",
   "designation": "AMX-13",
   "year": 1953,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "1953年列裝法軍，1956年配屬於投入蘇伊士運河區的法國裝甲單位。",

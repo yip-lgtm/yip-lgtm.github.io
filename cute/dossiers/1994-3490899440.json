@@ -11,6 +11,7 @@
   "name": "施拿甫步槍",
   "designation": "Sharps rifle",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "施拿甫步槍為美國陸軍採用的後膛單發線膛步槍，定位為步兵分隊的單兵步槍，由地面部隊士兵個人攜帶，屬制式步兵武器。",

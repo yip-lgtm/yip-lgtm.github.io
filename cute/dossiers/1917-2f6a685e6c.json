@@ -16,6 +16,7 @@
   "name": "施拿甫步槍",
   "designation": "Sharps rifle",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "施拿甫步槍是美軍制式步槍系列的一員，採單發後膛結構，主要配備於步兵單位，負責遠距精確射擊與要點守備，並曾供西部邊防單位使用。",

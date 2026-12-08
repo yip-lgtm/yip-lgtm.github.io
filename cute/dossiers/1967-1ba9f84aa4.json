@@ -16,6 +16,7 @@
   "name": "巴頓中型坦克",
   "designation": "M48",
   "year": 1952,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "M48是美國陸軍二戰後標準中型坦克體系的正式型號，擔任裝甲營主力，負責以主砲支援步兵、對抗裝甲目標並在機動作戰中推進占領。",

@@ -16,6 +16,7 @@
   "name": "一七九五年式滑膛槍",
   "designation": "Pattern 1795 Musket",
   "year": 1795,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "一七九五年式滑膛槍是英國陸軍步兵的制式火槍，廣泛配屬英軍各步兵營與東印度公司步兵，並與步槍單位的來福槍分列使用。",

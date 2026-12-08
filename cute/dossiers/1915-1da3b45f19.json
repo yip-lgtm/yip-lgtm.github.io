@@ -16,6 +16,7 @@
   "name": "菲亞特·雷維利Mod.1914機",
   "designation": "Fiat Revelli Mod. 1914",
   "year": 1914,
+  "yearBasis": "service_entry",
   "nation": "it",
   "layer": "land",
   "history": "作為意大利軍第一款大量裝備的自動機槍，菲亞特·雷維利Mod.1914在步兵班提供持續火力，並被裝甲車與固定據點廣泛使用。",

@@ -16,6 +16,7 @@
   "name": "火繩槍銃",
   "designation": "Arquebus",
   "year": 1550,
+  "yearBasis": "service_entry",
   "nation": "es",
   "layer": "land",
   "history": "比步槍輕的長槍。西班牙人帶著它上船，也帶著它進了美洲。",

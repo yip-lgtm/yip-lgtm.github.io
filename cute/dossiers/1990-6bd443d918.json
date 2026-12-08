@@ -16,6 +16,7 @@
   "name": "M1A1主力戰車",
   "designation": "M1A1",
   "year": 1985,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "1985年列裝的美軍主力戰車，1991年地面作戰期間配屬聯軍裝甲部隊，用於前線突擊與對抗對方戰車。",

@@ -16,6 +16,7 @@
   "name": "卡拉什尼科夫突擊步槍",
   "designation": "AK-74",
   "year": 1974,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "AK-74是蘇軍摩托化步兵師步兵連的制式突擊步槍，配置於基層步兵班，負責近距離一般火力，是連隊地面進攻中的主要步兵武器。",

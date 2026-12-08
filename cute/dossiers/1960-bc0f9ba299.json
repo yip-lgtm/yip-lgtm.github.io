@@ -16,6 +16,7 @@
   "name": "M14自動步槍",
   "designation": "M14",
   "year": 1959,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "M14自動步槍是美軍在冷戰期間採用的標準步槍，取代M1伽蘭德，發射7.62×51mm北約彈，具備半自動與全自動射擊模式，並被多國軍隊採用。",

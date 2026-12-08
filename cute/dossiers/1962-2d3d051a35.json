@@ -16,6 +16,7 @@
   "name": "56式突擊步槍",
   "designation": "Type 56",
   "year": 1956,
+  "yearBasis": "service_entry",
   "nation": "cn",
   "layer": "land",
   "history": "1956年列裝的中國制式突擊步槍，1962年中印邊境戰爭期間配屬入藏與新疆方向的步兵部隊，用於山地近戰。",

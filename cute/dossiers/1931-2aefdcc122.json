@@ -11,6 +11,7 @@
   "name": "加特林機槍",
   "designation": "Gatling gun",
   "year": 1860,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "land",
   "history": "Gatling gun屬早期多管旋轉式重機槍，通常由炮組集中操作，配置於步兵營的火力支援點，以高射速提供壓制，並與輕機槍及火炮協同。",

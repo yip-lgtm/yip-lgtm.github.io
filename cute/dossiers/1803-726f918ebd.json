@@ -16,6 +16,7 @@
   "name": "法國陸軍1777年型步兵燒火槍",
   "designation": "Fusil d'infanterie modèle 1777",
   "year": 1777,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "它是法國陸軍步兵連的制式步槍，作為步兵日常作戰的核心火器，與騎兵、砲兵及攻城武器分屬不同裝備體系。",

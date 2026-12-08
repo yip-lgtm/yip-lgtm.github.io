@@ -16,6 +16,7 @@
   "name": "挑戰者2主戰坦克",
   "designation": "Challenger 2",
   "year": 1998,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "land",
   "history": "「挑戰者2」是英國陸軍的主戰坦克，隸屬裝甲部隊，負責正面突破、對抗敵方裝甲並占領要害地區，與步兵、工程車及後勤支援車輛協同作戰。",

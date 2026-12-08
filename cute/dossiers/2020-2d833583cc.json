@@ -16,6 +16,7 @@
   "name": "魚雷艇",
   "designation": "Torpedo boat",
   "year": 1877,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "英國海軍早期魚雷艇以高速近岸突襲為主，編入分艦與基地警戒體系，作為艦隊輔助兵力。",

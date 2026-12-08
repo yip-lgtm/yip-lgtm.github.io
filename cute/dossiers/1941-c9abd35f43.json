@@ -16,6 +16,7 @@
   "name": "雷管步槍",
   "designation": "Percussion rifle",
   "year": 1840,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "Percussion rifle在法國早期陸軍步槍體系中屬前裝步槍類，位於地面部隊的標準槍械索引，並作為本條唯一的陸軍裝備資料項。",

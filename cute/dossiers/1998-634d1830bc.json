@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲是十九世紀中葉德國諸邦陸軍野戰砲兵的制式火砲，配置於獨立砲兵編制，負責伴隨步兵、攻擊堡壘及支援會戰。",

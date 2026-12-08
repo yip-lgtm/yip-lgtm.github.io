@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲（Muzzle-loading field gun）屬德軍野戰砲兵體系，以曲射火力支援步兵、壓制堡壘與封鎖道路，通常由砲兵連或營負責指揮。",

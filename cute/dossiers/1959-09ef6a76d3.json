@@ -16,6 +16,7 @@
   "name": "UH-1「休伊」直升機",
   "designation": "UH-1",
   "year": 1959,
+  "yearBasis": "service_entry",
   "nation": "us",
   "layer": "air",
   "history": "UH-1為美軍首款大批量使用的戰術通用直升機，主要負責兵員與物資運輸、空中偵察及近距離支援任務，並成為越戰標誌性空中平台。",

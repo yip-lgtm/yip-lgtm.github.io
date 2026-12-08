@@ -16,6 +16,7 @@
   "name": "三八式步槍",
   "designation": "Type 38",
   "year": 1905,
+  "yearBasis": "service_entry",
   "nation": "jp",
   "layer": "land",
   "history": "三八式步槍是日本陸軍在二戰前的主力步槍，以其可靠性和精確度聞名，被廣泛用於步兵班及前線作戰。",

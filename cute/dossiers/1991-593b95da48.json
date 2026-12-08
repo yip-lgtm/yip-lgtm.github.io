@@ -11,6 +11,7 @@
   "name": "蒸汽鐵甲艦",
   "designation": "Steam ironclad",
   "year": 1865,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "sea",
   "history": "蒸汽鐵甲艦屬英國早期海軍的鐵甲主力艦，以蒸汽動力納入艦隊核心，負責艦隊防務、護航與海上火力支撐。",

@@ -16,6 +16,7 @@
   "name": "海獵鷹",
   "designation": "Sea Harrier FRS.1",
   "year": 1980,
+  "yearBasis": "service_entry",
   "nation": "uk",
   "layer": "air",
   "history": "垂直短距起降艦載機。福克蘭一戰證明航母還在，但數量少，制空只蓋得住特遣艦隊。",

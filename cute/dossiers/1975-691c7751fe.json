@@ -11,6 +11,7 @@
   "name": "線膛砲",
   "designation": "Muzzle-loading field gun",
   "year": 1850,
+  "yearBasis": "service_entry",
   "nation": "de",
   "layer": "land",
   "history": "線膛砲在十九世紀中期普魯士陸軍中列於前裝野戰砲兵序列，屬前線可隨軍機動的火力，負責支援步兵部隊，並承接砲兵作戰體系中的野戰任務。",

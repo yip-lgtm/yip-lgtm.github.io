@@ -262,6 +262,7 @@ async function once() {
         name: kitName,
         designation: kitDesignation,
         year: kitYearFinal,
+        yearBasis: "service_entry",
         nation: nationFinal,
         layer: layerFinal,
         history: (history || chosen?.history || "").slice(0, 120),

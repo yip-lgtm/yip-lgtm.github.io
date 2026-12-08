@@ -16,6 +16,7 @@
   "name": "雷管步槍",
   "designation": "Percussion rifle",
   "year": 1840,
+  "yearBasis": "service_entry",
   "nation": "fr",
   "layer": "land",
   "history": "雷管步槍是法國陸軍十九世紀中期配置於步兵單位的制式步槍，隸屬營內步兵排與連的地面火力，並非炮兵或航空裝備。",

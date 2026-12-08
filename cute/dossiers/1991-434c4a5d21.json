@@ -16,6 +16,7 @@
   "name": "T-72 主戰坦克",
   "designation": "T-72",
   "year": 1971,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "作為蘇聯及華約國家的主力裝甲，T-72以堅固的裝甲與125毫米口徑滑膛砲著稱，在南斯拉夫內戰期間被多支派系使用，顯示其在地面作戰中的重要性。",

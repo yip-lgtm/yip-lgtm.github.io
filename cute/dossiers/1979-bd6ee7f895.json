@@ -16,6 +16,7 @@
   "name": "T-62主戰坦克",
   "designation": "T-62",
   "year": 1961,
+  "yearBasis": "service_entry",
   "nation": "su",
   "layer": "land",
   "history": "T-62是蘇聯陸軍裝甲部隊的主戰坦克，部署於坦克部隊，負責正面突破、機動作戰與近距離火力支援，並配合步兵作戰。",
