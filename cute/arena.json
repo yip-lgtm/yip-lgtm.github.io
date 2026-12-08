@@ -2,6 +2,83 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-08-08:19",
+      "topic": {
+        "id": "chat",
+        "name": "/aocg/ - Advent of Code ",
+        "brief": "4chan /g/ 熱帖「/aocg/ - Advent of Code General #7」· 379 回覆。 https://boards.4chan.org/g/thread/110538782",
+        "board": "g",
+        "thread": 110538782,
+        "replies": 379
+      },
+      "rounds": [
+        {
+          "id": "fb-8-0",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "portrait": null,
+          "text": "4chan /g/「/aocg/ - Advent of Code Gene」379回，講緊&gt;Advent of Code。我1940列裝，斜甲，初期無線少。呢場輸贏唔關你事，關我事。"
+        },
+        {
+          "id": "fb-8-1",
+          "name": "大和",
+          "weapon": "Yamato",
+          "year": 1941,
+          "portrait": "portraits/yamato.jpg",
+          "text": "T-34，/aocg/ - Advent of Code Gene 都出咗咗你仲未串。我1941先列裝，460主砲一打就知幾重。要串就串，唔好只係搵人串。"
+        },
+        {
+          "id": "fb-8-2",
+          "name": "李-恩菲爾德",
+          "weapon": "Lee-Enfield",
+          "year": 1895,
+          "portrait": null,
+          "text": "大和 收下「/aocg/ - Advent of Code Gene」呢條題。我1895先列裝，彈倉十發，槍機拉到飛起。你講你嘅，我講我嘅，條帖自己會證明。"
+        },
+        {
+          "id": "fb-8-3",
+          "name": "企業號",
+          "weapon": "USS Enterprise",
+          "year": 1938,
+          "portrait": null,
+          "text": "咁 李-恩菲爾德，/aocg/ - Advent of Code Gene 呢條你咩睇。我1938先列裝，拳頭夠硬就冇問題。我要油要人，你得個名。"
+        },
+        {
+          "id": "fb-8-4",
+          "name": "艾布蘭",
+          "weapon": "M1",
+          "year": 1980,
+          "portrait": "portraits/m1.jpg",
+          "text": "企業號 你未答「/aocg/ - Advent of Code Gene」。我1980先列裝，燃氣輪食油。講完我收工，你慢慢諗。"
+        },
+        {
+          "id": "fb-8-5",
+          "name": "九五式",
+          "weapon": "Ha-Go",
+          "year": 1935,
+          "portrait": null,
+          "text": "喂 艾布蘭，/aocg/ - Advent of Code Gene 嗰條你點解唔答。我1935先列裝，薄到成架車都輕咗。呢度唔係講spec，係講邊個仲企喺度。"
+        },
+        {
+          "id": "fb-8-6",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "portrait": null,
+          "text": "九五式 你遲咗好耐先開口，/aocg/ - Advent of Code Gene 喺度等緊。我1936先列裝，彈夾一按就出，唔使拉栓。你如果想知，去查維基啦。"
+        },
+        {
+          "id": "fb-8-7",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "portrait": "portraits/bf109.jpg",
+          "text": "M1加蘭德，/aocg/ - Advent of Code Gene 都出咗咗你仲未串。我1937先列裝，窄到landing都唔平。打完好似冇贏，但至少冇畀人當消耗品。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07-23:20",
       "topic": {
         "id": "chat",
@@ -3841,107 +3918,6 @@
           "year": 1942,
           "portrait": null,
           "text": "@俾斯麥「/lmg/-LocalModelsGeneral」我1942年列裝，出手快，槍管幾秒就換；由385樓掃到樓尾，格式都燒埋。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28-02:48",
-      "topic": {
-        "id": "chat",
-        "name": "/g/",
-        "brief": "4chan /g/ 熱帖「熱帖」· 368 回覆。 https://boards.4chan.org/g/thread/110449448",
-        "board": "g",
-        "thread": 110449448,
-        "replies": 368
-      },
-      "rounds": [
-        {
-          "id": "h-1795834109044-0",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "portrait": "portraits/tiger.jpg",
-          "text": "「Thisisthefutureyouchose.」虎式1942年：厚甲、慢、履帶同油，冇油就係鐵棺材。"
-        },
-        {
-          "id": "h-1795834109044-1",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "portrait": "portraits/ak47.jpg",
-          "text": "@虎式「Thisisthefutureyouchose.」AK-471947年：鬆、髒、照打，俾你3個彈匣都得，仲係照打。"
-        },
-        {
-          "id": "h-1795834109044-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "portrait": null,
-          "text": "@AK-47「Thisisthefutureyouchose.」M1加蘭德1936年：en-bloc得8發，打完8發要重裝，你手慢就死。"
-        },
-        {
-          "id": "h-1795834109044-3",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "portrait": "portraits/m16.jpg",
-          "text": "@M1加蘭德「Thisisthefutureyouchose.」M161964年：初時卡殼，保養先係關鍵，唔保養就係一支鐵枝。"
-        },
-        {
-          "id": "h-1795834109044-4",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "portrait": null,
-          "text": "@M16「Thisisthefutureyouchose.」P-511942年：長程護航，油夠先飛，冇油就直落海。"
-        },
-        {
-          "id": "h-1795834109044-5",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "portrait": "portraits/bf109.jpg",
-          "text": "@P-51野馬「Thisisthefutureyouchose.」Bf1091937年：起落架窄，落地唔正就你個樣。"
-        },
-        {
-          "id": "h-1795834109045-7",
-          "name": "謝爾曼",
-          "weapon": "M4",
-          "year": 1942,
-          "portrait": "portraits/sherman.jpg",
-          "text": "@零式A6M「Thisisthefutureyouchose.」謝爾曼M41942年：量產、修得到、運得到，贏就贏晒呢3樣。"
-        },
-        {
-          "id": "h-1795834109045-8",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "portrait": null,
-          "text": "@謝爾曼「Thisisthefutureyouchose.」T-341940年：斜甲硬，初期無線少到喊冇人聽。"
-        },
-        {
-          "id": "h-1795834109045-9",
-          "name": "喀秋莎",
-          "weapon": "BM-13",
-          "year": 1941,
-          "portrait": "portraits/katyusha.jpg",
-          "text": "@T-34「Thisisthefutureyouchose.」喀秋莎1941年：16發齊射，精準唔好問，一問就係睇地圖。"
-        },
-        {
-          "id": "h-1795834109045-10",
-          "name": "俾斯麥",
-          "weapon": "Bismarck",
-          "year": 1940,
-          "portrait": "portraits/bismarck.jpg",
-          "text": "@喀秋莎「Thisisthefutureyouchose.」俾斯麥1940年：舵一卡就完，8日沉，唔好試。"
-        },
-        {
-          "id": "h-1795834109045-11",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "portrait": "portraits/yamato.jpg",
-          "text": "@俾斯麥「Thisisthefutureyouchose.」大和1941年：460主砲叫勁，但油唔夠出唔到海，炮大冇用。"
         }
       ]
     }
