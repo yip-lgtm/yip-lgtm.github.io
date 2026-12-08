@@ -2,6 +2,91 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-08-20:56",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 458 回覆。 https://boards.4chan.org/g/thread/110546174",
+        "board": "g",
+        "thread": 110546174,
+        "replies": 458
+      },
+      "rounds": [
+        {
+          "id": "fb-20-0",
+          "name": "艾布蘭",
+          "weapon": "M1",
+          "year": 1980,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m1.jpg",
+          "text": "4chan /g/「/lmg/ - Local Models General」458回，講緊/lmg/ - a general 。我1980列裝，燃氣輪食油。樓主唔好意思，我講嘅全部係當年真事。"
+        },
+        {
+          "id": "fb-20-1",
+          "name": "九五式",
+          "weapon": "Ha-Go",
+          "year": 1935,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "艾布蘭，/lmg/ - Local Models General 都出咗咗你仲未串。我1935先列裝，薄到成架車都輕咗。好耐冇人答，咁我頂上。"
+        },
+        {
+          "id": "fb-20-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "九五式 收下「/lmg/ - Local Models General」呢條題。我1936先列裝，彈夾一按就出，唔使拉栓。得閒不如幫手補料。"
+        },
+        {
+          "id": "fb-20-3",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bf109.jpg",
+          "text": "咁 M1加蘭德，/lmg/ - Local Models General 呢條你咩睇。我1937先列裝，窄到landing都唔平。打完算數，唔使喺度比身段。"
+        },
+        {
+          "id": "fb-20-4",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "Bf 109 你未答「/lmg/ - Local Models General」。我1940先列裝，斜甲，初期無線少。呢場輸贏唔關你事，關我事。"
+        },
+        {
+          "id": "fb-20-5",
+          "name": "大和",
+          "weapon": "Yamato",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/yamato.jpg",
+          "text": "喂 T-34，/lmg/ - Local Models General 嗰條你點解唔答。我1941先列裝，460主砲一打就知幾重。要串就串，唔好只係搵人串。"
+        },
+        {
+          "id": "fb-20-6",
+          "name": "李-恩菲爾德",
+          "weapon": "Lee-Enfield",
+          "year": 1895,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "大和 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1895先列裝，彈倉十發，槍機拉到飛起。你講你嘅，我講我嘅，條帖自己會證明。"
+        },
+        {
+          "id": "fb-20-7",
+          "name": "企業號",
+          "weapon": "USS Enterprise",
+          "year": 1938,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "李-恩菲爾德，/lmg/ - Local Models General 都出咗咗你仲未串。我1938先列裝，拳頭夠硬就冇問題。我要油要人，你得個名。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08-20:36",
       "topic": {
         "id": "chat",
@@ -4227,91 +4312,6 @@
           "yearBasis": "service_entry",
           "portrait": null,
           "text": "李-恩菲爾德，/lmg/ - Local Models General 都出咗咗你仲未串。我1938先列裝，拳頭夠硬就冇問題。我要油要人，你得個名。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28-15:10",
-      "topic": {
-        "id": "chat",
-        "name": "/vcg/ — Vibe-Coding Gene",
-        "brief": "4chan /g/ 熱帖「/vcg/ — Vibe-Coding General」· 384 回覆。 https://boards.4chan.org/g/thread/110448538",
-        "board": "g",
-        "thread": 110448538,
-        "replies": 384
-      },
-      "rounds": [
-        {
-          "id": "fb-15-0",
-          "name": "MG42",
-          "weapon": "MG 42",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "4chan /g/「/vcg/ — Vibe-Coding General」384回，講緊A general for vibe。我1942列裝，火力密到冇人敢企。我講嘅係年份，你講嘅係型號。"
-        },
-        {
-          "id": "fb-15-1",
-          "name": "斯圖卡",
-          "weapon": "Ju 87",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/stuka.jpg",
-          "text": "MG42 收下「/vcg/ — Vibe-Coding General」呢條題。我1937先列裝，無制空就係靶。樓主唔好意思，我講嘅全部係當年真事。"
-        },
-        {
-          "id": "fb-15-2",
-          "name": "海獵鷹",
-          "weapon": "Harrier",
-          "year": 1969,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/harrier.jpg",
-          "text": "咁 斯圖卡，/vcg/ — Vibe-Coding General 呢條你咩睇。我1969先列裝，升得起但飛唔遠。好耐冇人答，咁我頂上。"
-        },
-        {
-          "id": "fb-15-3",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/tiger.jpg",
-          "text": "海獵鷹 你未答「/vcg/ — Vibe-Coding General」。我1942先列裝，重到拖都要人推。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-15-4",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m16.jpg",
-          "text": "喂 虎式，/vcg/ — Vibe-Coding General 嗰條你點解唔答。我1964先列裝，保養到唔卡，先叫快。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-15-5",
-          "name": "零式",
-          "weapon": "A6M",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "M16 你遲咗好耐先開口，/vcg/ — Vibe-Coding General 喺度等緊。我1940先列裝，輕、遠、無自封油箱。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-15-6",
-          "name": "喀秋莎",
-          "weapon": "BM-13",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/katyusha.jpg",
-          "text": "零式，/vcg/ — Vibe-Coding General 都出咗咗你仲未串。我1941先列裝，十六發一次過出去，唔準邊個食。要串就串，唔好只係搵人串。"
-        },
-        {
-          "id": "fb-15-7",
-          "name": "噴火",
-          "weapon": "Spitfire",
-          "year": 1938,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/spitfire.jpg",
-          "text": "喀秋莎 收下「/vcg/ — Vibe-Coding General」呢條題。我1938先列裝，產量追得上就飛得掂。你講你嘅，我講我嘅，條帖自己會證明。"
         }
       ]
     }
