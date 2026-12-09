@@ -1,0 +1,779 @@
+{
+  "source": "role-manifest-235.json",
+  "min_han_character_count": 7000,
+  "count": 193,
+  "items": [
+    {
+      "key": "renault ft",
+      "path": "characters/role-001-82d5b917.json"
+    },
+    {
+      "key": "sturmpanzerwagen a7v",
+      "path": "characters/role-002-45fdcd3e.json"
+    },
+    {
+      "key": "gewehr 98",
+      "path": "characters/role-004-90d410ff.json"
+    },
+    {
+      "key": "mg 08",
+      "path": "characters/role-005-4e66745c.json"
+    },
+    {
+      "key": "canon de 75 modèle 1897",
+      "path": "characters/role-006-91f18f47.json"
+    },
+    {
+      "key": "7.7 cm fk 96 n.a.",
+      "path": "characters/role-007-21f689fa.json"
+    },
+    {
+      "key": "mark i",
+      "path": "characters/role-008-3e3d21ff.json"
+    },
+    {
+      "key": "mark iv",
+      "path": "characters/role-009-e1e99d19.json"
+    },
+    {
+      "key": "nieuport 17",
+      "path": "characters/role-010-c6b0ec37.json"
+    },
+    {
+      "key": "sopwith camel",
+      "path": "characters/role-011-ac5a3284.json"
+    },
+    {
+      "key": "sea harrier frs.1",
+      "path": "characters/role-012-da45ec0f.json"
+    },
+    {
+      "key": "hms lion",
+      "path": "characters/role-013-beffd607.json"
+    },
+    {
+      "key": "sms derfflinger",
+      "path": "characters/role-014-18614e96.json"
+    },
+    {
+      "key": "spad s.xiii",
+      "path": "characters/role-015-c2c02417.json"
+    },
+    {
+      "key": "smle / lee-enfield",
+      "path": "characters/role-016-42d518e6.json"
+    },
+    {
+      "key": "karabiner 98k",
+      "path": "characters/role-017-140864c7.json"
+    },
+    {
+      "key": "mosin-nagant m1891/30",
+      "path": "characters/role-018-cc1d4880.json"
+    },
+    {
+      "key": "type 38 rifle",
+      "path": "characters/role-020-58395d42.json"
+    },
+    {
+      "key": "kbk wz. 29",
+      "path": "characters/role-021-fa622851.json"
+    },
+    {
+      "key": "pz.kpfw. ii",
+      "path": "characters/role-022-7a980293.json"
+    },
+    {
+      "key": "pz.kpfw. iv ausf. h",
+      "path": "characters/role-023-fa56d726.json"
+    },
+    {
+      "key": "pz.kpfw. vi tiger i",
+      "path": "characters/role-024-d429f852.json"
+    },
+    {
+      "key": "bt-7",
+      "path": "characters/role-025-3b8f6ddd.json"
+    },
+    {
+      "key": "t-34-85",
+      "path": "characters/role-026-52184ee2.json"
+    },
+    {
+      "key": "m4 sherman",
+      "path": "characters/role-027-c60f4b5a.json"
+    },
+    {
+      "key": "m51 super sherman",
+      "path": "characters/role-028-3efa7b7f.json"
+    },
+    {
+      "key": "type 97 chi-ha",
+      "path": "characters/role-029-c49893be.json"
+    },
+    {
+      "key": "infantry tank mk iv churchill",
+      "path": "characters/role-030-51c99584.json"
+    },
+    {
+      "key": "char b1 bis",
+      "path": "characters/role-031-60496f7d.json"
+    },
+    {
+      "key": "carro armato m13/40",
+      "path": "characters/role-032-55504db1.json"
+    },
+    {
+      "key": "l3/35",
+      "path": "characters/role-033-2fc0ed05.json"
+    },
+    {
+      "key": "tk-3",
+      "path": "characters/role-034-e5258b10.json"
+    },
+    {
+      "key": "stridsvagn m/42",
+      "path": "characters/role-035-a5c9113a.json"
+    },
+    {
+      "key": "bm-13",
+      "path": "characters/role-036-07ab65df.json"
+    },
+    {
+      "key": "karl-gerät 040",
+      "path": "characters/role-037-89d4f6b1.json"
+    },
+    {
+      "key": "8.8 cm flak 36",
+      "path": "characters/role-038-1c1d2a5d.json"
+    },
+    {
+      "key": "boeing p-26 peashooter",
+      "path": "characters/role-039-e7871732.json"
+    },
+    {
+      "key": "polikarpov i-16",
+      "path": "characters/role-040-651211ea.json"
+    },
+    {
+      "key": "mitsubishi a5m",
+      "path": "characters/role-041-d3aab64d.json"
+    },
+    {
+      "key": "a6m2 zero",
+      "path": "characters/role-042-70ffe99b.json"
+    },
+    {
+      "key": "messerschmitt bf 109 g",
+      "path": "characters/role-043-d01499c6.json"
+    },
+    {
+      "key": "supermarine spitfire mk ix",
+      "path": "characters/role-044-be353403.json"
+    },
+    {
+      "key": "hawker hurricane",
+      "path": "characters/role-045-8eb6f3e3.json"
+    },
+    {
+      "key": "grumman f4f wildcat",
+      "path": "characters/role-046-94f0443d.json"
+    },
+    {
+      "key": "p-51d mustang",
+      "path": "characters/role-047-f674af0f.json"
+    },
+    {
+      "key": "morane-saulnier m.s.406",
+      "path": "characters/role-048-d58c8810.json"
+    },
+    {
+      "key": "macchi c.202 folgore",
+      "path": "characters/role-049-fd7c60a7.json"
+    },
+    {
+      "key": "curtiss p-40",
+      "path": "characters/role-050-9661fe39.json"
+    },
+    {
+      "key": "ffvs j 22",
+      "path": "characters/role-051-d01dbf8f.json"
+    },
+    {
+      "key": "ju 87 stuka",
+      "path": "characters/role-052-05f5c861.json"
+    },
+    {
+      "key": "sbd dauntless",
+      "path": "characters/role-053-9d31f2a1.json"
+    },
+    {
+      "key": "ilyushin il-2",
+      "path": "characters/role-054-303702a7.json"
+    },
+    {
+      "key": "b-17 flying fortress",
+      "path": "characters/role-055-79b67d97.json"
+    },
+    {
+      "key": "hms warspite",
+      "path": "characters/role-056-24d512fd.json"
+    },
+    {
+      "key": "hms hood",
+      "path": "characters/role-057-914d02c8.json"
+    },
+    {
+      "key": "dkm bismarck",
+      "path": "characters/role-058-a1fd1953.json"
+    },
+    {
+      "key": "ijn yamato",
+      "path": "characters/role-059-fc7af0e2.json"
+    },
+    {
+      "key": "uss enterprise cv-6",
+      "path": "characters/role-060-53018f2c.json"
+    },
+    {
+      "key": "ijn akagi",
+      "path": "characters/role-061-88f237ba.json"
+    },
+    {
+      "key": "dunkerque",
+      "path": "characters/role-062-841a4ac9.json"
+    },
+    {
+      "key": "rn littorio",
+      "path": "characters/role-063-2cbe37f5.json"
+    },
+    {
+      "key": "hswms gotland",
+      "path": "characters/role-064-9235b15e.json"
+    },
+    {
+      "key": "type vii u-boat",
+      "path": "characters/role-065-0356784f.json"
+    },
+    {
+      "key": "m16",
+      "path": "characters/role-067-9da459f2.json"
+    },
+    {
+      "key": "mig-15",
+      "path": "characters/role-068-3f6ad3cd.json"
+    },
+    {
+      "key": "f-86 sabre",
+      "path": "characters/role-069-76fccdac.json"
+    },
+    {
+      "key": "b-52",
+      "path": "characters/role-070-be6af079.json"
+    },
+    {
+      "key": "lgm-30g",
+      "path": "characters/role-071-aa981754.json"
+    },
+    {
+      "key": "t-72",
+      "path": "characters/role-072-0663bcb6.json"
+    },
+    {
+      "key": "m1 abrams",
+      "path": "characters/role-073-229a4ee6.json"
+    },
+    {
+      "key": "ohio-class ssbn",
+      "path": "characters/role-074-f552244f.json"
+    },
+    {
+      "key": "m142 himars",
+      "path": "characters/role-076-afde7f92.json"
+    },
+    {
+      "key": "mq-9 reaper",
+      "path": "characters/role-077-5914e640.json"
+    },
+    {
+      "key": "f-35",
+      "path": "characters/role-078-9c2bea4e.json"
+    },
+    {
+      "key": "殲-20",
+      "path": "characters/role-079-1e9d2944.json"
+    },
+    {
+      "key": "xq-58a valkyrie",
+      "path": "characters/role-080-c9be6966.json"
+    },
+    {
+      "key": "m1903 springfield",
+      "path": "characters/role-081-fcf14d28.json"
+    },
+    {
+      "key": "mp 18",
+      "path": "characters/role-083-c8f50b1e.json"
+    },
+    {
+      "key": "m1918 bar",
+      "path": "characters/role-084-92e94fa0.json"
+    },
+    {
+      "key": "m1928 thompson",
+      "path": "characters/role-085-0ebab13f.json"
+    },
+    {
+      "key": "ppsh-41",
+      "path": "characters/role-086-9f751bc5.json"
+    },
+    {
+      "key": "mp 40",
+      "path": "characters/role-087-40e2c12d.json"
+    },
+    {
+      "key": "sturmgewehr 44",
+      "path": "characters/role-088-13109f01.json"
+    },
+    {
+      "key": "sks",
+      "path": "characters/role-089-0dae4a63.json"
+    },
+    {
+      "key": "fn fal",
+      "path": "characters/role-090-caccd882.json"
+    },
+    {
+      "key": "hk g3",
+      "path": "characters/role-091-ca871a5f.json"
+    },
+    {
+      "key": "m14",
+      "path": "characters/role-092-e68250dc.json"
+    },
+    {
+      "key": "pkm",
+      "path": "characters/role-094-375fdef7.json"
+    },
+    {
+      "key": "rpg-7",
+      "path": "characters/role-095-cdda2a5d.json"
+    },
+    {
+      "key": "ak-74",
+      "path": "characters/role-096-186763c7.json"
+    },
+    {
+      "key": "m4 carbine",
+      "path": "characters/role-097-f61c2a54.json"
+    },
+    {
+      "key": "qbz-95",
+      "path": "characters/role-098-b7db04b7.json"
+    },
+    {
+      "key": "hk416",
+      "path": "characters/role-099-995db046.json"
+    },
+    {
+      "key": "medium mark a whippet",
+      "path": "characters/role-100-3836a85a.json"
+    },
+    {
+      "key": "panzer iii",
+      "path": "characters/role-102-733b07cb.json"
+    },
+    {
+      "key": "m3 lee",
+      "path": "characters/role-103-3a19cefb.json"
+    },
+    {
+      "key": "cromwell",
+      "path": "characters/role-104-ee45ac23.json"
+    },
+    {
+      "key": "is-2",
+      "path": "characters/role-105-57cff475.json"
+    },
+    {
+      "key": "centurion",
+      "path": "characters/role-106-fb2ae3ef.json"
+    },
+    {
+      "key": "t-54",
+      "path": "characters/role-107-4daffc97.json"
+    },
+    {
+      "key": "leopard 1",
+      "path": "characters/role-108-bb4e73a4.json"
+    },
+    {
+      "key": "merkava",
+      "path": "characters/role-109-c2ae2b04.json"
+    },
+    {
+      "key": "fokker e.iii",
+      "path": "characters/role-111-daa5b993.json"
+    },
+    {
+      "key": "p-47 thunderbolt",
+      "path": "characters/role-112-7cb245dd.json"
+    },
+    {
+      "key": "me 262",
+      "path": "characters/role-113-6c836f92.json"
+    },
+    {
+      "key": "mig-21",
+      "path": "characters/role-114-e5bd7b4b.json"
+    },
+    {
+      "key": "f-4 phantom ii",
+      "path": "characters/role-115-7b5f0270.json"
+    },
+    {
+      "key": "su-27",
+      "path": "characters/role-116-2840253a.json"
+    },
+    {
+      "key": "f-22 raptor",
+      "path": "characters/role-117-2430c5d1.json"
+    },
+    {
+      "key": "hms dreadnought",
+      "path": "characters/role-118-3a2f85f0.json"
+    },
+    {
+      "key": "fletcher class",
+      "path": "characters/role-119-29d413c6.json"
+    },
+    {
+      "key": "iowa class",
+      "path": "characters/role-120-f63ad095.json"
+    },
+    {
+      "key": "gato class",
+      "path": "characters/role-121-2cda8b98.json"
+    },
+    {
+      "key": "arleigh burke",
+      "path": "characters/role-122-fa4dc039.json"
+    },
+    {
+      "key": "type 052d",
+      "path": "characters/role-123-d7e6ce08.json"
+    },
+    {
+      "key": "hoplite",
+      "path": "characters/role-124-2fd911b0.json"
+    },
+    {
+      "key": "legionary",
+      "path": "characters/role-125-a3ec62fd.json"
+    },
+    {
+      "key": "gladius",
+      "path": "characters/role-126-7e18fd93.json"
+    },
+    {
+      "key": "chinese crossbow",
+      "path": "characters/role-127-9158abb9.json"
+    },
+    {
+      "key": "onager",
+      "path": "characters/role-128-407695b5.json"
+    },
+    {
+      "key": "yew longbow",
+      "path": "characters/role-129-af5eabb7.json"
+    },
+    {
+      "key": "crossbow",
+      "path": "characters/role-130-852e8692.json"
+    },
+    {
+      "key": "greek fire",
+      "path": "characters/role-131-e4e7a96c.json"
+    },
+    {
+      "key": "trebuchet",
+      "path": "characters/role-132-7d3e3eab.json"
+    },
+    {
+      "key": "huolongpao",
+      "path": "characters/role-133-5144c419.json"
+    },
+    {
+      "key": "matchlock musket",
+      "path": "characters/role-134-fda24003.json"
+    },
+    {
+      "key": "wheellock pistol",
+      "path": "characters/role-135-39659d28.json"
+    },
+    {
+      "key": "arquebus",
+      "path": "characters/role-136-1f90860f.json"
+    },
+    {
+      "key": "pike",
+      "path": "characters/role-137-72de0063.json"
+    },
+    {
+      "key": "field gun",
+      "path": "characters/role-138-80751e2e.json"
+    },
+    {
+      "key": "flintlock musket",
+      "path": "characters/role-139-d4b9e2b1.json"
+    },
+    {
+      "key": "percussion rifle",
+      "path": "characters/role-140-983880d1.json"
+    },
+    {
+      "key": "muzzle-loading field gun",
+      "path": "characters/role-141-118cd335.json"
+    },
+    {
+      "key": "gatling gun",
+      "path": "characters/role-142-e47af23c.json"
+    },
+    {
+      "key": "ironclad",
+      "path": "characters/role-143-5540b8fe.json"
+    },
+    {
+      "key": "dory",
+      "path": "characters/role-144-d7c6e8ed.json"
+    },
+    {
+      "key": "corinthian helmet",
+      "path": "characters/role-145-2287b702.json"
+    },
+    {
+      "key": "scorpio",
+      "path": "characters/role-147-5801c8b4.json"
+    },
+    {
+      "key": "khopesh",
+      "path": "characters/role-150-0ce92f1d.json"
+    },
+    {
+      "key": "assyrian bow",
+      "path": "characters/role-152-a11d1e0b.json"
+    },
+    {
+      "key": "repeating crossbow",
+      "path": "characters/role-153-ae610883.json"
+    },
+    {
+      "key": "pavise",
+      "path": "characters/role-154-4b58eb09.json"
+    },
+    {
+      "key": "poleaxe",
+      "path": "characters/role-155-1b71ff88.json"
+    },
+    {
+      "key": "dane axe",
+      "path": "characters/role-156-1cdf8a5b.json"
+    },
+    {
+      "key": "hand cannon",
+      "path": "characters/role-157-073a0f97.json"
+    },
+    {
+      "key": "shenbi crossbow",
+      "path": "characters/role-158-83166ae4.json"
+    },
+    {
+      "key": "contostephano",
+      "path": "characters/role-159-a46266b7.json"
+    },
+    {
+      "key": "lombard shield",
+      "path": "characters/role-160-fa2b37db.json"
+    },
+    {
+      "key": "springald",
+      "path": "characters/role-161-c2b3e67a.json"
+    },
+    {
+      "key": "bayonet",
+      "path": "characters/role-162-18572b62.json"
+    },
+    {
+      "key": "spanish tercio shield",
+      "path": "characters/role-163-7a93c612.json"
+    },
+    {
+      "key": "cuirass",
+      "path": "characters/role-164-40b74af3.json"
+    },
+    {
+      "key": "tanegashima matchlock",
+      "path": "characters/role-165-8c6f6375.json"
+    },
+    {
+      "key": "ottoman musket",
+      "path": "characters/role-166-bd25ced8.json"
+    },
+    {
+      "key": "naval culverin",
+      "path": "characters/role-167-c505cf60.json"
+    },
+    {
+      "key": "man-of-war",
+      "path": "characters/role-168-14df8029.json"
+    },
+    {
+      "key": "winchester model 1873",
+      "path": "characters/role-171-ed02b706.json"
+    },
+    {
+      "key": "enfield rifle",
+      "path": "characters/role-172-d5dfccf8.json"
+    },
+    {
+      "key": "berdan rifle",
+      "path": "characters/role-173-4e6b6aa1.json"
+    },
+    {
+      "key": "sharps rifle",
+      "path": "characters/role-174-1026001c.json"
+    },
+    {
+      "key": "breech-loading cannon",
+      "path": "characters/role-175-988aecb7.json"
+    },
+    {
+      "key": "steam ironclad",
+      "path": "characters/role-176-4738e562.json"
+    },
+    {
+      "key": "torpedo boat",
+      "path": "characters/role-177-ede4a5eb.json"
+    },
+    {
+      "key": "m3 grease gun",
+      "path": "characters/role-179-80364140.json"
+    },
+    {
+      "key": "m60 machine gun",
+      "path": "characters/role-180-49f93d06.json"
+    },
+    {
+      "key": "f-14 tomcat",
+      "path": "characters/role-181-16072b84.json"
+    },
+    {
+      "key": "mod. 1914",
+      "path": "characters/role-182-fcdfd2d1.json"
+    },
+    {
+      "key": "m1891",
+      "path": "characters/role-183-7481aac5.json"
+    },
+    {
+      "key": "m4a3e8",
+      "path": "characters/role-184-db6e5da3.json"
+    },
+    {
+      "key": "m26",
+      "path": "characters/role-185-1a7bb350.json"
+    },
+    {
+      "key": "m1a1",
+      "path": "characters/role-186-409b00dc.json"
+    },
+    {
+      "key": "ha-go",
+      "path": "characters/role-187-ea0eeeb4.json"
+    },
+    {
+      "key": "t-34/76",
+      "path": "characters/role-188-94a9f9dc.json"
+    },
+    {
+      "key": "amx-13",
+      "path": "characters/role-189-9cfe0fdb.json"
+    },
+    {
+      "key": "f-16a",
+      "path": "characters/role-190-537adb88.json"
+    },
+    {
+      "key": "m1888",
+      "path": "characters/role-191-0e9bb464.json"
+    },
+    {
+      "key": "no. 1 mk iii",
+      "path": "characters/role-192-5966a49d.json"
+    },
+    {
+      "key": "kp/-31",
+      "path": "characters/role-193-61b61984.json"
+    },
+    {
+      "key": "type 56",
+      "path": "characters/role-194-96ab017b.json"
+    },
+    {
+      "key": "m60a1",
+      "path": "characters/role-195-72bae02b.json"
+    },
+    {
+      "key": "m4",
+      "path": "characters/role-196-0e5bc0a6.json"
+    },
+    {
+      "key": "smle mk iii",
+      "path": "characters/role-197-7c4568c0.json"
+    },
+    {
+      "key": "gew 88",
+      "path": "characters/role-198-d577dc26.json"
+    },
+    {
+      "key": "bf 109",
+      "path": "characters/role-199-54312c43.json"
+    },
+    {
+      "key": "m1",
+      "path": "characters/role-200-ae23b94c.json"
+    },
+    {
+      "key": "type 38",
+      "path": "characters/role-201-20f1463b.json"
+    },
+    {
+      "key": "panzerkampfwagen iv",
+      "path": "characters/role-202-2f324d4b.json"
+    },
+    {
+      "key": "t-34",
+      "path": "characters/role-203-7f5f9bb9.json"
+    },
+    {
+      "key": "fiat revelli mod. 1914",
+      "path": "characters/role-204-b333bddd.json"
+    },
+    {
+      "key": "ft",
+      "path": "characters/role-205-d352dbdf.json"
+    },
+    {
+      "key": "八九式 i-go",
+      "path": "characters/role-206-f13e5e07.json"
+    },
+    {
+      "key": "vickers .303",
+      "path": "characters/role-207-75d2c259.json"
+    },
+    {
+      "key": "mas-36",
+      "path": "characters/role-208-efb371cb.json"
+    }
+  ]
+}
