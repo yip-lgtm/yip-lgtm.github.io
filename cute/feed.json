@@ -48,7 +48,7 @@
         "nation": "su",
         "layer": "land",
         "history": "1891年已列裝的栓式步槍，一次大戰同內戰都係紅軍同白軍的底子。內戰裡決定鐵路樞紐的係機槍、野砲同裝甲列車，唔係呢支槍的改型。",
-        "portrait": "portraits/mosin.jpg"
+        "portrait": "novel-covers/role-183-m1891-riga.png"
       },
       "dossierUrl": "dossiers/1918-7c5211ed9d.json",
       "place": {
@@ -328,7 +328,7 @@
         "nation": "us",
         "layer": "air",
         "history": "1978年已列裝的美軍戰鬥機，科索沃戰爭期間配屬北約空中部隊，用於制空與對地打擊。",
-        "portrait": "portraits/f16.jpg"
+        "portrait": "novel-covers/role-190-f16a-kosovo-era.png"
       },
       "dossierUrl": "dossiers/1999-7f89dd07e1.json",
       "place": {
@@ -580,7 +580,7 @@
         "nation": "de",
         "layer": "air",
         "history": "做為納粹德國空軍的主力單座戰鬥機，Bf 109在歐洲戰場上肩負制空任務，與盟軍戰機交戰。",
-        "portrait": "portraits/bf109.jpg"
+        "portrait": "novel-covers/role-199-bf109-battle-of-britain.png"
       },
       "dossierUrl": "dossiers/1939-f9da16f270.json",
       "place": {
@@ -720,7 +720,7 @@
         "nation": "jp",
         "layer": "land",
         "history": "三八式步槍是日本陸軍在二戰前的主力步槍，以其可靠性和精確度聞名，被廣泛用於步兵班及前線作戰。",
-        "portrait": "portraits/type38.jpg"
+        "portrait": "novel-covers/role-201-type38-northern-expedition.png"
       },
       "dossierUrl": "dossiers/1926-7789ac7bba.json",
       "place": {
@@ -1504,7 +1504,7 @@
         "nation": "il",
         "layer": "land",
         "history": "梅卡瓦三型是以色列陸軍的主戰坦克，負責裝甲正面作戰、突破與護衛，並與步兵及支援車輛協同行動。",
-        "portrait": "portraits/merkava.jpg"
+        "portrait": "novel-covers/role-222-merkava-iii-2006.png"
       },
       "dossierUrl": "dossiers/2006-460696bb16.json",
       "place": {
@@ -1532,7 +1532,7 @@
         "nation": "il",
         "layer": "land",
         "history": "梅卡瓦主戰坦克是以色列陸軍當時的核心裝甲載具，負責正面突破與裝甲防衛，並可和步兵、裝甲車及炮兵協同，構成地面部隊的主要坦克火力。",
-        "portrait": "portraits/merkava.jpg"
+        "portrait": "novel-covers/role-223-merkava-mk1-1982.png"
       },
       "dossierUrl": "dossiers/1982-370a6b6b61.json",
       "place": {

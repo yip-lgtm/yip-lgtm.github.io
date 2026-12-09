@@ -1,0 +1,119 @@
+{
+  "title": "銅與碲｜角色獨立立繪",
+  "date": "2026-12-09",
+  "style": "二次元動漫輕小說插圖",
+  "aspect_ratio": "2:3",
+  "resolution": "1664x2496",
+  "images": [
+    {
+      "role_index": 2,
+      "role_slug": "role-002-45fdcd3e",
+      "name": "A7V",
+      "designation": "Sturmpanzerwagen A7V",
+      "battle_context": "Villers-Bretonneux, 1918",
+      "filename": "role-002-a7v-villers-bretonneux.png",
+      "url": "/cute/novel-covers/role-002-a7v-villers-bretonneux.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-002-a7v-villers-bretonneux.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 3,
+      "role_slug": "role-003-e5cf9210",
+      "name": "勒貝爾班",
+      "designation": "Lebel / Berthier",
+      "battle_context": "凡爾登戰役, 1916（型號參戰未證實）",
+      "filename": "role-003-lebel-berthier-verdun.png",
+      "url": "/cute/novel-covers/role-003-lebel-berthier-verdun.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-003-lebel-berthier-verdun.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 4,
+      "role_slug": "role-004-90d410ff",
+      "name": "毛瑟G98步槍",
+      "designation": "Gewehr 98",
+      "battle_context": "坦佩雷戰役, 1918（型號參戰未證實）",
+      "filename": "role-004-gewehr98-tampere.png",
+      "url": "/cute/novel-covers/role-004-gewehr98-tampere.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-004-gewehr98-tampere.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 5,
+      "role_slug": "role-005-4e66745c",
+      "name": "MG 08重機槍",
+      "designation": "MG 08",
+      "battle_context": "索姆河戰役, 1916",
+      "filename": "role-005-mg08-somme.png",
+      "url": "/cute/novel-covers/role-005-mg08-somme.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-005-mg08-somme.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 183,
+      "role_slug": "role-183-7481aac5",
+      "name": "莫辛-納甘M1891步槍",
+      "designation": "M1891",
+      "battle_context": "里加戰事, 1919",
+      "filename": "role-183-m1891-riga.png",
+      "url": "/cute/novel-covers/role-183-m1891-riga.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-183-m1891-riga.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 190,
+      "role_slug": "role-190-537adb88",
+      "name": "F-16戰鬥機",
+      "designation": "F-16A",
+      "battle_context": "科索沃空戰, 1999（A型參戰未證實）",
+      "filename": "role-190-f16a-kosovo-era.png",
+      "url": "/cute/novel-covers/role-190-f16a-kosovo-era.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-190-f16a-kosovo-era.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 199,
+      "role_slug": "role-199-54312c43",
+      "name": "梅塞施密特Bf 109戰鬥機",
+      "designation": "Bf 109",
+      "battle_context": "不列顛空戰, 1940",
+      "filename": "role-199-bf109-battle-of-britain.png",
+      "url": "/cute/novel-covers/role-199-bf109-battle-of-britain.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-199-bf109-battle-of-britain.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 201,
+      "role_slug": "role-201-20f1463b",
+      "name": "三八式步槍",
+      "designation": "Type 38",
+      "battle_context": "北伐戰爭年代背景, 1926（型號參戰未證實）",
+      "filename": "role-201-type38-northern-expedition.png",
+      "url": "/cute/novel-covers/role-201-type38-northern-expedition.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-201-type38-northern-expedition.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 222,
+      "role_slug": "role-222-7c822929",
+      "name": "梅卡瓦三型主戰坦克",
+      "designation": "Merkava III",
+      "battle_context": "黎巴嫩戰爭, 2006",
+      "filename": "role-222-merkava-iii-2006.png",
+      "url": "/cute/novel-covers/role-222-merkava-iii-2006.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-222-merkava-iii-2006.png",
+      "replacement_mode": "dedicated_role_path"
+    },
+    {
+      "role_index": 223,
+      "role_slug": "role-223-31f44ea6",
+      "name": "梅卡瓦主戰坦克",
+      "designation": "Merkava Mark I",
+      "battle_context": "黎巴嫩戰爭, 1982",
+      "filename": "role-223-merkava-mk1-1982.png",
+      "url": "/cute/novel-covers/role-223-merkava-mk1-1982.png",
+      "gallery_portrait_url": "/cute/novel-covers/role-223-merkava-mk1-1982.png",
+      "replacement_mode": "dedicated_role_path"
+    }
+  ]
+}

@@ -26,7 +26,7 @@
    "pen": 36,
    "armor": 36,
    "history": "德國一戰少量超重突擊車，乘員擁擠，越壕能力差。數量從來沒有贏過結構。",
-   "portrait": "portraits/a7v.jpg"
+   "portrait": "novel-covers/role-002-a7v-villers-bretonneux.png"
   },
   {
    "id": "lebel",
@@ -40,7 +40,7 @@
    "pen": 18,
    "armor": 8,
    "history": "法國一戰步兵的底色。單兵射速打不開鐵絲網，缺口要靠砲兵與鐵路送來的預備隊。",
-   "portrait": "portraits/lebel.jpg"
+   "portrait": "novel-covers/role-003-lebel-berthier-verdun.png"
   },
   {
    "id": "g98",
@@ -54,7 +54,7 @@
    "pen": 20,
    "armor": 8,
    "history": "德軍一戰制式步槍。精準，但班的火力來自機槍，不是排隊齊射。",
-   "portrait": "portraits/g98.jpg"
+   "portrait": "novel-covers/role-004-gewehr98-tampere.png"
   },
   {
    "id": "mg08",
@@ -68,7 +68,7 @@
    "pen": 26,
    "armor": 12,
    "history": "馬克沁機槍的德軍型。索姆河與馬恩河以後，步兵衝鋒先要解決的是它的彈藥與射手，不是旗幟。",
-   "portrait": "portraits/mg08.jpg"
+   "portrait": "novel-covers/role-005-mg08-somme.png"
   },
   {
    "id": "soixante",

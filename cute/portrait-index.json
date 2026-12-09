@@ -1,11 +1,11 @@
 {
  "portraits": {
   "renaultft": "portraits/ft.jpg",
-  "sturmpanzerwagena7v": "portraits/a7v.jpg",
-  "a7v": "portraits/a7v.jpg",
-  "lebelberthier": "portraits/lebel.jpg",
-  "gewehr98": "portraits/g98.jpg",
-  "mg08": "portraits/mg08.jpg",
+  "sturmpanzerwagena7v": "novel-covers/role-002-a7v-villers-bretonneux.png",
+  "a7v": "novel-covers/role-002-a7v-villers-bretonneux.png",
+  "lebelberthier": "novel-covers/role-003-lebel-berthier-verdun.png",
+  "gewehr98": "novel-covers/role-004-gewehr98-tampere.png",
+  "mg08": "novel-covers/role-005-mg08-somme.png",
   "canonde75modele1897": "portraits/soixante.jpg",
   "77cmfk96na": "portraits/fk96.jpg",
   "marki": "portraits/mark1.jpg",
