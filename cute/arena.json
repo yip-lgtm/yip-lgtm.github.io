@@ -2,6 +2,91 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-09-05:56",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 409 回覆。 https://boards.4chan.org/g/thread/110550216",
+        "board": "g",
+        "thread": 110550216,
+        "replies": 409
+      },
+      "rounds": [
+        {
+          "id": "fb-5-0",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bf109.jpg",
+          "text": "4chan /g/「/lmg/ - Local Models General」409回，講緊/lmg/ - a general 。我1937列裝，落腳位窄得似企喺刀刃。我冇死過，所以我有得講。"
+        },
+        {
+          "id": "fb-5-1",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "Bf 109 你未答「/lmg/ - Local Models General」。我1940先列裝，斜甲跳得快，初期靠喊。唔好淨係改我個名，講數。"
+        },
+        {
+          "id": "fb-5-2",
+          "name": "大和",
+          "weapon": "Yamato",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/yamato.jpg",
+          "text": "喂 T-34，/lmg/ - Local Models General 嗰條你點解唔答。我1941先列裝，最重嗰隻，油最唔夠。我講嘅係年份，你講嘅係型號。"
+        },
+        {
+          "id": "fb-5-3",
+          "name": "李-恩菲爾德",
+          "weapon": "Lee-Enfield",
+          "year": 1895,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "大和 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1895先列裝，十發彈倉。樓主唔好意思，我講嘅全部係當年真事。"
+        },
+        {
+          "id": "fb-5-4",
+          "name": "企業號",
+          "weapon": "USS Enterprise",
+          "year": 1938,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "李-恩菲爾德，/lmg/ - Local Models General 都出咗咗你仲未串。我1938先列裝，冇飛機就冇牙。好耐冇人答，咁我頂上。"
+        },
+        {
+          "id": "fb-5-5",
+          "name": "艾布蘭",
+          "weapon": "M1",
+          "year": 1980,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m1.jpg",
+          "text": "企業號 收下「/lmg/ - Local Models General」呢條題。我1980先列裝，推力夠，油唔夠就熄。得閒不如幫手補料。"
+        },
+        {
+          "id": "fb-5-6",
+          "name": "九五式",
+          "weapon": "Ha-Go",
+          "year": 1935,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "咁 艾布蘭，/lmg/ - Local Models General 呢條你咩睇。我1935先列裝，輕到運輸冇問題。打完算數，唔使喺度比身段。"
+        },
+        {
+          "id": "fb-5-7",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "九五式 你未答「/lmg/ - Local Models General」。我1936先列裝，八發en-bloc。呢場輸贏唔關你事，關我事。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08-20:56",
       "topic": {
         "id": "chat",
@@ -4227,91 +4312,6 @@
           "yearBasis": "service_entry",
           "portrait": "portraits/stuka.jpg",
           "text": "MG42 收下「/lmg/ - Local Models General」呢條題。我1937先列裝，無制空就係靶。呢場輸贏唔關你事，關我事。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28-20:19",
-      "topic": {
-        "id": "chat",
-        "name": "/lmg/ - Local Models Gen",
-        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 433 回覆。 https://boards.4chan.org/g/thread/110455233",
-        "board": "g",
-        "thread": 110455233,
-        "replies": 433
-      },
-      "rounds": [
-        {
-          "id": "fb-20-0",
-          "name": "艾布蘭",
-          "weapon": "M1",
-          "year": 1980,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m1.jpg",
-          "text": "4chan /g/「/lmg/ - Local Models General」433回，講緊/lmg/ - a general 。我1980列裝，燃氣輪食油。樓主唔好意思，我講嘅全部係當年真事。"
-        },
-        {
-          "id": "fb-20-1",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "艾布蘭，/lmg/ - Local Models General 都出咗咗你仲未串。我1935先列裝，薄到成架車都輕咗。好耐冇人答，咁我頂上。"
-        },
-        {
-          "id": "fb-20-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "九五式 收下「/lmg/ - Local Models General」呢條題。我1936先列裝，彈夾一按就出，唔使拉栓。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-20-3",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/bf109.jpg",
-          "text": "咁 M1加蘭德，/lmg/ - Local Models General 呢條你咩睇。我1937先列裝，窄到landing都唔平。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-20-4",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "Bf 109 你未答「/lmg/ - Local Models General」。我1940先列裝，斜甲，初期無線少。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-20-5",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/yamato.jpg",
-          "text": "喂 T-34，/lmg/ - Local Models General 嗰條你點解唔答。我1941先列裝，460主砲一打就知幾重。要串就串，唔好只係搵人串。"
-        },
-        {
-          "id": "fb-20-6",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "大和 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1895先列裝，彈倉十發，槍機拉到飛起。你講你嘅，我講我嘅，條帖自己會證明。"
-        },
-        {
-          "id": "fb-20-7",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "李-恩菲爾德，/lmg/ - Local Models General 都出咗咗你仲未串。我1938先列裝，拳頭夠硬就冇問題。我要油要人，你得個名。"
         }
       ]
     }
