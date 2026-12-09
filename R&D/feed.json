@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-09-16",
+ "generated_utc": "2026-12-10",
  "reports": [
+  {
+   "stamp": "2026-12-10",
+   "title_zh": "二十秒把水泥「熔」出來：微波碳等離子體液相熟料，能否同時解決燃料排放與石灰石排放？",
+   "title_en": "Clinker in twenty seconds: can microwave–carbon-plasma liquid-phase cement tackle both fuel and limestone emissions?",
+   "url": "/R&D/reports/2026-12-10.html",
+   "cjk": 9910,
+   "bytes": 86485,
+   "sources": 14,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-09-16",
    "title_zh": "富錳鋰正極並非「氧反應轉錳反應」：全電池千次循環未見體相錳還原",

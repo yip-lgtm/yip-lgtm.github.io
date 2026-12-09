@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-labelledby="t1 d1">
+  <title id="t1">回轉窯固相路徑 vs 微波碳等離子體液相路徑 / Rotary kiln solid-state route vs microwave-carbon-plasma liquid-phase route</title>
+  <desc id="d1">Side-by-side process comparison: conventional kiln ~1450 °C, about one hour, less than 30% melt; MCP up to 2400 °C, about 20 s, liquid phase, electrified; both yield OPC clinker phases.</desc>
+  <rect width="1000" height="700" fill="#0c0c0c"/>
+  <text x="500" y="38" text-anchor="middle" fill="#ffffff" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="600">圖解 1／Fig. 1　兩條熟料路徑：固相長時 vs 液相秒級</text>
+  <text x="500" y="62" text-anchor="middle" fill="#8a8a8a" font-family="Noto Sans CJK TC, sans-serif" font-size="13">Two clinkering routes: hours in the solid state vs ~20 seconds in the liquid phase · Zheng et al., Nature 660, 92–98 (2026)</text>
+
+  <!-- left panel -->
+  <rect x="30" y="85" width="455" height="500" rx="14" fill="#141414" stroke="#3a3a3a"/>
+  <text x="257" y="118" text-anchor="middle" fill="#f0a35e" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="600">傳統回轉窯 / Conventional rotary kiln</text>
+  <g font-family="Noto Sans CJK TC, sans-serif" font-size="14" fill="#e6e6e6">
+    <rect x="60" y="140" width="395" height="52" rx="8" fill="#1d1d1d" stroke="#333"/>
+    <text x="257" y="162" text-anchor="middle">原料：石灰石 + 黏土 / Limestone + clay</text>
+    <text x="257" y="182" text-anchor="middle" fill="#9a9a9a" font-size="12">碳酸鹽分解釋出製程 CO₂ / carbonate releases process CO₂</text>
+    <text x="257" y="214" text-anchor="middle" fill="#f0a35e" font-size="20">↓</text>
+
+    <rect x="60" y="226" width="395" height="96" rx="8" fill="#2a1d12" stroke="#f0a35e"/>
+    <text x="257" y="250" text-anchor="middle" font-weight="600">化石燃料火焰加熱 / Fossil-fuel flame</text>
+    <text x="257" y="274" text-anchor="middle">約 1,450 °C · 約 1 小時 / ~1,450 °C · ~1 hour</text>
+    <text x="257" y="296" text-anchor="middle" fill="#cfcfcf" font-size="12">固相反應為主；最熱區熔化 &lt;30% / mostly solid-state; &lt;30% melts</text>
+    <text x="257" y="314" text-anchor="middle" fill="#cfcfcf" font-size="12">火焰與料床溫差可達約 600 °C / gas–bed gap up to ~600 °C</text>
+    <text x="257" y="344" text-anchor="middle" fill="#f0a35e" font-size="20">↓</text>
+
+    <rect x="60" y="356" width="395" height="52" rx="8" fill="#1d1d1d" stroke="#333"/>
+    <text x="257" y="378" text-anchor="middle">熟料：阿利特、貝利特、鋁酸鹽、鐵鋁酸鹽</text>
+    <text x="257" y="396" text-anchor="middle" fill="#9a9a9a" font-size="12">Clinker: alite, belite, aluminate, ferrite</text>
+    <text x="257" y="430" text-anchor="middle" fill="#f0a35e" font-size="20">↓</text>
+
+    <rect x="60" y="442" width="395" height="52" rx="8" fill="#1d1d1d" stroke="#333"/>
+    <text x="257" y="464" text-anchor="middle">粉磨 + 石膏 → 普通波特蘭水泥</text>
+    <text x="257" y="482" text-anchor="middle" fill="#9a9a9a" font-size="12">Grind + gypsum → ordinary Portland cement</text>
+  </g>
+  <text x="257" y="530" text-anchor="middle" fill="#f0a35e" font-family="Noto Sans CJK TC, sans-serif" font-size="14">能耗一般 &gt;3 GJ/t 熟料 · 熱效率一般 &lt;60%</text>
+  <text x="257" y="552" text-anchor="middle" fill="#cfcfcf" font-family="Noto Sans CJK TC, sans-serif" font-size="12">Energy generally &gt;3 GJ/t clinker · efficiency generally &lt;60%</text>
+  <text x="257" y="574" text-anchor="middle" fill="#cfcfcf" font-family="Noto Sans CJK TC, sans-serif" font-size="12">約 900 kg CO₂/t 熟料（原料 509 + 能源 365 + 其他 53）</text>
+
+  <!-- right panel -->
+  <rect x="515" y="85" width="455" height="500" rx="14" fill="#141414" stroke="#3a3a3a"/>
+  <text x="742" y="118" text-anchor="middle" fill="#7fb0ff" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="600">微波碳等離子體 / Microwave–carbon plasma (MCP)</text>
+  <g font-family="Noto Sans CJK TC, sans-serif" font-size="14" fill="#e6e6e6">
+    <rect x="545" y="140" width="395" height="52" rx="8" fill="#1d1d1d" stroke="#333"/>
+    <text x="742" y="162" text-anchor="middle">原料：傳統生料 或 回收水化水泥漿</text>
+    <text x="742" y="182" text-anchor="middle" fill="#9a9a9a" font-size="12">Feed: raw meal OR hydrated cement paste from waste</text>
+    <text x="742" y="214" text-anchor="middle" fill="#7fb0ff" font-size="20">↓</text>
+
+    <rect x="545" y="226" width="395" height="96" rx="8" fill="#0f1c2e" stroke="#7fb0ff"/>
+    <text x="742" y="250" text-anchor="middle" font-weight="600">微波 + 短碳纖維 → 纖維尖端放電 → 等離子體</text>
+    <text x="742" y="274" text-anchor="middle">局部最高約 2,400 °C · 約 20 秒 / up to ~2,400 °C · ~20 s</text>
+    <text x="742" y="296" text-anchor="middle" fill="#cfcfcf" font-size="12">原料液化 → 液相反應 → 快速冷卻結晶 / liquefies → crystallizes</text>
+    <text x="742" y="314" text-anchor="middle" fill="#cfcfcf" font-size="12">粉料:纖維 ≥ 1:1 · 細磨 D50 &lt; 10 μm · 快速冷卻</text>
+    <text x="742" y="344" text-anchor="middle" fill="#7fb0ff" font-size="20">↓</text>
+
+    <rect x="545" y="356" width="395" height="52" rx="8" fill="#1d1d1d" stroke="#333"/>
+    <text x="742" y="378" text-anchor="middle">同樣的熟料礦物相；表面無序提高水化反應性</text>
+    <text x="742" y="396" text-anchor="middle" fill="#9a9a9a" font-size="12">Same clinker phases; surface disorder raises reactivity</text>
+    <text x="742" y="430" text-anchor="middle" fill="#7fb0ff" font-size="20">↓</text>
+
+    <rect x="545" y="442" width="395" height="52" rx="8" fill="#1d1d1d" stroke="#333"/>
+    <text x="742" y="464" text-anchor="middle">篩出碳纖維（可重用）→ 粉磨 + 石膏 → 水泥</text>
+    <text x="742" y="482" text-anchor="middle" fill="#9a9a9a" font-size="12">Sieve out fibres (reusable) → grind + gypsum → cement</text>
+  </g>
+  <text x="742" y="530" text-anchor="middle" fill="#7fb0ff" font-family="Noto Sans CJK TC, sans-serif" font-size="14">能耗約 2.5 GJ/t 熟料 · 加熱效率最高約 80%</text>
+  <text x="742" y="552" text-anchor="middle" fill="#cfcfcf" font-family="Noto Sans CJK TC, sans-serif" font-size="12">Energy ~2.5 GJ/t clinker · heating efficiency up to ~80%</text>
+  <text x="742" y="574" text-anchor="middle" fill="#cfcfcf" font-family="Noto Sans CJK TC, sans-serif" font-size="12">回收漿 + 再生電力：約 80–86 kg CO₂/t（見正文口徑）</text>
+
+  <!-- bottom note -->
+  <rect x="30" y="600" width="940" height="80" rx="12" fill="#101010" stroke="#2a2a2a"/>
+  <text x="500" y="628" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="14">核心轉變：不是換一種水泥，而是換一種「到達熟料」的熱路徑 —— 產物仍屬普通波特蘭水泥規格。</text>
+  <text x="500" y="652" text-anchor="middle" fill="#9a9a9a" font-family="Noto Sans CJK TC, sans-serif" font-size="13">The change is the thermal route to clinker, not the product: output remains within ordinary Portland cement specifications.</text>
+  <text x="500" y="672" text-anchor="middle" fill="#777" font-family="Noto Sans CJK TC, sans-serif" font-size="11">圖中數字均取自論文正文修訂稿、補充資料、同行評審回覆或柏克萊官方新聞；未加入外推值。</text>
+</svg>

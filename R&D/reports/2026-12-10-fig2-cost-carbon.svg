@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="t2 d2">
+  <title id="t2">成本與碳足跡情境對照 / Cost and carbon-footprint scenarios</title>
+  <desc id="d2">Levelized cost of MCP cement vs electricity price, heating efficiency and plant scale, and CO2 per tonne under conventional, US-grid and renewable scenarios. All values as reported by the authors.</desc>
+  <rect width="1000" height="760" fill="#0c0c0c"/>
+  <text x="500" y="36" text-anchor="middle" fill="#ffffff" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="600">圖解 2／Fig. 2　成本由電價決定，碳減幅由原料與電力共同決定</text>
+  <text x="500" y="60" text-anchor="middle" fill="#8a8a8a" font-family="Noto Sans CJK TC, sans-serif" font-size="13">Cost is driven by electricity price; carbon cuts come from feedstock and power together · authors' TEA/LCA</text>
+
+  <rect x="30" y="80" width="940" height="330" rx="14" fill="#141414" stroke="#3a3a3a"/>
+  <text x="50" y="110" fill="#7fb0ff" font-family="Noto Sans CJK TC, sans-serif" font-size="17" font-weight="600">A. 平準化生產成本 / Levelized production cost（US$/t）</text>
+  <line x1="70" y1="360" x2="950" y2="360" stroke="#555"/>
+
+  <rect x="95" y="278.75" width="70" height="81.25" fill="#f0a35e"/>
+  <text x="130" y="270" text-anchor="middle" fill="#f0a35e" font-family="sans-serif" font-size="15" font-weight="600">~50</text>
+  <text x="130" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">傳統水泥</text>
+  <text x="130" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">Conventional</text>
+
+  <rect x="205" y="233.25" width="70" height="126.75" fill="#7fb0ff"/>
+  <text x="240" y="224" text-anchor="middle" fill="#7fb0ff" font-family="sans-serif" font-size="15" font-weight="600">~78</text>
+  <text x="240" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">MCP 基準</text>
+  <text x="240" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">$0.07/kWh</text>
+
+  <rect x="315" y="286.06" width="70" height="73.94" fill="#5f93e0"/>
+  <text x="350" y="277" text-anchor="middle" fill="#9cc2ff" font-family="sans-serif" font-size="15" font-weight="600">~45.5</text>
+  <text x="350" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">電價 $0.04</text>
+  <text x="350" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">$0.04/kWh</text>
+
+  <rect x="425" y="297.44" width="70" height="62.56" fill="#5f93e0"/>
+  <text x="460" y="288" text-anchor="middle" fill="#9cc2ff" font-family="sans-serif" font-size="15" font-weight="600">~38.5</text>
+  <text x="460" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">電價 $0.02</text>
+  <text x="460" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">$0.02/kWh</text>
+
+  <rect x="560" y="240.4" width="70" height="119.6" fill="#5fd08a"/>
+  <text x="595" y="231" text-anchor="middle" fill="#5fd08a" font-family="sans-serif" font-size="15" font-weight="600">73.6</text>
+  <text x="595" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">加熱效率 90%</text>
+  <text x="595" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">efficiency 90%</text>
+
+  <rect x="670" y="207.74" width="70" height="152.26" fill="#3fa86a"/>
+  <text x="705" y="199" text-anchor="middle" fill="#8fe0ae" font-family="sans-serif" font-size="15" font-weight="600">93.7</text>
+  <text x="705" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">加熱效率 65%</text>
+  <text x="705" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">efficiency 65%</text>
+
+  <rect x="780" y="223.99" width="70" height="136.01" fill="#c58af9"/>
+  <text x="815" y="215" text-anchor="middle" fill="#c58af9" font-family="sans-serif" font-size="15" font-weight="600">~83.7</text>
+  <text x="815" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">小規模廠</text>
+  <text x="815" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">small plant</text>
+
+  <rect x="875" y="243" width="70" height="117" fill="#a56fe0"/>
+  <text x="910" y="234" text-anchor="middle" fill="#d3b0ff" font-family="sans-serif" font-size="15" font-weight="600">~72</text>
+  <text x="910" y="382" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="12">500 萬 t/年</text>
+  <text x="910" y="398" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">5 Mt/yr</text>
+
+  <rect x="30" y="425" width="940" height="320" rx="14" fill="#141414" stroke="#3a3a3a"/>
+  <text x="50" y="455" fill="#5fd08a" font-family="Noto Sans CJK TC, sans-serif" font-size="17" font-weight="600">B. 每噸 CO₂ / CO₂ per tonne（kg）</text>
+  <line x1="70" y1="690" x2="950" y2="690" stroke="#555"/>
+
+  <!-- conventional 900 = materials 509 + energy 365 + ops 53 ; 0.21 px/kg -->
+  <rect x="130" y="583.11" width="120" height="106.89" fill="#f0a35e"/>
+  <rect x="130" y="506.46" width="120" height="76.65" fill="#c97a3a"/>
+  <rect x="130" y="495.33" width="120" height="11.13" fill="#8a5226"/>
+  <text x="190" y="486" text-anchor="middle" fill="#f0a35e" font-family="sans-serif" font-size="16" font-weight="600">~900</text>
+  <text x="190" y="640" text-anchor="middle" fill="#111" font-family="Noto Sans CJK TC, sans-serif" font-size="12">原料 509</text>
+  <text x="190" y="548" text-anchor="middle" fill="#ffffff" font-family="Noto Sans CJK TC, sans-serif" font-size="12">能源 365</text>
+  <text x="262" y="503" fill="#cfcfcf" font-family="Noto Sans CJK TC, sans-serif" font-size="11">其他 53</text>
+  <text x="190" y="712" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="13">傳統水泥</text>
+  <text x="190" y="730" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">Conventional</text>
+
+  <!-- grid: 40% of 900 = 360 -->
+  <rect x="400" y="614.4" width="120" height="75.6" fill="#7fb0ff"/>
+  <text x="460" y="596" text-anchor="middle" fill="#7fb0ff" font-family="Noto Sans CJK TC, sans-serif" font-size="15" font-weight="600">≈ 基準的 40%</text>
+  <text x="460" y="612" text-anchor="middle" fill="#9cc2ff" font-family="sans-serif" font-size="11">≈40% of benchmark</text>
+  <text x="460" y="712" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="13">MCP + 回收漿 + 美國平均電網</text>
+  <text x="460" y="730" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">Recycled paste + US avg grid (0.37 kg/kWh)</text>
+
+  <rect x="670" y="671.94" width="120" height="18.06" fill="#5fd08a"/>
+  <text x="730" y="662" text-anchor="middle" fill="#5fd08a" font-family="sans-serif" font-size="16" font-weight="600">~86</text>
+  <text x="730" y="712" text-anchor="middle" fill="#e6e6e6" font-family="Noto Sans CJK TC, sans-serif" font-size="13">MCP + 回收漿 + 再生電力</text>
+  <text x="730" y="730" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">Recycled paste + renewable power (one reply: 80)</text>
+</svg>
