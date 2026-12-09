@@ -1,7 +1,7 @@
 {
   "source": "role-manifest-235.json",
   "min_han_character_count": 7000,
-  "count": 202,
+  "count": 219,
   "items": [
     {
       "key": "renault ft",
@@ -804,12 +804,80 @@
       "path": "characters/role-215-8a835a05.json"
     },
     {
+      "key": "f-86f",
+      "path": "characters/role-216-25074d62.json"
+    },
+    {
       "key": "bmp-2",
       "path": "characters/role-217-394dedc8.json"
     },
     {
       "key": "051型",
       "path": "characters/role-218-6f2149cb.json"
+    },
+    {
+      "key": "type 59",
+      "path": "characters/role-219-6e65d7c3.json"
+    },
+    {
+      "key": "殲-6",
+      "path": "characters/role-220-29f3497c.json"
+    },
+    {
+      "key": "t-62",
+      "path": "characters/role-221-886a9406.json"
+    },
+    {
+      "key": "merkava iii",
+      "path": "characters/role-222-7c822929.json"
+    },
+    {
+      "key": "merkava mark 1",
+      "path": "characters/role-223-31f44ea6.json"
+    },
+    {
+      "key": "j-8 ii",
+      "path": "characters/role-224-49f595fe.json"
+    },
+    {
+      "key": "challenger 2",
+      "path": "characters/role-225-ec8f62d1.json"
+    },
+    {
+      "key": "bm-21 grad",
+      "path": "characters/role-226-151e24da.json"
+    },
+    {
+      "key": "t-72b",
+      "path": "characters/role-227-3c8e051a.json"
+    },
+    {
+      "key": "merkava iv",
+      "path": "characters/role-228-8c873cca.json"
+    },
+    {
+      "key": "uss constitution",
+      "path": "characters/role-229-58a3fda2.json"
+    },
+    {
+      "key": "pattern 1757 musket",
+      "path": "characters/role-230-54ed58d2.json"
+    },
+    {
+      "key": "pattern 1795 musket",
+      "path": "characters/role-231-67445e33.json"
+    },
+    {
+      "key": "fusil d'infanterie modèle 1777",
+      "path": "characters/role-232-ce8266b3.json"
+    },
+    {
+      "key": "mons meg",
+      "path": "characters/role-233-1245c6d2.json"
+    },
+    {
+      "key": "宋制霹靂砲",
+      "path": "characters/role-234-7285b306.json"
     }
   ]
 }
