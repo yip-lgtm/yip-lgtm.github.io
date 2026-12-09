@@ -1,7 +1,7 @@
 {
   "source": "role-manifest-235.json",
   "min_han_character_count": 7000,
-  "count": 193,
+  "count": 202,
   "items": [
     {
       "key": "renault ft",
@@ -774,6 +774,42 @@
     {
       "key": "mas-36",
       "path": "characters/role-208-efb371cb.json"
+    },
+    {
+      "key": "b.r.20",
+      "path": "characters/role-209-c0c56435.json"
+    },
+    {
+      "key": "m3",
+      "path": "characters/role-210-862a51f8.json"
+    },
+    {
+      "key": "uh-1",
+      "path": "characters/role-211-486657d4.json"
+    },
+    {
+      "key": "t-55",
+      "path": "characters/role-212-2d0f39ba.json"
+    },
+    {
+      "key": "m4a1",
+      "path": "characters/role-213-11d8283a.json"
+    },
+    {
+      "key": "m48",
+      "path": "characters/role-214-8a9f884d.json"
+    },
+    {
+      "key": "59式",
+      "path": "characters/role-215-8a835a05.json"
+    },
+    {
+      "key": "bmp-2",
+      "path": "characters/role-217-394dedc8.json"
+    },
+    {
+      "key": "051型",
+      "path": "characters/role-218-6f2149cb.json"
     }
   ]
 }
