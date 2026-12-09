@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" role="img" aria-labelledby="t1 d1">
+  <title id="t1">LMR redox misconception vs full-cell evidence</title>
+  <desc id="d1">Left: old view that oxygen redox converts to manganese redox and drives voltage fade. Right: full-cell finding that voltage fade and bulk Mn reduction are decoupled; bulk HS-Mn3+ appears only after half-cell relithiation.</desc>
+  <rect width="980" height="560" fill="#0c0c0c"/>
+  <text x="490" y="36" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, PingFang HK, sans-serif" font-size="20" font-weight="600">圖解 1／Fig. 1　舊解釋 vs 全電池證據（僅標論文已驗證結論）</text>
+  <text x="490" y="58" text-anchor="middle" fill="#8a8a8a" font-family="sans-serif" font-size="12">Source: Kwok et al., Energy Environ. Sci. (2026) — no invented quantities</text>
+
+  <!-- Left panel -->
+  <rect x="28" y="80" width="440" height="430" rx="16" fill="#141414" stroke="#333"/>
+  <text x="248" y="112" text-anchor="middle" fill="#d0a85f" font-family="sans-serif" font-size="16" font-weight="600">舊主流解釋（半電池語境）</text>
+  <text x="248" y="134" text-anchor="middle" fill="#8a8a8a" font-family="sans-serif" font-size="12">Prevailing half-cell narrative (~25 years)</text>
+
+  <rect x="70" y="160" width="356" height="54" rx="10" fill="#1a1a1a" stroke="#3a3a3a"/>
+  <text x="248" y="182" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="14">氧氧化還原 Oxygen redox</text>
+  <text x="248" y="200" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="12">charge compensation at high voltage</text>
+
+  <path d="M248 220 L248 250" stroke="#666" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="270" y="242" fill="#d05f5f" font-family="sans-serif" font-size="12">alleged conversion</text>
+
+  <rect x="70" y="258" width="356" height="54" rx="10" fill="#1a1a1a" stroke="#4d1e1e"/>
+  <text x="248" y="280" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="14">錳氧化還原 Mn redox (HS-Mn³⁺)</text>
+  <text x="248" y="298" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="12">presumed bulk reduction on cycling</text>
+
+  <path d="M248 318 L248 348" stroke="#666" stroke-width="2"/>
+  <rect x="70" y="356" width="356" height="54" rx="10" fill="#1a1010" stroke="#4d1e1e"/>
+  <text x="248" y="378" text-anchor="middle" fill="#d05f5f" font-family="sans-serif" font-size="14">電壓衰減 Voltage fade (VF)</text>
+  <text x="248" y="396" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="12">VF attributed to Mn-centered shift</text>
+
+  <text x="248" y="470" text-anchor="middle" fill="#8a8a8a" font-family="sans-serif" font-size="12">Problem: half-cell Li-metal can force</text>
+  <text x="248" y="488" text-anchor="middle" fill="#8a8a8a" font-family="sans-serif" font-size="12">deep lithiation not typical of full cells</text>
+
+  <!-- Right panel -->
+  <rect x="512" y="80" width="440" height="430" rx="16" fill="#101814" stroke="#1e4d2b"/>
+  <text x="732" y="112" text-anchor="middle" fill="#5fd08a" font-family="sans-serif" font-size="16" font-weight="600">全電池證據（Kwok 2026）</text>
+  <text x="732" y="134" text-anchor="middle" fill="#8a8a8a" font-family="sans-serif" font-size="12">Full-cell evidence (LMR‖Gr / LMR‖LTO / LPO)</text>
+
+  <rect x="554" y="160" width="356" height="54" rx="10" fill="#121a14" stroke="#1e4d2b"/>
+  <text x="732" y="182" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="14">Ni + O redox 仍為主體</text>
+  <text x="732" y="200" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="12">no intrinsic irreversibility claimed</text>
+
+  <rect x="554" y="232" width="356" height="70" rx="10" fill="#121a14" stroke="#1e4d2b"/>
+  <text x="732" y="258" text-anchor="middle" fill="#5fd08a" font-family="sans-serif" font-size="14">全電池：未見體相 HS-Mn³⁺</text>
+  <text x="732" y="278" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="12">No bulk HS-Mn³⁺ after extended cycling</text>
+  <text x="732" y="294" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">EXAFS sensitive to ≈10% HS-Mn³⁺ change</text>
+
+  <rect x="554" y="320" width="356" height="70" rx="10" fill="#1a1810" stroke="#4a3a1e"/>
+  <text x="732" y="346" text-anchor="middle" fill="#d0a85f" font-family="sans-serif" font-size="14">電壓衰減仍出現，但與 Mn 還原脫鉤</text>
+  <text x="732" y="366" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="12">VF present; decoupled from bulk Mn reduction</text>
+  <text x="732" y="382" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">Priority: stabilize lithium inventory (LLI)</text>
+
+  <rect x="554" y="408" width="356" height="70" rx="10" fill="#1a1010" stroke="#4d1e1e"/>
+  <text x="732" y="434" text-anchor="middle" fill="#d05f5f" font-family="sans-serif" font-size="14">HS-Mn³⁺ 只在重新嵌鋰半電池出現</text>
+  <text x="732" y="454" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="12">Mn reduction only in relithiated half-cells</text>
+  <text x="732" y="470" text-anchor="middle" fill="#9a9a9a" font-family="sans-serif" font-size="11">system-level factor, not cathode redox shift</text>
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#666"/>
+    </marker>
+  </defs>
+</svg>
