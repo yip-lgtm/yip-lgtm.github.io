@@ -1,7 +1,7 @@
 {
   "source": "role-manifest-235.json",
   "min_han_character_count": 7000,
-  "count": 219,
+  "count": 220,
   "items": [
     {
       "key": "renault ft",
@@ -878,6 +878,10 @@
     {
       "key": "宋制霹靂砲",
       "path": "characters/role-234-7285b306.json"
+    },
+    {
+      "key": "naue ii",
+      "path": "characters/role-235-b8358d81.json"
     }
   ]
 }
