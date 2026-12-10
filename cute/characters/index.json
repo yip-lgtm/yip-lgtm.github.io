@@ -1,7 +1,7 @@
 {
   "source": "role-manifest-235.json",
   "min_han_character_count": 7000,
-  "count": 220,
+  "count": 221,
   "items": [
     {
       "key": "renault ft",
@@ -558,6 +558,10 @@
     {
       "key": "khopesh",
       "path": "characters/role-150-0ce92f1d.json"
+    },
+    {
+      "key": "pilum",
+      "path": "characters/role-151-b4b46c20.json"
     },
     {
       "key": "assyrian bow",
