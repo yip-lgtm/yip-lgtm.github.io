@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#212121">低暴露歸因死亡對方法選擇的敏感度（挪威案例）</text>
+<text x="30" y="70" font-size="15" fill="#555">Sensitivity of attributable deaths to methodological choices (Norway, Lehtomäki et al. 2025)</text>
+<text x="285" y="158" font-size="16" text-anchor="end">換濃度–反應曲線</text>
+<rect x="322" y="134" width="479" height="34" fill="#ef6c00" rx="4"/>
+<line x1="545" y1="105" x2="545" y2="330" stroke="#212121" stroke-width="2"/>
+<text x="322" y="124" font-size="15" font-weight="bold" fill="#e65100">−91% (≈130 人)</text>
+<text x="801" y="124" font-size="15" font-weight="bold" text-anchor="end" fill="#e65100">+104% (≈2,954 人)</text>
+<text x="545" y="192" font-size="14" text-anchor="middle">基準 1,448 人 (95% CI 502–1,497)</text>
+<text x="285" y="263" font-size="16" text-anchor="end">平均暴露升至 30 µg/m³</text>
+<rect x="433" y="239" width="243" height="34" fill="#1565c0" rx="4"/>
+<text x="433" y="229" font-size="15" font-weight="bold" fill="#1565c0">−46%</text>
+<text x="676" y="229" font-size="15" font-weight="bold" text-anchor="end" fill="#1565c0">+53%</text>
+<text x="300" y="345" font-size="13" text-anchor="middle" fill="#666">-100%</text>
+<text x="423" y="345" font-size="13" text-anchor="middle" fill="#666">-50%</text>
+<text x="545" y="345" font-size="13" text-anchor="middle" fill="#666">+0%</text>
+<text x="668" y="345" font-size="13" text-anchor="middle" fill="#666">+50%</text>
+<text x="791" y="345" font-size="13" text-anchor="middle" fill="#666">+100%</text>
+<text x="30" y="395" font-size="15" fill="#333">換暴露／健康資料來源另造成約 40% 差異；暴露愈低，方法選擇的相對影響愈大。</text>
+<text x="30" y="425" font-size="13" fill="#666">Changing exposure/health data alone shifts estimates by ~40%; relative sensitivity grows as exposure falls.</text>
+</svg>

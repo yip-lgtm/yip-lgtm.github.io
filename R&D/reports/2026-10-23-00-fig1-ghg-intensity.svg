@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="42" font-size="24" font-weight="bold" fill="#1a3a2a">圖一 ISSM 前後：溫室氣體強度與反應性氮流失</text>
+<text x="40" y="68" font-size="15" fill="#555">Figure 1: GHG intensity and reactive N loss, before vs after ISSM (Cui et al., Nature 2018)</text>
+<rect x="110" y="290.74" width="58" height="139.26000000000002" fill="#b0b0b0" rx="3"/>
+<text x="139" y="282.74" font-size="16" text-anchor="middle" fill="#222">422</text>
+<rect x="180" y="321.76" width="58" height="108.24000000000001" fill="#2e7d4f" rx="3"/>
+<text x="209" y="313.76" font-size="16" text-anchor="middle" fill="#222">328</text>
+<text x="174" y="456" font-size="17" text-anchor="middle" fill="#222">玉米 Maize</text>
+<text x="174" y="480" font-size="15" text-anchor="middle" fill="#2e7d4f">−22%</text>
+<rect x="360" y="119.46999999999997" width="58" height="310.53000000000003" fill="#b0b0b0" rx="3"/>
+<text x="389" y="111.46999999999997" font-size="16" text-anchor="middle" fill="#222">941</text>
+<rect x="430" y="162.03999999999996" width="58" height="267.96000000000004" fill="#2e7d4f" rx="3"/>
+<text x="459" y="154.03999999999996" font-size="16" text-anchor="middle" fill="#222">812</text>
+<text x="424" y="456" font-size="17" text-anchor="middle" fill="#222">水稻 Rice</text>
+<text x="424" y="480" font-size="15" text-anchor="middle" fill="#2e7d4f">−14%</text>
+<rect x="610" y="248.82999999999998" width="58" height="181.17000000000002" fill="#b0b0b0" rx="3"/>
+<text x="639" y="240.82999999999998" font-size="16" text-anchor="middle" fill="#222">549</text>
+<rect x="680" y="286.78" width="58" height="143.22" fill="#2e7d4f" rx="3"/>
+<text x="709" y="278.78" font-size="16" text-anchor="middle" fill="#222">434</text>
+<text x="674" y="456" font-size="17" text-anchor="middle" fill="#222">小麥 Wheat</text>
+<text x="674" y="480" font-size="15" text-anchor="middle" fill="#2e7d4f">−21%</text>
+<line x1="60" y1="430" x2="880" y2="430" stroke="#888"/>
+<rect x="600" y="86" width="18" height="18" fill="#b0b0b0" rx="3"/><text x="624" y="101" font-size="15" fill="#222">介入前 Before</text>
+<rect x="740" y="86" width="18" height="18" fill="#2e7d4f" rx="3"/><text x="764" y="101" font-size="15" fill="#222">介入後 After</text>
+<text x="40" y="512" font-size="14" fill="#555">每噸穀物反應性氮流失：6.0–6.4 → 4.5–4.7 kg N/t（中點約 −26%）| Reactive N loss per tonne grain: 6.0-6.4 to 4.5-4.7 kg N</text>
+</svg>

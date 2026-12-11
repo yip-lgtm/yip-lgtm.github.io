@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" font-family="sans-serif">
+<rect width="860" height="430" fill="#ffffff"/>
+<text x="430" y="36" text-anchor="middle" font-size="20" font-weight="bold">同一批代碼，三個掃描器，三個安全分</text>
+<text x="430" y="60" text-anchor="middle" font-size="13" fill="#555">Qwen2.5-Coder + SafeCoder，BigCodeBench（Dai et al., ICSE 2026）</text>
+<rect x="150" y="90" width="553.112" height="36" fill="#2e7d32"/><text x="142" y="113.0" text-anchor="end" font-size="15">CodeQL</text><text x="711.112" y="113.0" font-size="15" font-weight="bold">98.77%</text>
+<rect x="150" y="152" width="418.99199999999996" height="36" fill="#ef6c00"/><text x="142" y="175.0" text-anchor="end" font-size="15">Bandit</text><text x="576.992" y="175.0" font-size="15" font-weight="bold">74.82%</text>
+<rect x="150" y="214" width="365.9599999999999" height="36" fill="#c62828"/><text x="142" y="237.0" text-anchor="end" font-size="15">Bearer</text><text x="523.9599999999999" y="237.0" font-size="15" font-weight="bold">65.35%</text>
+<text x="150" y="300" font-size="14">CodeQL 只識別 4 個 CWE 漏洞；Bearer 單是 CWE-327（弱加密）就報 200 次。</text>
+<text x="150" y="328" font-size="14">人工抽查 44 宗：假陰性 CodeQL 19、Bandit 18、Bearer 12。</text>
+<text x="150" y="366" font-size="13" fill="#555">結論對掃描器選擇極敏感：只用 CodeQL 會得出「近乎全安全」。</text>
+</svg>

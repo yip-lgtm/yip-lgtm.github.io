@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="38" font-size="22" font-weight="bold" text-anchor="middle">美國數據中心用電（TWh／年）</text>
+<text x="450" y="64" font-size="15" text-anchor="middle" fill="#555">U.S. data-centre electricity use (DOE / LBNL, Dec 2024)</text>
+<rect x="140" y="358.1" width="110" height="31.900000000000002" fill="#7fb3d5"/>
+<text x="195" y="348.1" font-size="18" font-weight="bold" text-anchor="middle">58</text>
+<text x="195" y="416" font-size="16" text-anchor="middle">2014</text>
+<rect x="325" y="293.2" width="110" height="96.80000000000001" fill="#2e86c1"/>
+<text x="380" y="283.2" font-size="18" font-weight="bold" text-anchor="middle">176</text>
+<text x="380" y="416" font-size="16" text-anchor="middle">2023</text>
+<rect x="510" y="211.24999999999997" width="110" height="178.75000000000003" fill="#a9cce3"/>
+<text x="565" y="201.24999999999997" font-size="18" font-weight="bold" text-anchor="middle">325</text>
+<text x="565" y="416" font-size="16" text-anchor="middle">2028 低 Low</text>
+<rect x="695" y="71.0" width="110" height="319.0" fill="#1a5276"/>
+<text x="750" y="61.0" font-size="18" font-weight="bold" text-anchor="middle">580</text>
+<text x="750" y="416" font-size="16" text-anchor="middle">2028 高 High</text>
+<line x1="90" y1="390" x2="850" y2="390" stroke="#333" stroke-width="2"/>
+<text x="450" y="445" font-size="14" text-anchor="middle" fill="#555">2023 年佔美國用電 4.4%；2028 年預測 325–580 TWh，佔 6.7–12%</text></svg>

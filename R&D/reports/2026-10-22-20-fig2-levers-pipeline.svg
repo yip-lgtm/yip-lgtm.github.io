@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="sans-serif">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1a1a2e">干預槓桿對比與新藥管線漏斗 / Levers and pipeline funnel</text>
+<text x="60" y="80" font-size="16" font-weight="bold" fill="#1a1a2e">2025–2050 可避免死亡 / deaths avertable</text>
+<rect x="60" y="100" width="460" height="52" fill="#2a9d8f"/>
+<text x="75" y="133" font-size="16" fill="#ffffff">護理+可及性 better care &amp; access：9,200萬 (92M)</text>
+<rect x="60" y="168" width="55" height="52" fill="#e76f51"/>
+<text x="128" y="201" font-size="16" fill="#1a1a2e">新革蘭氏陰性菌藥 new Gram-neg. drugs：1,100萬 (11M)</text>
+<text x="60" y="252" font-size="15" fill="#c1121f" font-weight="bold">相差約 8.3 倍 / 8.3× gap（死亡避免量，非成本效益比）</text>
+<text x="60" y="300" font-size="16" font-weight="bold" fill="#1a1a2e">WHO 抗菌藥管線 2023 / pipeline funnel</text>
+<rect x="60" y="318" width="485" height="36" fill="#457b9d"/>
+<text x="75" y="342" font-size="15" fill="#ffffff">臨床開發中 in development：97</text>
+<rect x="60" y="360" width="160" height="36" fill="#1d3557"/>
+<text x="232" y="384" font-size="15" fill="#1a1a2e">針對優先病原體 BPPL：32</text>
+<rect x="60" y="402" width="60" height="36" fill="#f4a261"/>
+<text x="132" y="426" font-size="15" fill="#1a1a2e">具創新性 innovative：12</text>
+<rect x="60" y="444" width="20" height="36" fill="#c1121f"/>
+<text x="92" y="468" font-size="15" fill="#1a1a2e">對關鍵級病原體有效 vs critical pathogens：4</text>
+<text x="450" y="508" text-anchor="middle" font-size="12" fill="#777">來源 / Sources: GRAM The Lancet 2024; WHO pipeline analysis 2024</text>
+</svg>

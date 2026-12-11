@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="sans-serif">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1a1a2e">抗藥性死亡年齡分化 1990–2021 / Age divergence in AMR deaths</text>
+<line x1="90" y1="260" x2="850" y2="260" stroke="#333" stroke-width="2"/>
+<text x="90" y="248" font-size="13" fill="#555">變化 %（1990→2021）/ change</text>
+<!-- under5 -50 -->
+<rect x="160" y="260" width="110" height="125" fill="#2a9d8f"/>
+<text x="215" y="410" text-anchor="middle" font-size="16" fill="#1a1a2e">5歲以下</text>
+<text x="215" y="432" text-anchor="middle" font-size="13" fill="#555">under 5</text>
+<text x="215" y="245" text-anchor="middle" font-size="18" font-weight="bold" fill="#2a9d8f">減逾半 &gt;−50%</text>
+<!-- 70+ +80 -->
+<rect x="360" y="60" width="110" height="200" fill="#c1121f"/>
+<text x="415" y="410" text-anchor="middle" font-size="16" fill="#1a1a2e">70歲或以上</text>
+<text x="415" y="432" text-anchor="middle" font-size="13" fill="#555">age 70+</text>
+<text x="415" y="50" text-anchor="middle" font-size="18" font-weight="bold" fill="#c1121f">增逾八成 &gt;+80%</text>
+<!-- MRSA +127% 57.2->130 -->
+<rect x="560" y="260" width="46" height="57" fill="#f4a261" transform="translate(0,-57)"/>
+<rect x="612" y="130" width="46" height="130" fill="#e76f51"/>
+<text x="583" y="245" text-anchor="middle" font-size="12" fill="#555">57.2k</text>
+<text x="635" y="118" text-anchor="middle" font-size="13" font-weight="bold" fill="#e76f51">130k</text>
+<text x="609" y="410" text-anchor="middle" font-size="15" fill="#1a1a2e">MRSA 歸因死亡</text>
+<text x="609" y="432" text-anchor="middle" font-size="12" fill="#555">1990 → 2021</text>
+<!-- carbapenem 127->216 -->
+<rect x="720" y="133" width="46" height="127" fill="#457b9d"/>
+<rect x="772" y="44" width="46" height="216" fill="#1d3557"/>
+<text x="743" y="122" text-anchor="middle" font-size="12" fill="#555">127k</text>
+<text x="795" y="34" text-anchor="middle" font-size="13" font-weight="bold" fill="#1d3557">216k</text>
+<text x="769" y="410" text-anchor="middle" font-size="15" fill="#1a1a2e">碳青黴烯耐藥</text>
+<text x="769" y="432" text-anchor="middle" font-size="12" fill="#555">carbapenem-R deaths</text>
+<text x="450" y="480" text-anchor="middle" font-size="15" fill="#333">2021 歸因 114萬 → 2050 預測 191萬；70歲+ 佔 2050 歸因死亡 65.9%</text>
+<text x="450" y="503" text-anchor="middle" font-size="12" fill="#777">來源 / Source: GRAM, The Lancet 2024</text>
+</svg>

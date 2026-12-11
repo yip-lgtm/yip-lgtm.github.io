@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="sans-serif">
+<rect width="860" height="470" fill="#ffffff"/>
+<text x="430" y="36" text-anchor="middle" font-size="20" font-weight="bold">「安全工具」的代價：刪走漏洞行，而非修好功能</text>
+<text x="430" y="60" text-anchor="middle" font-size="13" fill="#555">功能退化樣本中「刪走代碼」佔比（Dai et al., ICSE 2026 人工分類）</text>
+<rect x="170" y="90" width="497.124" height="34" fill="#c62828"/><text x="162" y="112.0" text-anchor="end" font-size="15">PromSec</text><text x="675.124" y="112.0" font-size="15" font-weight="bold">92.06%</text>
+<rect x="170" y="148" width="406.944" height="34" fill="#ef6c00"/><text x="162" y="170.0" text-anchor="end" font-size="15">SVEN</text><text x="584.944" y="170.0" font-size="15" font-weight="bold">75.36%</text>
+<rect x="170" y="206" width="365.796" height="34" fill="#f9a825"/><text x="162" y="228.0" text-anchor="end" font-size="15">CodeGuard+</text><text x="543.796" y="228.0" font-size="15" font-weight="bold">67.74%</text>
+<rect x="170" y="264" width="324.0" height="34" fill="#2e7d32"/><text x="162" y="286.0" text-anchor="end" font-size="15">SafeCoder</text><text x="502.0" y="286.0" font-size="15" font-weight="bold">60.00%</text>
+<text x="170" y="345" font-size="14">多個方法令基座模型綜合表現跌逾 50%（安全＋功能一齊評）。</text>
+<text x="170" y="375" font-size="14">對照：Veracode 測 100+ 模型，45% 樣本引入 OWASP Top 10 漏洞；</text>
+<text x="170" y="400" font-size="14">Java 失敗率 72%、Python 38%、JavaScript 43%、C# 45%。</text>
+</svg>

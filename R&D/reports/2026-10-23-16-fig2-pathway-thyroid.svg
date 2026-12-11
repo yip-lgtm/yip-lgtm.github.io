@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="45" font-size="26" font-weight="bold" fill="#111">圖二 傳導鏈：由露天處置到甲狀腺</text>
+<g font-size="19" fill="#111" text-anchor="middle">
+<rect x="30" y="90" width="190" height="80" rx="10" fill="#f9e79f"/><text x="125" y="122">OB/OD 露天</text><text x="125" y="150">燃燒／引爆</text>
+<rect x="275" y="90" width="190" height="80" rx="10" fill="#fad7a0"/><text x="370" y="122">未燃盡殘渣</text><text x="370" y="150">撒落土壤</text>
+<rect x="520" y="90" width="190" height="80" rx="10" fill="#aed6f1"/><text x="615" y="122">溶入孔隙水</text><text x="615" y="150">地下水羽流</text>
+<rect x="760" y="90" width="190" height="80" rx="10" fill="#a9dfbf"/><text x="855" y="122">供水井／</text><text x="855" y="150">飲用水</text>
+<text x="247" y="140" font-size="28">→</text><text x="492" y="140" font-size="28">→</text><text x="737" y="140" font-size="28">→</text>
+<rect x="180" y="250" width="620" height="95" rx="10" fill="#f5b7b1"/>
+<text x="490" y="288">高氯酸鹽競爭抑制 NIS（鈉–碘共同運輸蛋白）</text>
+<text x="490" y="320" font-size="17">碘不足時：T4 下降、TSH 上升（Blount 2006，尿碘&lt;100 µg/L 女性）</text>
+<rect x="80" y="395" width="820" height="110" rx="10" fill="#eaeded"/>
+<text x="490" y="432" font-size="18">劑量對照：食物平均 0.081、食物＋水 0.101 µg/kg/日（Huber 2011）</text>
+<text x="490" y="465" font-size="18">參考劑量 RfD 0.7 µg/kg/日；擬議 MCL 20／40／80 µg/L（EPA 2026）</text>
+</g></svg>
