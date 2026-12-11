@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-family="sans-serif" font-size="24" font-weight="bold">每平方米土地釋放／清拆成本 (USD, 2015–2019平均)</text>
+<text x="40" y="75" font-family="sans-serif" font-size="15" fill="#555">Cost per m² released vs cleared — GICHD 2023; not directly comparable across contexts</text>
+<g font-family="sans-serif" font-size="16">
+<!-- released scale 55px/USD, cleared same; baseline x=230 -->
+<text x="40" y="140">柬埔寨 Cambodia</text>
+<rect x="230" y="118" width="12" height="22" fill="#2e7d32"/><text x="250" y="136">釋放 0.22</text>
+<rect x="230" y="144" width="20" height="22" fill="#1565c0"/><text x="258" y="162">清拆 0.37</text>
+<text x="40" y="220">蘇丹 Sudan</text>
+<rect x="230" y="198" width="159" height="22" fill="#2e7d32"/><text x="397" y="216">釋放 2.89</text>
+<rect x="230" y="224" width="318" height="22" fill="#1565c0"/><text x="556" y="242">清拆 5.78</text>
+<text x="40" y="300">黎巴嫩 Lebanon</text>
+<rect x="230" y="278" width="323" height="22" fill="#2e7d32"/><text x="561" y="296">釋放 5.87</text>
+<rect x="230" y="304" width="586" height="22" fill="#1565c0"/><text x="824" y="322">10.65</text>
+<text x="40" y="380">波黑 BiH</text>
+<rect x="230" y="358" width="20" height="22" fill="#2e7d32"/><text x="258" y="376">釋放 0.36</text>
+<rect x="230" y="384" width="700" height="22" fill="#c62828" transform="scale(0.92,1) translate(20,0)"/><text x="760" y="402">清拆 19.06</text>
+<text x="40" y="460" font-size="14" fill="#555">平均：釋放 USD 1.23/m²；清拆 USD 4.02/m²。GICHD警告：不可單憑KPI跨國排名。</text>
+<text x="40" y="490" font-size="14" fill="#555">同一筆錢在不同地形、雷密度與土地釋放政策下，產出可差數十倍。</text>
+</g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">延遲截肢率：足部骨折遠高於下肢重傷平均</text>
+<text x="450" y="70" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">Delayed amputation rate by fracture site (Eskridge et al., n=2,996)</text>
+<line x1="180" y1="110" x2="180" y2="430" stroke="#333"/>
+<line x1="180" y1="430" x2="820" y2="430" stroke="#333"/>
+<g font-family="sans-serif" font-size="16">
+<text x="165" y="160" text-anchor="end">舟骨 Navicular</text><rect x="180" y="135" width="579" height="34" fill="#c0392b"/><text x="768" y="159">36.2%</text>
+<text x="165" y="230" text-anchor="end">距骨 Talus</text><rect x="180" y="205" width="480" height="34" fill="#e67e22"/><text x="668" y="229">30.0%</text>
+<text x="165" y="300" text-anchor="end">跟骨 Calcaneus</text><rect x="180" y="275" width="450" height="34" fill="#d4ac0d"/><text x="638" y="299">28.1%</text>
+<text x="165" y="370" text-anchor="end">整體 Overall</text><rect x="180" y="345" width="165" height="34" fill="#2471a3"/><text x="353" y="369">10.3%</text>
+</g>
+<text x="450" y="480" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#555">跟骨骨折＋神經損傷：截肢勝算比 OR 41.74（95% CI 14.70–118.55）</text>
+</svg>

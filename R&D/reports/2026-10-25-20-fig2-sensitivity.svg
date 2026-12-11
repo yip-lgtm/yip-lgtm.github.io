@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="48" font-size="27" font-weight="bold" fill="#123">風險結論對假設的敏感度（相對倍數）</text>
+<text x="30" y="82" font-size="18" fill="#555">倍數越大，安全邊際 MOE 被壓得越低；本圖為報告內相對換算</text>
+<text x="30" y="152" font-size="19" fill="#222">每日攝取 39 g → 100 g</text><rect x="330" y="130" width="19" height="34" fill="#4a7fb5"/><text x="359" y="153" font-size="19" fill="#222">2.56 ×</text><text x="30" y="224" font-size="19" fill="#222">離底高度 100 cm → 10 cm（4-ADNT）</text><rect x="330" y="202" width="56" height="34" fill="#7aa6c9"/><text x="396" y="225" font-size="19" fill="#222">7.25 ×</text><text x="30" y="296" font-size="19" fill="#222">基準點：大鼠 50 → 小鼠 1.5 mg/kg/日</text><rect x="330" y="274" width="258" height="34" fill="#e67e22"/><text x="598" y="297" font-size="19" fill="#222">33.3 ×</text><text x="30" y="368" font-size="19" fill="#222">包覆雷體 → 裸露炸藥塊（四化合物合計比）</text><rect x="330" y="346" width="520" height="34" fill="#c0392b"/><text x="860" y="369" font-size="19" fill="#222">67 ×</text>
+<text x="30" y="484" font-size="16" fill="#555">注：67× 以 330.13 ÷ 4.94 計；作者原文概括為約 30–50 倍。</text>
+</svg>

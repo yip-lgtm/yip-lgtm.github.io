@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#1a1a2e">設施成本 (1990) 與鎢供應集中度 (2025)</text>
+<text x="30" y="68" font-size="14" fill="#555">Facility cost vs tungsten supply concentration</text>
+<!-- left bars: 0.5 vs 5.75, scale 40px per M -->
+<text x="30" y="120" font-size="15" fill="#333">平和期設施成本 US$M</text>
+<rect x="30" y="140" width="20" height="34" fill="#4a7fb5"/>
+<text x="60" y="163" font-size="15" fill="#1a1a2e">全貧鈾 all-DU: 0.50</text>
+<rect x="30" y="195" width="230" height="34" fill="#c0392b"/>
+<text x="270" y="218" font-size="15" fill="#1a1a2e">全鎢 all-WHA: 5.75 (11.5x)</text>
+<text x="30" y="275" font-size="13" fill="#555">差額 5.25M 攤分: 1萬發 $525/發 · 10萬發 $52.5 · 100萬發 $5.25</text>
+<text x="30" y="300" font-size="13" fill="#555">來源: DTIC ADA395913 (1990)</text>
+<!-- right pie-ish bar: China 79% -->
+<text x="520" y="120" font-size="15" fill="#333">2025 全球鎢礦產 85,000t</text>
+<rect x="520" y="140" width="316" height="34" fill="#c0392b"/>
+<rect x="836" y="140" width="34" height="34" fill="#bdc3c7"/>
+<text x="520" y="200" font-size="15" fill="#1a1a2e">中國 China 67,000t (79%)</text>
+<text x="520" y="228" font-size="14" fill="#555">越南 3,000 · 哈薩克斯坦 2,400 · 俄/北韓各 2,000</text>
+<text x="520" y="262" font-size="14" fill="#1a1a2e">美國: 2015起無商業開採, 淨進口依賴 &gt;50%</text>
+<text x="520" y="290" font-size="13" fill="#555">進口來源(2021-24): 中國26% 德國14% 玻/越各8%</text>
+<text x="520" y="315" font-size="13" fill="#555">來源: USGS MCS 2026</text>
+<text x="30" y="385" font-size="13" fill="#888">兩組數字相隔35年, 不可直接相加 / Figures 35 years apart; do not add</text>
+</svg>

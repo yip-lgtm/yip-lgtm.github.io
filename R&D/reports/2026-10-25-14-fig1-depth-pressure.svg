@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="sans-serif">
+<rect width="900" height="520" fill="#f7fafc"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#123">深度與壓力：認證邊界 vs 事故深度 / Depth and pressure</text>
+<text x="450" y="70" text-anchor="middle" font-size="14" fill="#456">海水壓力約每 10 米加 1 大氣壓；6,500 米約 65 MPa（近 10,000 psi）</text>
+<g font-size="15" fill="#123">
+<text x="40" y="130">Titan 事故下潛（第88次）</text><rect x="300" y="108" width="335" height="30" fill="#c0392b"/><text x="645" y="130">約3,350米</text>
+<text x="40" y="190">Titanic 沉船深度</text><rect x="300" y="168" width="380" height="30" fill="#e67e22"/><text x="690" y="190">約3,800米</text>
+<text x="40" y="250">Alvin 舊認證</text><rect x="300" y="228" width="450" height="30" fill="#5dade2" transform="scale(1 1)"/><text x="760" y="250">4,500米</text>
+<text x="40" y="310">Alvin 新認證</text><rect x="300" y="288" width="520" height="30" fill="#2471a3"/><text x="700" y="330" fill="#fff"></text><text x="735" y="310">6,500米</text>
+<text x="40" y="370">Alvin 球殼水壓測試</text><rect x="300" y="348" width="560" height="30" fill="#154360"/><text x="720" y="392">8,000米等效</text>
+</g>
+<line x1="300" y1="95" x2="300" y2="400" stroke="#333"/>
+<text x="450" y="445" text-anchor="middle" font-size="14" fill="#456">Alvin 測試深度比營運上限深約24%；Titan 未經船級社認證，實際強度未被建立</text>
+<text x="450" y="475" text-anchor="middle" font-size="12" fill="#789">Sources: NTSB MIR-25-36 (2025); WHOI Alvin sphere test (2012)</text>
+</svg>

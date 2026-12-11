@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-size="24" font-family="sans-serif" font-weight="bold">衝量槓桿與防護等級 / Impulse levers and protection levels</text>
+<g font-family="sans-serif" font-size="17">
+<text x="40" y="115">改變底盤形狀（實驗）衝量最多減</text><rect x="430" y="92" width="270" height="34" fill="#2471a3"/><text x="710" y="116">45%</text>
+<text x="40" y="185">增加離地距離（實驗）衝量最多減</text><rect x="430" y="162" width="420" height="34" fill="#229954"/><text x="860" y="186">70%</text>
+</g>
+<text x="40" y="255" font-size="18" font-family="sans-serif" font-weight="bold">STANAG 4569 / AEP-55 地雷等級（TNT 當量，a=車輪下 b=車底中心）</text>
+<g font-family="sans-serif" font-size="18">
+<rect x="60" y="285" width="220" height="90" fill="#f9e79f" stroke="#b7950b"/><text x="85" y="320">Level 2a / 2b</text><text x="110" y="355" font-size="26" font-weight="bold">6 kg</text>
+<rect x="340" y="285" width="220" height="90" fill="#f5cba7" stroke="#ca6f1e"/><text x="365" y="320">Level 3a / 3b</text><text x="390" y="355" font-size="26" font-weight="bold">8 kg</text>
+<rect x="620" y="285" width="220" height="90" fill="#f1948a" stroke="#922b21"/><text x="645" y="320">Level 4a / 4b</text><text x="665" y="355" font-size="26" font-weight="bold">10 kg</text>
+</g>
+<text x="40" y="435" font-size="15" font-family="sans-serif">傷害判據示例：脛骨軸向力 5.4 kN（Hybrid III 下脛骨）、腰椎 6.7 kN、頸部 4 kN</text>
+<text x="40" y="470" font-size="13" font-family="sans-serif" fill="#666">Genson 2006 小尺度飽和砂實驗；等級為公開摘要，埋深與土壤條件由 AEP-55 訂明。</text>
+<text x="40" y="500" font-size="13" font-family="sans-serif" fill="#666">Impulse reductions are laboratory maxima, not field guarantees.</text>
+</svg>

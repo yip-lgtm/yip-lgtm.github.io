@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#1a1a2e">2018年F-16致命事故G剖面 / Fatal F-16 mishap G profile (2018)</text>
+<line x1="100" y1="330" x2="850" y2="330" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="90" y="335" font-size="15" text-anchor="end" fill="#666">0G</text>
+<polyline points="120,300 380,300 430,390 560,110 700,150 820,180" fill="none" stroke="#c62828" stroke-width="4"/>
+<circle cx="430" cy="390" r="8" fill="#c62828"/><circle cx="560" cy="110" r="8" fill="#c62828"/>
+<text x="250" y="280" font-size="17" text-anchor="middle" fill="#333">倒飛約22秒 -0.5至-2.06G</text>
+<text x="430" y="425" font-size="18" font-weight="bold" text-anchor="middle" fill="#c62828">-2.06Gz</text>
+<text x="560" y="90" font-size="18" font-weight="bold" text-anchor="middle" fill="#c62828">+8.56Gz（&lt;5秒）</text>
+<text x="700" y="130" font-size="17" text-anchor="middle" fill="#333">約5秒無有效操縱輸入</text>
+<text x="820" y="160" font-size="17" text-anchor="end" fill="#333">撞地前約1秒恢復</text>
+<text x="450" y="480" font-size="15" text-anchor="middle" fill="#666">來源：Metzler 2020；美國空軍事故調查委員會結論（推拉效應致G-LOC）</text>
+</svg>

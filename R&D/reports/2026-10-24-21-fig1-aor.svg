@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="white"/>
+<text x="450" y="40" text-anchor="middle" font-size="24" font-family="sans-serif">每100天燃燒坑基地駐紮：調整勝算比 aOR</text>
+<text x="450" y="68" text-anchor="middle" font-size="15" fill="#555" font-family="sans-serif">Savitz et al., JAMA Network Open 2024, n=459,381</text>
+<line x1="180" y1="420" x2="820" y2="420" stroke="#333"/>
+<line x1="180" y1="100" x2="180" y2="420" stroke="#333"/>
+<!-- scale: aOR 0.95 at x=180, 1.15 at 820 => 3200 px per unit -->
+<line x1="340" y1="100" x2="340" y2="420" stroke="#c00" stroke-dasharray="6 4"/>
+<text x="340" y="445" text-anchor="middle" font-size="14" font-family="sans-serif">1.00 無效應</text>
+<g font-family="sans-serif" font-size="17">
+<text x="165" y="150" text-anchor="end">哮喘</text><rect x="340" y="128" width="32" height="30" fill="#4a7ebb"/><line x1="340" y1="143" x2="404" y2="143" stroke="#333" stroke-width="3"/><text x="415" y="150">1.01 (1.01–1.02)</text>
+<text x="165" y="230" text-anchor="end">COPD</text><rect x="340" y="208" width="128" height="30" fill="#c55a11"/><line x1="404" y1="223" x2="564" y2="223" stroke="#333" stroke-width="3"/><text x="575" y="230">1.04 (1.02–1.07)</text>
+<text x="165" y="310" text-anchor="end">高血壓</text><rect x="340" y="288" width="64" height="30" fill="#548235"/><line x1="404" y1="303" x2="436" y2="303" stroke="#333" stroke-width="3"/><text x="447" y="310">1.02 (1.02–1.03)</text>
+<text x="165" y="390" text-anchor="end">缺血性中風</text><rect x="340" y="368" width="192" height="30" fill="#999"/><line x1="244" y1="383" x2="788" y2="383" stroke="#333" stroke-width="3"/><text x="600" y="360">1.06 (0.97–1.14) 不顯著</text>
+</g>
+<text x="450" y="490" text-anchor="middle" font-size="14" fill="#555" font-family="sans-serif">橫線=95% CI；中風區間跨越1.00，作陰性對照</text>
+</svg>

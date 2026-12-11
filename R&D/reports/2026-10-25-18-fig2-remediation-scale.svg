@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" font-family="sans-serif">
+<rect width="900" height="430" fill="#ffffff"/>
+<text x="30" y="36" font-size="22" font-weight="bold" fill="#123">修復規模: 鱈魚角抽水 vs 亨德森質量移除</text>
+<text x="30" y="60" font-size="14" fill="#456">Remediation scale: Cape Cod gallons treated vs Henderson mass removed</text>
+<g font-size="15" fill="#123">
+<text x="30" y="100">JBCC 累計處理 (2024)</text><rect x="30" y="110" width="720" height="28" fill="#247"/><text x="30" y="160">逾 180 億加侖 &gt;18 billion gal; 每日 380 萬加侖 (2024), 約 300 萬 (2025)</text>
+<text x="30" y="200">JBCC 子系統累計: Frank Perkins 31.85億 / J-2北 23.73億 / Leading Edge 4.69億 / Base Boundary 4.46億加侖 (2025-09)</text>
+<text x="30" y="240">Henderson 移除質量 (至2019-01)</text><rect x="30" y="250" width="632" height="28" fill="#a52"/><text x="30" y="300">逾 6,320 噸 &gt;6,320 tons; 流化床系統 2012起逾 360 萬磅</text>
+<text x="30" y="340">Las Vegas Wash: 1,200 µg/L (1998) → 53 µg/L (2019); Willow Beach: 9.7 → 1.0 µg/L</text>
+<text x="30" y="375">Henderson 和解專款: US$1.1 billion (2014)</text>
+</g>
+<text x="30" y="412" font-size="12" fill="#666">來源: IAGWSP 2024 fact sheet &amp; 2025-09 monthly report; NDEP; EPA 2014</text>
+</svg>

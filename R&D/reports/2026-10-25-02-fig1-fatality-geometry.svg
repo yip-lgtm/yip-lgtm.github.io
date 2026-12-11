@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-size="24" font-family="sans-serif" font-weight="bold">羅德西亞觸雷死亡率：幾何改裝前後 / Fatality by vehicle protection</text>
+<text x="40" y="75" font-size="15" font-family="sans-serif" fill="#555">Ramasamy et al. 2011, 2,212 incidents, 16,456 people</text>
+<!-- bars scale 45% = 630px -->
+<g font-family="sans-serif" font-size="17">
+<text x="40" y="135">模型推算：無防護</text><rect x="300" y="112" width="540" height="34" fill="#c0392b"/><text x="850" y="136">45%</text>
+<text x="40" y="205">實測：無防護車</text><rect x="300" y="182" width="137" height="34" fill="#e67e22"/><text x="447" y="206">11.4%</text>
+<text x="40" y="275">實測：防雷車</text><rect x="300" y="252" width="14" height="34" fill="#2471a3"/><text x="324" y="276">1.2%</text>
+<text x="40" y="345">模型：全套改裝</text><rect x="300" y="322" width="10" height="34" fill="#229954"/><text x="320" y="346">0.8%</text>
+<text x="40" y="415">受傷率：防雷車</text><rect x="300" y="392" width="266" height="34" fill="#7d3c98"/><text x="576" y="416">22.2%</text>
+<text x="40" y="475">受傷率：無防護</text><rect x="300" y="452" width="296" height="34" fill="#a93226"/><text x="606" y="476">24.7%</text>
+</g>
+<text x="40" y="512" font-size="13" font-family="sans-serif" fill="#666">死亡大跌、受傷只微跌：幾何把致命載荷降到可存活區間，而非消除衝擊。</text>
+</svg>

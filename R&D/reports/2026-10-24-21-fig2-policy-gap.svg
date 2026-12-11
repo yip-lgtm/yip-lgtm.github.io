@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="white"/>
+<text x="450" y="40" text-anchor="middle" font-size="24" font-family="sans-serif">規則覆蓋與制度缺口：邊個燒、燒邊個嘅垃圾</text>
+<g font-family="sans-serif" font-size="16">
+<rect x="60" y="90" width="360" height="150" rx="12" fill="#dce8f5" stroke="#4a7ebb"/>
+<text x="240" y="125" text-anchor="middle" font-weight="bold">美軍廢物 + 美軍控制坑</text>
+<text x="240" y="155" text-anchor="middle">2022備忘錄：原則禁止</text>
+<text x="240" y="182" text-anchor="middle">部長豁免先可用</text>
+<text x="240" y="209" text-anchor="middle">≥2,000米、下風、月報、季採樣</text>
+<rect x="480" y="90" width="360" height="150" rx="12" fill="#f8d7d7" stroke="#c00000"/>
+<text x="660" y="125" text-anchor="middle" font-weight="bold">非美軍廢物 + 非美軍控制坑</text>
+<text x="660" y="155" text-anchor="middle">定義排除本地家居/庭院焚燒</text>
+<text x="660" y="182" text-anchor="middle">無通報要求（OIG 2024）</text>
+<text x="660" y="209" text-anchor="middle">暴露未必入健康紀錄</text>
+<rect x="60" y="290" width="780" height="90" rx="12" fill="#fff2cc" stroke="#bf9000"/>
+<text x="450" y="325" text-anchor="middle" font-weight="bold">Chabelley案例（OIG 2026）：定義誤讀 → 垃圾堆未通報</text>
+<text x="450" y="355" text-anchor="middle">2019-11至2025-09駐防人員未獲保護；建議通報4,000米內所有坑</text>
+<text x="450" y="440" text-anchor="middle" fill="#555">煙霧唔分垃圾主人；規則按「邊個嘅廢物」劃界，肺按濃度×時間受損</text>
+<text x="450" y="470" text-anchor="middle" fill="#555">修復：以距離+暴露為準通報，而非以廢物來源為準</text>
+</g></svg>

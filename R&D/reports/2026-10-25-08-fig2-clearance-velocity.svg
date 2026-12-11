@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">離地距與底板速度：兩個可量度的設計槓桿</text>
+<text x="450" y="70" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">Ground clearance and floor velocity thresholds</text>
+<g font-family="sans-serif" font-size="16">
+<text x="60" y="130" font-weight="bold">離地距 Clearance</text>
+<text x="60" y="175">HMMWV 約 14 吋</text><rect x="260" y="150" width="140" height="30" fill="#922b21"/>
+<text x="60" y="225">MRAP 約 24–36 吋</text><rect x="260" y="200" width="240" height="30" fill="#1e8449"/><rect x="500" y="200" width="120" height="30" fill="#82e0aa"/>
+<text x="60" y="310" font-weight="bold">速度門檻 Velocity</text>
+<text x="60" y="355">50% 失能風險：10.8 m/s（5,931 N）</text><rect x="430" y="330" width="216" height="30" fill="#b7950b"/>
+<text x="60" y="405">地板墊顯著效益上限：&lt;17.5 m/s</text><rect x="430" y="380" width="350" height="30" fill="#2471a3"/>
+</g>
+<text x="450" y="480" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#555">來源：DSIAC JLTV 文章；Stapp 2009 屍體試驗；Rebelo et al. 2023 有限元模型</text>
+</svg>

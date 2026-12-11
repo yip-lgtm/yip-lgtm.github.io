@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<text x="30" y="36" font-size="22" font-weight="bold" fill="#123">高氯酸鹽標準階梯 (µg/L, 對數尺度)</text>
+<text x="30" y="60" font-size="14" fill="#456">Perchlorate standards ladder (µg/L, log scale)</text>
+<!-- log scale: x = 220 + log10(v)*180 ; 1->220 10->400 100->580 1000->760 -->
+<g font-size="15" fill="#123">
+<text x="30" y="105">麻州 MA MCL</text><rect x="220" y="88" width="54" height="24" fill="#2a7"/><text x="285" y="105">2</text>
+<text x="30" y="145">加州 CA MCL</text><rect x="220" y="128" width="140" height="24" fill="#48a"/><text x="370" y="145">6</text>
+<text x="30" y="185">DoD 行動門檻(2010)</text><rect x="220" y="168" width="212" height="24" fill="#89a"/><text x="442" y="185">15</text>
+<text x="30" y="225">EPA 擬議 MCLG/MCL</text><rect x="220" y="208" width="234" height="24" fill="#e80"/><text x="464" y="225">20</text>
+<text x="30" y="265">EPA 擬議選項</text><rect x="220" y="248" width="288" height="24" fill="#e80" opacity="0.7"/><text x="518" y="265">40</text>
+<text x="30" y="305">EPA 擬議選項</text><rect x="220" y="288" width="343" height="24" fill="#e80" opacity="0.45"/><text x="573" y="305">80</text>
+<text x="30" y="345">臨床無效水平折合</text><rect x="220" y="328" width="406" height="24" fill="#c33"/><text x="636" y="345">180–220</text>
+</g>
+<g stroke="#ccc"><line x1="220" y1="75" x2="220" y2="365"/><line x1="400" y1="75" x2="400" y2="365"/><line x1="580" y1="75" x2="580" y2="365"/><line x1="760" y1="75" x2="760" y2="365"/></g>
+<g font-size="13" fill="#666"><text x="212" y="388">1</text><text x="392" y="388">10</text><text x="565" y="388">100</text><text x="740" y="388">1000 µg/L</text></g>
+<text x="30" y="410" font-size="12" fill="#666">來源: MassDEP 2008; GAO-10-769; EPA FR 2026-01-06; Greer et al. 2002</text>
+</svg>

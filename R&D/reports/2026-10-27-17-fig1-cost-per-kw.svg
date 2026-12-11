@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-size="24" font-family="sans-serif" font-weight="bold">重啟 vs 新建：每千瓦資本強度 (USD/kW)</text>
+<text x="40" y="72" font-size="14" font-family="sans-serif" fill="#555">貸款額 ≠ 總成本；Crane 同時列貸款與公司披露總投資。EIA 為夜間資本成本（不含融資）。</text>
+<text x="40" y="140" font-size="16" font-family="sans-serif">Crane 貸款</text><rect x="240" y="120" width="85" height="30" fill="#7fb3d5"/><text x="335" y="140" font-size="16" font-family="sans-serif">1,198</text>
+<text x="40" y="202" font-size="16" font-family="sans-serif">Palisades 貸款</text><rect x="240" y="182" width="135" height="30" fill="#2e86c1"/><text x="385" y="202" font-size="16" font-family="sans-serif">1,900</text>
+<text x="40" y="264" font-size="16" font-family="sans-serif">Crane 總投資</text><rect x="240" y="244" width="136" height="30" fill="#1a5276"/><text x="386" y="264" font-size="16" font-family="sans-serif">1,916</text>
+<text x="40" y="326" font-size="16" font-family="sans-serif">Duane Arnold 貸款上限</text><rect x="240" y="306" width="220" height="30" fill="#e67e22"/><text x="470" y="326" font-size="16" font-family="sans-serif">3,090</text>
+<text x="40" y="388" font-size="16" font-family="sans-serif">EIA 新建 AP1000</text><rect x="240" y="368" width="560" height="30" fill="#c0392b"/><text x="810" y="388" font-size="16" font-family="sans-serif">7,861</text>
+<text x="40" y="470" font-size="13" font-family="sans-serif" fill="#555">來源：DOE Palisades/Crane 項目頁；NextEra 2026-09-08；Constellation 2024-11-04；EIA 資本成本研究。</text></svg>

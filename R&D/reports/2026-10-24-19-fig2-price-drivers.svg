@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#1a1a2e">2025 鎢價翻倍 與 十年生命週期四驅動</text>
+<text x="30" y="68" font-size="14" fill="#555">2025 price doubling and four life-cycle drivers</text>
+<!-- price bars scale 0.35px per $ -->
+<text x="30" y="115" font-size="15" fill="#333">鹿特丹價格 $/噸度 Rotterdam $/mtu</text>
+<rect x="30" y="130" width="93" height="26" fill="#95a5a6"/><text x="133" y="149" font-size="14">精礦 conc. 266</text>
+<rect x="30" y="165" width="193" height="26" fill="#c0392b"/><text x="233" y="184" font-size="14">精礦 conc. 551</text>
+<rect x="30" y="205" width="116" height="26" fill="#95a5a6"/><text x="156" y="224" font-size="14">APT 331</text>
+<rect x="30" y="240" width="236" height="26" fill="#c0392b"/><text x="276" y="259" font-size="14">APT 675</text>
+<text x="30" y="300" font-size="13" fill="#555">2025-02 中國出口管制 + 美國50%關稅</text>
+<text x="30" y="323" font-size="13" fill="#555">來源: USGS MCS 2026</text>
+<!-- drivers -->
+<text x="500" y="115" font-size="15" fill="#333">十年生命週期驅動方向 (DTIC 1990)</text>
+<text x="500" y="155" font-size="15" fill="#4a7fb5">研發 R&amp;D (ATAC) → 利貧鈾 DU</text>
+<text x="500" y="190" font-size="15" fill="#4a7fb5">儲備增購 Stockpile → 利貧鈾 DU</text>
+<text x="500" y="225" font-size="15" fill="#27ae60">製造 Manufacture (COMVAT) → 利鎢 WHA</text>
+<text x="500" y="260" font-size="15" fill="#27ae60">銷毀 Demilitarization → 利鎢 WHA</text>
+<text x="500" y="305" font-size="13" fill="#555">價格衝擊只郁一項, 唔自動翻轉全盤</text>
+<text x="500" y="328" font-size="13" fill="#555">Price shock moves one driver only</text>
+<text x="30" y="385" font-size="13" fill="#888">大口徑成本原本平手; 小口徑鎢較平 / Large caliber parity; small caliber WHA cheaper</text>
+</svg>

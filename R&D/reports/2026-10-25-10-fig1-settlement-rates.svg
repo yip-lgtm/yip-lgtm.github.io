@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#f7f9fb"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">融沉速率對照 / Thaw subsidence rates (cm/yr)</text>
+<g font-family="sans-serif" font-size="17">
+<text x="60" y="110">未受擾低冰含量上限</text><rect x="330" y="88" width="300" height="30" fill="#5b8db8"/><text x="645" y="110">2.0</text>
+<text x="60" y="175">富冰凍土</text><rect x="330" y="153" width="450" height="30" fill="#c0392b"/><text x="795" y="175">&gt;3.0</text>
+<text x="60" y="240">Utqiaġvik / Deadhorse 長期</text><rect x="330" y="218" width="120" height="30" fill="#2e7d6b"/><text x="465" y="240">0.7–0.8</text>
+<text x="60" y="305">阿拉斯加內陸 2009–2018</text><rect x="330" y="283" width="180" height="30" fill="#e67e22"/><text x="525" y="305">1.2</text>
+<text x="60" y="370">Utqiaġvik 1962–2003</text><rect x="330" y="348" width="8" height="30" fill="#7f8c8d"/><text x="350" y="370">−0.12 至 +0.01</text>
+</g>
+<text x="450" y="455" text-anchor="middle" font-size="15" font-family="sans-serif">季節凍脹 5–6 cm 可掩蓋年沉降，須多年同季量測</text>
+<text x="450" y="485" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#555">來源：Streletskiy et al. 2025, Environ. Res. Lett. 20 013006</text>
+</svg>

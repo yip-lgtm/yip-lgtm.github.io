@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-size="24" font-weight="bold" fill="#123">兩個量化對照：動脈瘤盛行率與基線評估完成率</text>
+<text x="40" y="75" font-size="15" fill="#555">Aneurysm prevalence by exposure (left) and FY2025 baseline completion (right)</text>
+<g font-size="15" fill="#222">
+<text x="60" y="120" font-weight="bold">MRI 動脈瘤（各組 n=220）</text>
+<rect x="60" y="300" width="110" height="81" fill="#7ab"/><rect x="220" y="141" width="110" height="240" fill="#c55"/>
+<text x="75" y="290">低曝 2.7%</text><text x="225" y="131">高曝 9.5%</text>
+<text x="60" y="410">6/220</text><text x="220" y="410">21/220</text>
+<text x="60" y="445">OR 3.76；多變量 OR 1.81</text>
+<line x1="50" y1="381" x2="380" y2="381" stroke="#333"/>
+<text x="480" y="120" font-weight="bold">高風險人員基線認知評估</text>
+<rect x="500" y="381" width="70" height="-261" fill="#7a7"/>
+</g>
+<g font-size="15" fill="#222">
+<rect x="500" y="170" width="70" height="211" fill="#69a"/><rect x="600" y="240" width="70" height="141" fill="#d93"/><rect x="700" y="185" width="70" height="196" fill="#69a"/>
+<text x="495" y="160">陸軍 87%</text><text x="595" y="230">海軍 59%</text><text x="690" y="175">空軍 81%</text>
+<text x="480" y="410">整體 119,479 / 138,488 = 86%</text>
+<text x="480" y="445">GAO 達標門檻 95%；缺口 19,009 人</text>
+<line x1="470" y1="381" x2="830" y2="381" stroke="#333"/>
+<line x1="470" y1="150" x2="830" y2="150" stroke="#c55" stroke-dasharray="6 4"/>
+<text x="790" y="142" fill="#c55">95%</text>
+</g>
+</svg>

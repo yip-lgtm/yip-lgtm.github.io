@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="45" font-size="26" font-family="sans-serif" font-weight="bold">Perchlorate drinking-water levels (ppb / µg/L)</text>
+<text x="40" y="112" font-size="19" font-family="sans-serif">CA public health goal</text>
+<rect x="300" y="90" width="8" height="30" fill="#2b6cb0"/>
+<text x="318" y="112" font-size="19" font-family="sans-serif">1 ppb</text>
+<text x="40" y="170" font-size="19" font-family="sans-serif">Massachusetts MCL</text>
+<rect x="300" y="148" width="14" height="30" fill="#2b6cb0"/>
+<text x="324" y="170" font-size="19" font-family="sans-serif">2 ppb</text>
+<text x="40" y="228" font-size="19" font-family="sans-serif">California MCL</text>
+<rect x="300" y="206" width="42" height="30" fill="#2b6cb0"/>
+<text x="352" y="228" font-size="19" font-family="sans-serif">6 ppb</text>
+<text x="40" y="286" font-size="19" font-family="sans-serif">EPA proposed MCLG</text>
+<rect x="300" y="264" width="140" height="30" fill="#2b6cb0"/>
+<text x="450" y="286" font-size="19" font-family="sans-serif">20 ppb</text>
+<text x="40" y="344" font-size="19" font-family="sans-serif">EPA DWEL (RfD-based)</text>
+<rect x="300" y="322" width="172" height="30" fill="#2b6cb0"/>
+<text x="482" y="344" font-size="19" font-family="sans-serif">24.5 ppb</text>
+<text x="40" y="402" font-size="19" font-family="sans-serif">EPA MCL option B</text>
+<rect x="300" y="380" width="280" height="30" fill="#2b6cb0"/>
+<text x="590" y="402" font-size="19" font-family="sans-serif">40 ppb</text>
+<text x="40" y="460" font-size="19" font-family="sans-serif">EPA MCL option C</text>
+<rect x="300" y="438" width="560" height="30" fill="#2b6cb0"/>
+<text x="870" y="460" font-size="19" font-family="sans-serif">80 ppb</text>
+</svg>

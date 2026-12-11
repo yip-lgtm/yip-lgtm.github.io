@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#f7f9fb"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">風險暴露與成本訊號 / Exposure and cost signals</text>
+<g font-family="sans-serif" font-size="17">
+<text x="60" y="115">2050 高潛在融化基建</text><rect x="360" y="92" width="350" height="32" fill="#c0392b"/><text x="725" y="115">70%</text>
+<text x="60" y="185">2050 高風險關鍵基建</text><rect x="360" y="162" width="250" height="32" fill="#e67e22"/><text x="625" y="185">30–50%</text>
+<text x="60" y="255">雷達站點位於凍土</text><rect x="360" y="232" width="467" height="32" fill="#5b8db8"/><text x="725" y="255">57/61</text>
+<text x="60" y="325">Eielson 緩解佔造價</text><rect x="360" y="302" width="35" height="32" fill="#2e7d6b"/><text x="410" y="325">1–7%</text>
+</g>
+<text x="450" y="415" text-anchor="middle" font-size="16" font-family="sans-serif">Eielson 近年新建＋維修逾 1.64 億美元（2022 簡報）</text>
+<text x="450" y="450" text-anchor="middle" font-size="15" font-family="sans-serif">預防性緩解 1–7% 造價，遠低於事後重建</text>
+<text x="450" y="490" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#555">來源：Hjort et al. 2018/2022；DoD 2023 國會報告；SERDP</text>
+</svg>

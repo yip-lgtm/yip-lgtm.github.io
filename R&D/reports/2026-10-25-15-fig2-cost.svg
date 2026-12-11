@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="100%" height="100%" fill="white"/>
+<text x="450" y="40" font-size="24" font-weight="bold" text-anchor="middle">DDG-51 extra cost over smooth hull, 15 years (US$M / ship)</text>
+<text x="450" y="68" font-size="18" text-anchor="middle">每艦 15 年額外成本（百萬美元）— Schultz et al. 2011</text>
+<line x1="110" y1="430.0" x2="840" y2="430.0" stroke="#ddd"/><text x="100" y="435.0" font-size="15" text-anchor="end">0</text>
+<line x1="110" y1="355.0" x2="840" y2="355.0" stroke="#ddd"/><text x="100" y="360.0" font-size="15" text-anchor="end">10</text>
+<line x1="110" y1="280.0" x2="840" y2="280.0" stroke="#ddd"/><text x="100" y="285.0" font-size="15" text-anchor="end">20</text>
+<line x1="110" y1="205.0" x2="840" y2="205.0" stroke="#ddd"/><text x="100" y="210.0" font-size="15" text-anchor="end">30</text>
+<line x1="110" y1="130.0" x2="840" y2="130.0" stroke="#ddd"/><text x="100" y="135.0" font-size="15" text-anchor="end">40</text>
+<line x1="110" y1="55.0" x2="840" y2="55.0" stroke="#ddd"/><text x="100" y="60.0" font-size="15" text-anchor="end">50</text>
+<rect x="180" y="405.025" width="140" height="24.975" fill="#4a7ebb"/>
+<text x="250" y="395.025" font-size="22" font-weight="bold" text-anchor="middle">3.33</text>
+<text x="250" y="458" font-size="16" text-anchor="middle">FR-0 as-applied paint</text>
+<text x="250" y="480" font-size="16" text-anchor="middle">新漆粗糙度</text>
+<rect x="410" y="259.75" width="140" height="170.25" fill="#e08a2e"/>
+<text x="480" y="249.75" font-size="22" font-weight="bold" text-anchor="middle">22.7</text>
+<text x="480" y="458" font-size="16" text-anchor="middle">FR-30 typical</text>
+<text x="480" y="480" font-size="16" text-anchor="middle">典型重黏液</text>
+<rect x="640" y="101.5" width="140" height="328.5" fill="#c0392b"/>
+<text x="710" y="91.5" font-size="22" font-weight="bold" text-anchor="middle">43.8</text>
+<text x="710" y="458" font-size="16" text-anchor="middle">FR-60 upper bound</text>
+<text x="710" y="480" font-size="16" text-anchor="middle">上界小硬污損</text>
+<line x1="110" y1="430" x2="840" y2="430" stroke="#333" stroke-width="2"/></svg>

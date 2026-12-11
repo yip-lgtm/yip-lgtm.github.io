@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">美軍 PFAS 清理漏斗（2024 年 6 月，GAO）</text>
+<text x="450" y="70" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">DoD PFAS cleanup funnel, June 2024 (GAO-25-107401)</text>
+<g font-family="sans-serif" font-size="17">
+<text x="40" y="128">識別潛在釋放設施</text><rect x="300" y="105" width="520" height="34" fill="#7f1d1d"/><text x="830" y="128" font-weight="bold">718</text>
+<text x="40" y="188">完成初步評估/勘查</text><rect x="300" y="165" width="516" height="34" fill="#b45309"/><text x="826" y="188" font-weight="bold">712</text>
+<text x="40" y="248">判定需要進一步調查</text><rect x="300" y="225" width="420" height="34" fill="#0369a1"/><text x="730" y="248" font-weight="bold">580</text>
+<text x="40" y="308">已展開修復調查</text><rect x="300" y="285" width="268" height="34" fill="#15803d"/><text x="578" y="308" font-weight="bold">370</text>
+<text x="40" y="368">進入長期清理階段</text><rect x="300" y="345" width="4" height="34" fill="#111827"/><text x="318" y="368" font-weight="bold" fill="#b91c1c">0</text>
+</g>
+<text x="450" y="430" text-anchor="middle" font-size="16" font-family="sans-serif">已花費（2017 年起）26 億美元；未來估算 &gt;93 億美元（2025 財年起）</text>
+<text x="450" y="460" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#555">Spent since 2017: $2.6B; future estimate: &gt;$9.3B from FY2025</text>
+<text x="450" y="495" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#777">來源 / Source: GAO-25-107401 (2025-02)</text>
+</svg>

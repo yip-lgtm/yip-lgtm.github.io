@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-size="24" font-weight="bold" fill="#123">低強度爆炸：證據鏈由急性效應到長期診斷</text>
+<text x="40" y="75" font-size="15" fill="#555">Low-level blast: evidence chain from acute effects to long-term diagnoses</text>
+<g font-size="16" fill="#222">
+<rect x="40" y="110" width="250" height="120" rx="12" fill="#dceeff"/>
+<text x="60" y="145" font-weight="bold">劑量學 2024</text><text x="60" y="175">46 人訓練研究</text><text x="60" y="200">累積衝量可預測</text><text x="60" y="222">症狀變化（驗證後）</text>
+<rect x="330" y="110" width="250" height="120" rx="12" fill="#e4f5dc"/>
+<text x="350" y="145" font-weight="bold">INVICTA 前瞻隊列</text><text x="350" y="175">224 人，&gt;4.0 psi</text><text x="350" y="200">記憶／EEG／tau／</text><text x="350" y="222">UCHL1 數分鐘改變</text>
+<rect x="620" y="110" width="240" height="120" rx="12" fill="#fff0d6"/>
+<text x="640" y="145" font-weight="bold">反覆暴露</text><text x="640" y="175">教官約 12 次／2 年</text><text x="640" y="200">記憶與步態改變</text><text x="640" y="222">幅度更大、更持久</text>
+<rect x="180" y="300" width="250" height="120" rx="12" fill="#fde3e3"/>
+<text x="200" y="335" font-weight="bold">MRI 564 人</text><text x="200" y="365">白質高訊號 38.1%</text><text x="200" y="390">與累積暴露無關</text><text x="200" y="412">P = .82</text>
+<rect x="480" y="300" width="250" height="120" rx="12" fill="#ece4ff"/>
+<text x="500" y="335" font-weight="bold">退伍軍人 36,641 人</text><text x="500" y="365">高強度爆炸傷：</text><text x="500" y="390">癲癇 APR 1.79</text><text x="500" y="412">中風 APR 1.35</text>
+</g>
+<g stroke="#668" stroke-width="3" fill="none"><path d="M290 170 H325"/><path d="M580 170 H615"/><path d="M740 230 V265 H560"/><path d="M430 360 H475"/></g>
+<text x="40" y="480" font-size="14" fill="#555">急性與劑量證據較強；慢性結構／臨床因果仍屬觀察性。Acute/dose evidence stronger; chronic causality observational.</text>
+</svg>

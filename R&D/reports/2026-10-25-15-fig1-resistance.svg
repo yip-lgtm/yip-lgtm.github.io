@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><rect width="100%" height="100%" fill="white"/>
+<text x="450" y="40" font-size="24" font-weight="bold" text-anchor="middle">DTMB 5415 total resistance increase at 30 knots</text>
+<text x="450" y="68" font-size="18" text-anchor="middle">30 節總阻力增幅（vs hydraulically smooth / 水力光滑）— Choi et al. 2024 CFD</text>
+<line x1="110" y1="430" x2="840" y2="430" stroke="#ddd"/><text x="100" y="435" font-size="15" text-anchor="end">0%</text>
+<line x1="110" y1="365" x2="840" y2="365" stroke="#ddd"/><text x="100" y="370" font-size="15" text-anchor="end">5%</text>
+<line x1="110" y1="300" x2="840" y2="300" stroke="#ddd"/><text x="100" y="305" font-size="15" text-anchor="end">10%</text>
+<line x1="110" y1="235" x2="840" y2="235" stroke="#ddd"/><text x="100" y="240" font-size="15" text-anchor="end">15%</text>
+<line x1="110" y1="170" x2="840" y2="170" stroke="#ddd"/><text x="100" y="175" font-size="15" text-anchor="end">20%</text>
+<line x1="110" y1="105" x2="840" y2="105" stroke="#ddd"/><text x="100" y="110" font-size="15" text-anchor="end">25%</text>
+<rect x="180" y="368.9" width="140" height="61.1" fill="#4a7ebb"/>
+<text x="250" y="358.9" font-size="22" font-weight="bold" text-anchor="middle">4.7%</text>
+<text x="250" y="458" font-size="16" text-anchor="middle">Typical AF coating</text>
+<text x="250" y="480" font-size="16" text-anchor="middle">典型防污漆</text>
+<rect x="410" y="229.79999999999998" width="140" height="200.20000000000002" fill="#e08a2e"/>
+<text x="480" y="219.79999999999998" font-size="22" font-weight="bold" text-anchor="middle">15.4%</text>
+<text x="480" y="458" font-size="16" text-anchor="middle">Heavy slime</text>
+<text x="480" y="480" font-size="16" text-anchor="middle">重黏液膜</text>
+<rect x="640" y="121.90000000000003" width="140" height="308.09999999999997" fill="#c0392b"/>
+<text x="710" y="111.90000000000003" font-size="22" font-weight="bold" text-anchor="middle">23.7%</text>
+<text x="710" y="458" font-size="16" text-anchor="middle">Small calcareous</text>
+<text x="710" y="480" font-size="16" text-anchor="middle">小鈣質污損</text>
+<line x1="110" y1="430" x2="840" y2="430" stroke="#333" stroke-width="2"/></svg>

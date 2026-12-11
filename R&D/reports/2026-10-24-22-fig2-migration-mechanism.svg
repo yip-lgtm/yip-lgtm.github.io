@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="40" text-anchor="middle" font-size="23" font-family="sans-serif" font-weight="bold">禁令之後污染點解仲遷移：源區—包氣帶—地下水</text>
+<text x="450" y="66" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#555">Why contamination still migrates after the foam ban: source → vadose zone → groundwater</text>
+<g font-family="sans-serif" font-size="16">
+<rect x="60" y="100" width="230" height="90" rx="10" fill="#fef3c7" stroke="#b45309"/>
+<text x="175" y="132" text-anchor="middle" font-weight="bold">歷史源區</text>
+<text x="175" y="158" text-anchor="middle" font-size="14">訓練場/燃燒坑土壤</text>
+<text x="175" y="178" text-anchor="middle" font-size="14">前體物 + 長鏈 PFAS</text>
+<rect x="335" y="100" width="230" height="90" rx="10" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="450" y="132" text-anchor="middle" font-weight="bold">包氣帶滯留</text>
+<text x="450" y="158" text-anchor="middle" font-size="14">氣—水界面吸附</text>
+<text x="450" y="178" text-anchor="middle" font-size="14">PFOS 阻滯因子 146–1,355</text>
+<rect x="610" y="100" width="230" height="90" rx="10" fill="#dcfce7" stroke="#15803d"/>
+<text x="725" y="132" text-anchor="middle" font-weight="bold">地下水羽流</text>
+<text x="725" y="158" text-anchor="middle" font-size="14">短鏈/前體轉化產物</text>
+<text x="725" y="178" text-anchor="middle" font-size="14">向水井與地表水擴散</text>
+<path d="M295 145 L330 145" stroke="#111" stroke-width="3" marker-end="url(#a)"/>
+<path d="M570 145 L605 145" stroke="#111" stroke-width="3" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#111"/></marker></defs>
+<text x="450" y="245" text-anchor="middle" font-size="15">降雨事件：土壤近飽和 → 氣—水界面吸附減弱 → 脈衝式向下淋溶</text>
+<text x="450" y="272" text-anchor="middle" font-size="15">前體物生物轉化 → 終端全氟酸（PFOA/PFOS/PFHxS 等）持續生成</text>
+<rect x="110" y="310" width="680" height="120" rx="10" fill="#f8fafc" stroke="#64748b"/>
+<text x="450" y="342" text-anchor="middle" font-weight="bold">關鍵數字 / Key numbers</text>
+<text x="450" y="372" text-anchor="middle" font-size="15">Ellsworth AFB：包氣帶 PFAS 質量每年向水位面排放 &lt;0.2%（慢，但源頭存量大）</text>
+<text x="450" y="400" text-anchor="middle" font-size="15">飲用水 MCL：PFOA/PFOS 4.0 ppt；PFHxS/PFNA/HFPO-DA 10 ppt（EPA 2024）</text>
+<text x="450" y="480" text-anchor="middle" font-size="14" fill="#555">停用新泡沫 = 截斷新輸入；唔等於抽走土壤入面幾十年存量</text>
+<text x="450" y="520" text-anchor="middle" font-size="13" fill="#777">來源：Guo et al. 2020; Wallis et al. 2022; Anderson et al. 2022（經綜述引述）; EPA 2024</text>
+</g>
+</svg>
