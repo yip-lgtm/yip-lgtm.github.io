@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="45" text-anchor="middle" font-size="24" font-weight="bold" fill="#123">每日被偽造架次：300 → 1,500（2024 年）</text>
+<text x="450" y="78" text-anchor="middle" font-size="15" fill="#456">Flights spoofed per day, 2024: Q1/Q2 average vs August</text>
+<line x1="110" y1="430" x2="840" y2="430" stroke="#333" stroke-width="2"/>
+<rect x="257" y="370" width="130" height="60" fill="#2471a3"/>
+<text x="322" y="360" text-anchor="middle" font-size="17" font-weight="bold" fill="#123">300</text>
+<text x="322" y="458" text-anchor="middle" font-size="15" fill="#333">2024 Q1/Q2</text>
+<rect x="533" y="130" width="130" height="300" fill="#2471a3"/>
+<text x="598" y="120" text-anchor="middle" font-size="17" font-weight="bold" fill="#123">1,500</text>
+<text x="598" y="458" text-anchor="middle" font-size="15" fill="#333">2024-08</text>
+<text x="450" y="500" text-anchor="middle" font-size="13" fill="#667">來源：OPSGROUP GPS Spoofing WorkGroup 最終報告（2024-09-06）/ Source: OPSGROUP</text></svg>

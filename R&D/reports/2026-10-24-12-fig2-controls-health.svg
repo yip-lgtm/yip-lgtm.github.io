@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="40" y="45" font-size="26" font-family="sans-serif" font-weight="bold">控制降幅與低於REL仍見的健康風險</text>
+<text x="40" y="75" font-size="16" font-family="sans-serif" fill="#555">Measured control reductions vs symptom prevalence ratios below the REL</text>
+<g font-family="sans-serif" font-size="17">
+<text x="40" y="135">圍封+空氣淨化 TEA 0.25→0.03（-88%）</text><rect x="420" y="115" width="352" height="26" fill="#229954"/>
+<text x="40" y="195">個人總顆粒 0.22→0.06（-73%）</text><rect x="420" y="175" width="292" height="26" fill="#27ae60"/>
+<text x="40" y="255">主軸-20% 立銑霧量推算 -54%</text><rect x="420" y="235" width="216" height="26" fill="#7dcea0"/>
+<text x="40" y="315">主軸-20% 面銑霧量推算 -36%</text><rect x="420" y="295" width="144" height="26" fill="#a9dfbf"/>
+</g>
+<line x1="420" y1="100" x2="420" y2="340" stroke="#ccc"/>
+<g font-family="sans-serif" font-size="17">
+<text x="40" y="395">飛機發動機廠（低於REL）：皮膚炎 PR 2.59｜工作相關哮喘 PR 2.10｜哮喘症狀 PR 1.49</text>
+<text x="40" y="435" fill="#922b21">結論：工程控制有效，但「低於限值」不等於零風險，流體管理與皮膚防護不可缺。</text>
+</g>
+<text x="40" y="495" font-size="14" font-family="sans-serif" fill="#555">Sources: Yacher et al. 2000; Heitbrink et al. 2000 exponents; Meza et al. 2013.</text>
+</svg>

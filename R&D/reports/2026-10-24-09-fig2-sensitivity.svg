@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="sans-serif">
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="42" font-size="25" font-weight="bold" text-anchor="middle" fill="#1a1a2e">敏感度：77 宗是下界，介入狀態是風險熱點</text>
+<text x="225" y="88" font-size="18" font-weight="bold" text-anchor="middle" fill="#2e5a88">捕獲率假設 → 推算總數</text>
+<g font-size="17" fill="#222">
+<text x="60" y="140">100%</text><rect x="130" y="118" width="77" height="28" fill="#2e86c1"/><text x="215" y="140" font-weight="bold">77</text>
+<text x="60" y="195">50%</text><rect x="130" y="173" width="154" height="28" fill="#2e86c1"/><text x="292" y="195" font-weight="bold">154</text>
+<text x="60" y="250">25%</text><rect x="130" y="228" width="308" height="28" fill="#2e86c1"/><text x="446" y="250" font-weight="bold">308</text>
+</g>
+<text x="675" y="88" font-size="18" font-weight="bold" text-anchor="middle" fill="#922b21">非例行佔時假設 → 相對風險*</text>
+<g font-size="17" fill="#222">
+<text x="520" y="140">佔時 20%</text><rect x="625" y="118" width="48" height="28" fill="#c0392b"/><text x="681" y="140" font-weight="bold">約 8x</text>
+<text x="520" y="195">佔時 10%</text><rect x="625" y="173" width="108" height="28" fill="#c0392b"/><text x="741" y="195" font-weight="bold">約 18x</text>
+<text x="520" y="250">佔時 5%</text><rect x="625" y="228" width="228" height="28" fill="#c0392b"/><text x="861" y="250" font-weight="bold">38x</text>
+</g>
+<rect x="70" y="320" width="760" height="105" fill="#fef9e7" stroke="#d4ac0d"/>
+<text x="450" y="355" font-size="18" text-anchor="middle" fill="#7d6608">致命對照：41 宗死亡 (1992-2017)，83% 固定式，78% 自身動力撞擊</text>
+<text x="450" y="390" font-size="18" text-anchor="middle" fill="#7d6608">維修提及 24/41 = 58.5%（清除卡料、清潔感測器、排障）</text>
+<text x="450" y="475" font-size="14" text-anchor="middle" fill="#555">*說明性推論：假設非例行任務佔事故 66.7%，無實測暴露分母</text>
+<text x="450" y="502" font-size="14" text-anchor="middle" fill="#555">來源：Sanders et al. 2024；Layne 2023 (NIOSH)</text>
+</svg>

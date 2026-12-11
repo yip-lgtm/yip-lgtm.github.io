@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="38" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">高氯酸鹽飲用水標準階梯 (µg/L, 對數尺度)</text>
+<text x="450" y="64" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">Perchlorate drinking-water standards ladder (µg/L, log scale)</text>
+<!-- axis: x = 260 + log10(v)*300, v=1->260, 10->560, 100->860 capped -->
+<g font-family="sans-serif" font-size="16">
+<text x="250" y="118" text-anchor="end">加州 PHG 目標</text><rect x="260" y="100" width="8" height="26" fill="#7fb3d5"/><text x="278" y="118">1</text>
+<text x="250" y="168" text-anchor="end">麻省 MCL</text><rect x="260" y="150" width="90" height="26" fill="#2e86c1"/><text x="360" y="168">2</text>
+<text x="250" y="218" text-anchor="end">加州 MCL</text><rect x="260" y="200" width="233" height="26" fill="#2e86c1"/><text x="503" y="218">6</text>
+<text x="250" y="268" text-anchor="end">EPA 健康諮詢 (2009)</text><rect x="260" y="250" width="353" height="26" fill="#a9cce3"/><text x="623" y="268">15</text>
+<text x="250" y="318" text-anchor="end">EPA 擬議 MCLG / MCL</text><rect x="260" y="300" width="390" height="26" fill="#c0392b"/><text x="660" y="318">20</text>
+<text x="250" y="368" text-anchor="end">國防部關注水平</text><rect x="260" y="350" width="414" height="26" fill="#e67e22"/><text x="684" y="368">24</text>
+<text x="250" y="418" text-anchor="end">EPA 擬議 MCL 選項</text><rect x="260" y="400" width="480" height="26" fill="#922b21"/><text x="750" y="418">40</text>
+<text x="250" y="468" text-anchor="end">EPA 擬議 MCL 選項</text><rect x="260" y="450" width="571" height="26" fill="#641e16"/><text x="841" y="468">80</text>
+</g>
+<line x1="260" y1="90" x2="260" y2="490" stroke="#333"/>
+<text x="450" y="512" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#666">來源: EPA 91 FR 398 (2026); DoD 2006 policy; CA/MA state MCLs. 聯邦擬議值為州標準 3–40 倍。</text>
+</svg>

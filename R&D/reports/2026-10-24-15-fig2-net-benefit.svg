@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+<rect width="900" height="480" fill="#ffffff"/>
+<text x="450" y="38" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">EPA 量化淨效益不確定區間 (百萬美元/年, 3% 貼現)</text>
+<text x="450" y="64" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">Quantified net benefits uncertainty range ($M/yr, 3% discount, 2023$)</text>
+<!-- scale: x = 450 + v*22 ; v in [-16,8] -->
+<line x1="450" y1="90" x2="450" y2="400" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="450" y="84" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#c0392b">0 (收支平衡)</text>
+<g font-family="sans-serif" font-size="16">
+<text x="120" y="158">MCL 20 µg/L</text>
+<rect x="113" y="140" width="429" height="30" fill="#f5b7b1"/>
+<circle cx="278" cy="155" r="7" fill="#c0392b"/>
+<text x="113" y="192" font-size="14">區間 −15.3 至 +4.2；均值 −7.8</text>
+<text x="120" y="258">MCL 40 µg/L</text>
+<rect x="232" y="240" width="352" height="30" fill="#f9e79f"/>
+<text x="232" y="292" font-size="14">區間 −9.9 至 +6.1</text>
+<text x="120" y="358">MCL 80 µg/L</text>
+<rect x="289" y="340" width="313" height="30" fill="#a9dfbf"/>
+<text x="289" y="392" font-size="14">區間 −7.3 至 +6.9</text>
+</g>
+<text x="450" y="440" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#666">來源: EPA 91 FR 398 Exhibit 2–4 文字敘述 (2026)。三選項均值皆負，區間跨零；監測行政約佔總成本一半。</text>
+<text x="450" y="462" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#666">7% 貼現下 20 µg/L 均值 −17.3，區間 −22.9 至 −13.5（全負）。</text>
+</svg>

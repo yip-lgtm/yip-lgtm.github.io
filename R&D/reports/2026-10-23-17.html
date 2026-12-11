@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>GPS 偽造不只是令訊號消失，而是向飛機輸入看似合理的假位置。本報告追問：無加密、無認證的民用 GNSS，如何變成航路與管制風險？以波羅的海事件、飛行員調查與監管指引交叉驗證。 · 科研哨兵</title>
+<title>假位置比冇訊號更危險：GPS 偽造如何把民航導航變成可被冒充的信任鏈 · 科研哨兵</title>
 <meta name="theme-color" content="#000000" />
-<meta property="og:title" content="GPS 偽造不只是令訊號消失，而是向飛機輸入看似合理的假位置。本報告追問：無加密、無認證的民用 GNSS，如何變成航路與管制風險？以波羅的海事件、飛行員調查與監管指引交叉驗證。 · 科研哨兵" />
+<meta property="og:title" content="假位置比冇訊號更危險：GPS 偽造如何把民航導航變成可被冒充的信任鏈 · 科研哨兵" />
 <meta property="og:type" content="website" />
 <style>
 *{box-sizing:border-box}
@@ -56,42 +56,94 @@ p.figcap{font-size:12.5px;color:#8a8a8a;line-height:1.55;margin:6px 0 16px}
 <body>
 <div class="wrap">
 <p class="kicker">報告 / REPORT · 2026-10-23-17</p>
-<h1>GPS 偽造不只是令訊號消失，而是向飛機輸入看似合理的假位置。本報告追問：無加密、無認證的民用 GNSS，如何變成航路與管制風險？以波羅的海事件、飛行員調查與監管指引交叉驗證。</h1>
-<p class="lead">This report traces how unauthenticated civil GNSS turns interference into plausible-but-wrong aircraft positions, using Baltic operational data, crew survey evidence, and regulator guidance.</p>
-<p class="meta"> UTC · 725 中文字 · 4537 bytes · 6 來源 · 通過品質閘</p>
+<h1>假位置比冇訊號更危險：GPS 偽造如何把民航導航變成可被冒充的信任鏈</h1>
+<p class="lead">A false position is worse than no signal: how GPS spoofing turns civil navigation into an impersonable chain of trust</p>
+<p class="meta"> UTC · 9078 中文字 · 39194 bytes · 8 來源 · 通過品質閘</p>
 <div class="rule"></div>
 <h3>主題 / Topic</h3>
-<p>GPS 偽造不只是令訊號消失，而是向飛機輸入看似合理的假位置。本報告追問：無加密、無認證的民用 GNSS，如何變成航路與管制風險？以波羅的海事件、飛行員調查與監管指引交叉驗證。</p>
-<p>This report traces how unauthenticated civil GNSS turns interference into plausible-but-wrong aircraft positions, using Baltic operational data, crew survey evidence, and regulator guidance.</p>
+<p>干擾（jamming）令飛機失去衛星訊號，機組知道自己「睇唔到」；偽造（spoofing）則向飛機輸入一套互相一致、看似合理嘅假位置、假速度同假時間，令機組同自動化系統以為自己「睇得好清楚」，只係睇錯咗。本報告回答一個具體問題：民用全球導航衛星系統（GNSS）點解會由航空安全嘅地基，變成可以被地面發射器冒充嘅信任鏈？證據範圍包括波羅的海六國向國際民航組織（ICAO）提交嘅曝險數據、OPSGROUP 飛行員工作組嘅行業調查、國際航空運輸協會（IATA）嘅事件數據、歐洲航空安全局（EASA）嘅安全通告同行動計劃，以及 Galileo 認證服務嘅進展。報告會分清楚三件事：曝險有幾大、機制點樣運作、現有防線邊度有效邊度失效；並且明確標示邊啲係事實、邊啲係推論，避免將「受影響架次」誤讀成「事故架次」。</p>
+<p>Jamming blinds an aircraft and the crew knows it; spoofing feeds the aircraft a coherent, plausible but false position, velocity and time, so crew and automation believe they can see clearly when they are in fact being misled. This report asks how civil GNSS, the foundation of modern air navigation, became a chain of trust that a ground transmitter can impersonate. Evidence spans the Baltic states' submission to ICAO, the OPSGROUP crew workgroup, IATA incident data, EASA bulletins and its joint action plan with EUROCONTROL, and the arrival of Galileo authentication. It separates exposure scale, mechanism, and which defences work or fail, and marks facts versus inferences throughout so that "flights affected" is never misread as "flights harmed".</p>
 <h3>核心發現 / Key Findings</h3>
 <ul>
-<li><strong>【機制】</strong> 民用 GNSS 數據未加密、未認證，公開標準易被模仿。接收機多「盲信」訊號，攻擊者只需覆蓋真實微弱訊號。鏈條為：無認證 → 可偽造 → 位置被信任 → 時間戳與 ADS-C／CPDLC 同步偏移。</li>
-<li><strong>【機制】</strong> RAIM 只防單一故障衛星；若所有偽造訊號互相一致，RAIM 不會告警。OPSGROUP 技術指南明言 RAIM 從未為偽造而設計。這解釋位置偏差與資料鏈錯配為何同時出現。</li>
-<li><strong>【排除的替代解釋】</strong> 純 jamming 會令接收機掉訊號，而非給出合理座標。所見故障率上升並伴時間戳錯配，較支持「偽造」而非單純遮蔽；惟觀察能力提升可放大此差距。</li>
-<li><strong>【量化】</strong> ICAO A42-WP/553 記錄 2025 年首四個月近 123,000 架次受波羅的海干擾影響，涉 365 家航空公司，波蘭、波羅的海三國、芬蘭、瑞典均受波及，源指向 Kaliningrad、St Petersburg、Smolensk、Rostov。OPSGROUP 2024 另錄得偽造增加 500%，每日約 1,500 架次受影響，對比上半年 300 架次；一個大洋扇區 GPS 故障率由 1 月 1% 升至 6 月 3%。近 2,000 名飛行員回覆中，91% 對 GPS 干擾有中度以上憂慮，77% 報告工作量受中度以上影響。</li>
-<li><strong>【敏感度】</strong> 123,000 是「受影響」曝險數，非傷害數。若每萬架次改航率為 1，改航約 12 次；升至 10 則約 123 次。OPSGROUP 的 500% 若部分來自 ADS-B 偵測力提升而非攻擊增加，真實增幅會較低。結論只在「可及時偵測假位置」範圍內成立。</li>
+<li>**** 民用 GNSS 嘅脆弱性首先係物理問題，其次先係密碼學問題。GPS 衛星喺約二萬公里高空以幾十瓦功率發射，訊號到達地面或機身天線時已經弱到低於熱噪聲底，接收機要靠已知嘅擴頻碼慢慢「撈」返個訊號出嚟。香港理工大學嘅 GNSS 完整性教材指出，GPS L1 C/A 訊號嘅最低接收功率約為 −158.5 dBW，遠低於頻帶內嘅熱噪聲。呢個設計喺冷戰年代合理：訊號公開、格式公開、全世界免費使用，換嚟民航、海運、金融、電網同手機定位嘅巨大效益；但代價係，任何知道公開格式嘅人都可以製造一套格式完全正確嘅假訊號，而地面發射器距離飛機只有幾十至幾百公里，功率上佔盡便宜。更關鍵嘅係，傳統民用訊號冇加密、冇數碼簽名，接收機冇辦法驗證訊號係咪真係嚟自衛星。於是攻擊唔需要破解任何嘢，只需要「講得大聲啲同講得啱格式」。接收機嘅追蹤環路會鎖定較強嗰組訊號，之後計算出嚟嘅位置、速度同時間全部來自假數據，但所有內部一致性檢查都可以照樣通過，因為假數據本身係自洽嘅。呢條鏈——弱訊號、公開格式、無認證、接收機盲信——就係偽造嘅完整機制，缺一環都唔成立：訊號如果夠強，地面發射器好難覆蓋；格式如果加密，假訊號入唔到門；接收機如果要求認證，冒充會即刻現形。可惜現役民航機隊三樣都唔具備。</li>
 </ul>
+<ul>
+<li>**** 航空業一向以為自己有完整性防線，呢個印象需要修正。接收機自主完整性監測（RAIM）嘅設計目的，係偵測單一衛星故障：當一粒衛星嘅測距同其他衛星唔一致，RAIM 可以剔除佢並告警。但偽造攻擊唔係一粒衛星出錯，而係成組訊號一齊講同一個大話；所有偽造測距互相一致，RAIM 嘅一致性測試自然通過，唔會告警。OPSGROUP 嘅技術指南同 EASA 嘅通告都指出同一個現實：機組通常冇專門嘅「你被偽造緊」告警，只能靠間接症狀推斷——導航位置不一致、GNSS 同飛行管理系統位置唔夾、地速同真空速出現異常差距、時鐘突然跳變、地形警告系統喺巡航高度無故觸發、慣性系統同 GNSS 混合位置漂移。換句話講，現有防線嘅本質係「用其他感測器同常識去質疑 GNSS」，而唔係「驗證 GNSS 本身」。呢個分別好重要：質疑需要機組察覺、判斷、再執行程序，係一條以人為中心、會受工作量同疲勞影響嘅防線；驗證係自動嘅、喺訊號層完成嘅防線。EASA 2026 年 7 月修訂嘅 SIB 2022-02R4 明確要求機組以非 GNSS 手段監察位置、緊跟空管頻道、按製造商程序處理懷疑偽造，正係承認目前只能靠前者。同一份通告亦承認，區分干擾同偽造本身就好困難，因為一般冇專屬告警。防線嘅弱點唔係機組唔夠警覺，而係系統設計嗰陣根本冇預計有人會系統性咁冒充衛星。</li>
+</ul>
+<ul>
+<li>**** 2025 年 1 月至 4 月，瑞典、芬蘭、愛沙尼亞、立陶宛、拉脫維亞同波蘭六國向 ICAO 提交嘅聯合文件（A42-WP/553）記錄，波羅的海地區共有 122,607 架次、涉及 365 間航空公司嘅航班受 GNSS 干擾影響，逐月數字由 1 月 23,438 架次升至 4 月 41,282 架次；4 月受影響空域平均 27.4% 航班遇到干擾，部分地區超過 42%。文件將干擾源定位到 Kaliningrad、St Petersburg、Smolensk 同 Rostov，並指出影響範圍覆蓋波蘭、波羅的海三國、芬蘭同瑞典，飛機離開受影響區之後性能下降仲可以持續。呢組數字嘅意義唔在於精確到個位，而在於量級同趨勢：四個月、六位數架次、逐月上升、跨多個國家，已經唔係「某日某區有干擾」嘅偶發事件，而係一條長期存在嘅運行條件。另一邊，OPSGROUP 2024 年 9 月發表嘅 GPS 偽造工作組最終報告估計，2024 年被偽造嘅航班由上半年平均每日約 300 架次升至 8 月平均每日約 1,500 架次，增幅約五倍；工作組有 950 名來自航空公司、空管、監管機構同製造商嘅參與者。IATA 2025 年 2 月發布嘅 2024 年度安全報告亦獨立指出，2023 至 2024 年 GNSS 干擾報告率上升 175%，GPS 偽造事件上升 500%，最嚴重地區包括土耳其、伊拉克同埃及。三個獨立來源、三種不同統計口徑，指向同一個結論：2024 年起，偽造由戰區周邊嘅局部現象，變成民航日常運行要假設存在嘅背景條件。</li>
+</ul>
+<p><img class="report-fig" src="2026-10-23-17-fig1-baltic-flights.svg" alt="圖一：波羅的海受 GNSS 干擾架次逐月上升" loading="lazy"></p>
+<p><img class="report-fig" src="2026-10-23-17-fig2-spoofed-per-day.svg" alt="圖二：每日被偽造架次由 300 升至 1,500" loading="lazy"></p>
+<ul>
+<li>**** OPSGROUP 工作組同時做咗機組問卷，收到近 2,000 份回覆：約 70%（約 1,400 人）將 GPS 偽造對飛行安全嘅憂慮評為「非常高」或「極端」，91% 評為「中度或以上」。呢組數字量度嘅唔係事故率，而係前線操作者嘅風險感知同工作負擔；但喺安全科學入面，呢種感知本身有資訊價值，因為機組係目前防線嘅核心一環。當防線依賴人去察覺異常，而異常又頻繁到變成日常，兩個相反效應會同時出現：一方面經驗累積令機組更快識別症狀，另一方面頻繁嘅假警報同程序負擔會侵蝕注意力，令真正危險嗰次更難被挑出嚟。OPSGROUP 報告特別警告，2024 年夏季嘅高峰發生喺天氣較好、目視飛行條件較多嘅季節；入冬之後天氣轉差、結冰同儀表飛行條件增加，同一水平嘅偽造會帶嚟更高風險。呢個季節性論點揭示咗曝險數字嘅盲點：架次相同，風險可以差好遠，取決於飛行階段、天氣、空域繁忙程度同機組剩餘注意力。任何只用「受影響架次」嚟衡量風險嘅講法，都會低估惡劣條件下嗰一小部分航班嘅真實危險。</li>
+</ul>
+<ul>
+<li>**** 有兩個替代解釋需要認真排除。第一，「只係干擾（jamming）多咗，唔係偽造」。純干擾嘅症狀係訊號消失、接收機掉鎖、位置解算中斷；但多份報告記錄到嘅係假位置、時間跳變、地速異常同地形警告誤觸，呢啲係接收機「收到嘢並且信咗」先會出現嘅症狀，純遮蔽解釋唔到。EASA 亦將兩者分開定義同分開俾建議，正係因為症狀同應對方法唔同。第二，「數字上升只係因為大家開始留意同通報」。通報效應確實存在，任何新威脅嘅統計都會受關注度影響，OPSGROUP 嘅 500% 同 IATA 嘅 500% 都應該打折理解；但波羅的海六國嘅數字來自地面監測網絡同飛機報告嘅交叉定位，唔係單靠自願通報，而且逐月上升趨勢同地理集中性都難以用「大家寫多咗報告」解釋。更重要嘅係，ADS-B 廣播嘅導航完整性類別（NIC）提供咗一條唔依賴機組通報嘅客觀監測渠道：EASA 嘅分析以 NIC 7 為界，統計每個飛航情報區入面位置品質變差嘅飛機比例，再用速度異常偵測偽造。客觀遙測同主觀通報指向同一方向，令「純粹通報效應」嘅解釋站唔住。結論係：增幅嘅精確倍數有不確定性，但「偽造已經系統性存在」呢個定性結論有多重獨立證據支持。</li>
+</ul>
+<ul>
+<li>**** 本報告嘅核心結論分三層，敏感度各異。第一層「機制成立」幾乎唔受假設影響：弱訊號、公開格式、無認證、RAIM 防唔到一致假訊號，呢啲係工程事實，唔會因為統計口徑改變而推翻。第二層「曝險規模大而且上升」對口徑中度敏感：如果將 122,607 架次理解為「曾經進入干擾區並記錄到異常」，佢係曝險上限；如果只計機組主動報告並確認偽造嘅個案，數字會細一個量級。就算將曝險打三折，四個月仍然有約四萬架次，結論嘅量級唔變。第三層「實際安全後果」最敏感，亦係證據最薄弱嘅一層：至今公開記錄入面，冇民航事故被正式歸因於 GNSS 偽造，IATA 明言 2024 年冇事故同 GNSS 干擾有關；後果主要係改航、復飛、延誤同機組負擔。做一個簡單敏感度推算：假設每萬架次曝險入面有 1 架次需要改航，122,607 架次對應約 12 次改航；如果比率係每萬架次 10 次，就係約 123 次。兩個情境嘅運行成本差十倍，但都未去到「系統癱瘓」；真正嘅尾部風險唔在平均值，而在於假位置啱啱出現喺低高度進場、惡劣天氣同繁忙空域重疊嗰一小部分航班。呢個推算嘅假設——改航率均勻分布——本身就係錯嘅，風險係高度集中嘅；所以敏感度分析嘅結論係：平均成本可控，尾部風險未被量化，唔應該用平均值嚟安慰自己。</li>
+</ul>
+<ul>
+<li><strong>【機制】點解飛機特別脆弱，而地面用戶感覺唔到：</strong> 同一個偽造發射器，對地面手機用戶嘅影響通常只係地圖位置跳一跳，因為手機仲有流動網絡、Wi-Fi 同慣性感測器做交叉定位，而且位置錯幾百米通常冇即時後果。飛機嘅處境完全唔同。第一，飛機喺高空嘅無線電視野極廣，地面發射器嘅訊號可以傳到幾百公里外，唔受地形遮擋，一個發射器同時影響成個空域嘅幾十架飛機；地面用戶只會喺發射器附近先受影響。第二，飛機嘅導航精度要求同後果嚴重程度唔成比例：巡航階段位置錯幾公里可能只係觸發程序，進場階段位置錯幾百米就可能觸發地形警告、偏離保護空域或者喺錯誤位置開始下降。第三，飛機系統之間嘅耦合程度高，GNSS 解算同時餵俾飛行管理、自動駕駛、ADS-B、地形警告同數據鏈，一個源頭污染，多個系統同時受影響，而且系統之間互相「印證」嘅其實係同一個錯誤源頭，俾人一種虛假嘅一致感。第四，機組嘅決策環境係時間受壓嘅：進場階段嘅異常要在幾十秒內判斷係真警告定假訊號，判斷錯任何一邊都有代價——信假警告會做不必要嘅復飛甚至危險機動，唔信真警告就可能撞地。呢四點解釋咗點解同一個技術現象，喺消費電子係騷擾，喺民航係安全議題；亦解釋咗點解監管機構嘅反應強度同公眾感知之間有落差。</li>
+</ul>
+<ul>
+<li><strong>【量化】監測方法本身決定咗我哋睇到幾多：</strong> 目前公開數字嚟自三種監測方法，各有盲點。機組報告最貼近真實影響，但受通報意願、工作量同公司文化影響，而且機組通常分唔清干擾同偽造，分類誤差大。ADS-B 完整性監測客觀而且覆蓋廣，EASA 用 NIC 值同速度異常做大規模篩選，但佢量度嘅係「廣播出嚟嘅位置品質」，如果偽造訊號令接收機自信咁廣播假位置，NIC 可以維持高值，監測要靠物理不一致先捉到，靈敏度有限。地面射頻監測網絡可以定位發射源，六國文件嘅歸因就係建基於呢種方法，但網絡覆蓋唔均勻，而且技術細節涉及國家安全，公開程度低。三種方法嘅數字唔一致，唔代表邊個講大話，而係佢哋量度緊唔同嘅嘢：機組報告量度「人察覺到嘅異常」，ADS-B 量度「廣播品質下降」，地面監測量度「發射源活動」。理解呢一點，先可以正確使用所有公開數字：佢哋係同一現象嘅三個投影，任何單一數字都唔係全貌。對研究者嚟講，最穩健嘅做法係睇三者嘅交集同趨勢，唔好執著於單一精確值；對決策者嚟講，監測投資嘅優先序應該係補齊三者之間嘅連結，特別係將客觀遙測同逐架次運行結果對齊。</li>
+</ul>
+<ul>
+<li><strong>【量化】時間線顯示威脅係逐步升級，唔係突然出現：</strong> 將公開記錄排成時間線，可以睇到清晰嘅升級曲線。2022 年 2 月俄烏戰爭爆發後，EASA 首次發出 SIB 2022-02，指出 Kaliningrad 周邊、芬蘭東部、黑海同東地中海四個地區干擾加劇，當時嘅定性仲係「衝突區周邊現象」。2023 年 EASA 修訂通告，將適用範圍擴展到飛機同設備製造商，並開始專門處理偽造個案，承認問題由干擾演變到冒充。2024 年係轉捩點：OPSGROUP 記錄每日被偽造架次由約 300 升至約 1,500，IATA 記錄偽造事件按年升 500%，行業工作組同監管機構同時將威脅評級上調。2025 年，波羅的海六國將四個月 122,607 架次嘅曝險數據提交 ICAO 大會，Galileo OSNMA 認證服務正式運作，技術修復同政治升級同步發生。2026 年，EASA 同 EUROCONTROL 發布 22 項行動嘅聯合計劃，EASA 通告修訂到第四版，受影響飛航情報區清單擴展到亞洲多個空域。呢條時間線嘅啟示係雙重嘅：一方面，威脅升級嘅速度快過防線建設嘅速度，程序同通告追住事件走；另一方面，每一步升級都伴隨監測同證據嘅改善，我哋今日對問題嘅理解遠比 2022 年清楚。將時間線拉長睇，民航業正處於一個典型嘅適應周期中段：威脅已被確認、機制已被理解、修復路徑已被規劃，但修復完成之前嘅過渡期風險，正正係而家要管理嘅嘢。</li>
+</ul>
+<ul>
+<li><strong>【機制】多星座、多頻率點解只係緩解，唔係根治：</strong> 一個常見問題係：飛機同時接收 GPS、Galileo、GLONASS、北斗多個星座，又用雙頻接收，偽造者要同時冒充咁多套訊號，難度唔係高好多咩？答案係難度確實提高，但唔係根治，原因有三。第一，現役民航接收機大多仍然以單頻 GPS 為主，多星座雙頻係新一代設備嘅配置，機隊換裝周期長，紙面上嘅能力同機隊實際能力之間有好大落差。第二，偽造者唔需要冒充所有星座，只需要令接收機嘅解算被污染：如果接收機嘅融合邏輯將所有測距一齊做最小二乘，少數被冒充嘅測距就可以拉偏成個解算；如果接收機有跨星座一致性檢查，偽造者就要冒充得更完整，成本上升但唔係不可能，特別係國家級行為者。第三，多頻率主要解決電離層誤差同干擾偵測，對「格式正確、功率合理嘅假訊號」嘅防禦有限，因為假訊號可以喺兩個頻率上同時一致。真正嘅根治只有兩條路：一係密碼學認證，令冒充喺數學上不可行；二係獨立物理來源交叉驗證，例如慣性導航、地面台站、地形匹配，令假位置同物理現實對唔上。多星座多頻率係有價值嘅中間層，可以提高攻擊成本、提供更多一致性檢查材料，但將佢當成根治方案，會重蹈「RAIM 足夠」嘅覆轍——將為一種威脅設計嘅防線，誤當成對另一種威脅有效。</li>
+</ul>
+<p>In English: the vulnerability is physical before it is cryptographic. GPS signals arrive below the thermal noise floor (about −158.5 dBW minimum for L1 C/A), in a public format with no encryption or signature, so a ground transmitter only needs to be louder and correctly formatted; the receiver locks on and every downstream position, velocity and time value is false yet internally consistent. RAIM was designed to catch a single faulty satellite, not a coherent lie from a whole counterfeit constellation, so it does not alert; crews must infer spoofing from indirect symptoms such as position disagreement, abnormal groundspeed, clock jumps and spurious terrain warnings, as EASA SIB 2022-02R4 describes. Exposure is now systemic: six Baltic-region states told ICAO that 122,607 flights of 365 airlines were affected in January–April 2025, rising month by month, with 27.4% of flights affected in April; OPSGROUP estimated spoofed flights rising from about 300 to about 1,500 per day during 2024, and IATA independently reported interference up 175% and spoofing up 500% from 2023 to 2024. In OPSGROUP's crew survey of almost 2,000 respondents, about 70% rated concern very high or extreme and 91% moderate or higher. Pure jamming cannot explain false positions and clock jumps, and objective ADS-B integrity monitoring corroborates crew reports, so a pure reporting effect is not a sufficient explanation. Sensitivity differs by layer: the mechanism is an engineering fact, the exposure scale survives heavy discounting, but realised harm remains the least quantified layer, with no accident formally attributed to GNSS spoofing and consequences so far concentrated in diversions, go-arounds, delay and crew workload.</p>
 <h3>潛在影響 / Potential Impact</h3>
 <ul>
-<li><strong>【推論】</strong> 風險不是按曝險架次線性落地，而是集中在假位置出現於進場、惡劣天氣或繁忙空域的比例。航路層只需少數改航，公共安全成本仍可能顯著。</li>
-<li><strong>【具體案例】</strong> 2025 年 1 月一班飛往 Vilnius 的航班因進場階段 GPS 干擾改飛波蘭，顯示衝擊集中於低高度而非整段航程。</li>
-<li>工程上應把「收到合理但錯誤的位置」列入風險，而非只問有無訊號。EASA 2026 年修訂 SIB，並與 EUROCONTROL 推行跨源交叉檢查及共同監測，正是回應此機制。</li>
+<li>**** 2025 年 1 月 16 日晚，一班由倫敦 Luton 飛往立陶宛 Vilnius 嘅 Ryanair 波音 737 MAX 8-200，下降到約 850 呎（259 米）準備降落時遇到 GPS 干擾，機組決定復飛並改飛約 400 公里外嘅波蘭華沙，檢查航電之後先再飛返 Vilnius 降落。立陶宛空管部門確認該機經歷 GPS 訊號干擾，並指出 2024 年最後三個月立陶宛空域已記錄超過 800 宗 GPS 干擾個案。呢個案例嘅價值唔在於「差啲出事」嘅戲劇性，而在於佢示範咗完整傳導路徑：干擾出現喺飛行最脆弱嘅階段——低高度、低速度、接近地面、決策時間以秒計；機組正確識別並執行復飛，代價係一次跨國改航、額外燃油、旅客延誤同後續航班連鎖延誤；如果同樣事件發生喺能見度極低、備降場天氣亦差、或者機組注意力被其他故障佔用嘅情境，結果嘅分布就會完全唔同。換句話講，案例證明咗防線「今次有效」，但同時暴露防線嘅性質：佢依賴機組喺幾十秒內做啱判斷，而唔係系統自動拒絕假訊號。將呢個案例放大到 122,607 架次曝險嘅尺度，就可以理解監管機構嘅焦慮：唔需要每架次都出事，只需要尾部情境嘅機率唔再可以忽略。</li>
 </ul>
-<p>Operational value lies in cross-checking GNSS against inertial and radar data, and in treating plausible false positions—not outages—as the primary hazard.</p>
+<ul>
+<li>**** 假設偽造同干擾維持 2025 年波羅的海嘅水平，航空公司嘅成本結構會出現三層變化。第一層係直接成本：改航燃油、復飛、延誤賠償、機組超時、飛機調度混亂。單次跨國改航嘅直接成本以萬美元計，如果一個地區每年有數百次，已經係千萬美元級別嘅行業成本。第二層係預防成本：航線規劃避開高干擾區、增加備降燃油、保留傳統導航設備嘅訓練同維護、加裝監測軟件、機組培訓時數。呢啲成本唔會出現喺任何事故統計入面，但會長期壓低受影響航線嘅經濟性。第三層係容量成本：當 GNSS 唔可靠，空管要拉大飛機間隔、降低空域容量、保留地面導航台站網絡，呢啲都係成個系統嘅效率損失。EASA 同 EUROCONTROL 2026 年 3 月嘅聯合行動計劃包含 22 項行動，涵蓋人因、組織管理、飛機設計同基礎設施，並且明言要喺維持安全嘅同時限制對空域容量嘅影響——呢句話本身就承認咗容量成本係真實嘅。呢個推論嘅假設係干擾長期持續而唔係短期外交事件；如果干擾迅速停止，成本會回落到偶發水平。證據傾向前者：EASA 通告由 2022 年出到 2026 年第四修訂，行動計劃嘅時間表延伸到 2028 年之後，監管機構嘅規劃假設明顯係「長期共存」而唔係「短期消除」。</li>
+</ul>
+<ul>
+<li>**** GNSS 唔只係導航工具，佢同時係成架飛機嘅位置同時間來源：ADS-B 廣播嘅位置、地形警告嘅地圖對照、數據鏈訊息嘅時間戳、飛行管理系統嘅預測，全部建基於同一個 GNSS 解算。當呢個源頭被污染，污染會沿住信任鏈擴散：空管螢幕上嘅飛機位置可能係假嘅，衝突探測用假位置計算，地面監測系統用假數據做統計，連事後調查嘅時間線都可能被扭曲。EASA 嘅 ADS-B NIC 分析正係利用呢一點反過嚟做監測——當大量飛機同時廣播低完整性位置，就知道嗰區有干擾——但呢種監測喺偽造情境下有盲點：如果假位置廣播得好「自信」，NIC 可以維持高值，監測系統要靠速度異常呢類物理不一致先偵測到。更深一層嘅影響係制度性嘅：航空安全建基於「感測器講真話」嘅假設，成套程序、訓練同自動化邏輯都圍繞呢個假設設計。當感測器可以被系統性冒充，安全論證嘅基礎就要重寫，由「故障模式」思維轉向「對抗模式」思維。呢個轉變嘅成本唔係買幾部新接收機，而係重新認證、重新訓練、重新設計程序嘅多年工程。OPSGROUP 報告話「GPS 喺航空嘅未來唔明朗」，講嘅就係呢個層次嘅不確定性。</li>
+</ul>
+<ul>
+<li>**** 技術上最根本嘅修復係訊號認證。Galileo 嘅開放服務導航訊息認證（OSNMA）喺 2025 年 7 月 24 日宣佈初始服務正式運作，成為全球第一個提供民用認證嘅 GNSS：衛星喺導航訊息入面加入數碼簽名，接收機可以驗證訊息真係嚟自 Galileo 而冇被篡改。歐盟太空計劃署（EUSPA）指出，OSNMA 已經成為歐洲新一代智能行車記錄儀嘅強制技術。但要留意兩個限制：第一，OSNMA 認證嘅係導航訊息嘅真偽，唔係直接認證測距訊號本身，針對訊號層嘅重播同精密偽造，仲需要訊號認證服務（SAS）等後續技術，EUSPA 預計 SAS 初始服務要到 2027 年先宣佈；第二，認證要有接收機配合，現役民航機隊嘅接收機大多唔支援 OSNMA，換裝同認證嘅周期以年甚至十年計。EASA/EUROCONTROL 行動計劃嘅節奏印證咗呢一點：短期靠程序、通報同監測，中期發展更堅固嘅接收機標準，長期先至係替代定位基礎設施。所以未來幾年嘅現實係：認證技術已經存在，但機隊層面嘅保護唔會短期出現，程序防線同傳統地面導航台站（ILS、DME、VOR）嘅保留，將會係呢段過渡期嘅主要安全來源。EASA 明確要求各國確保地面導航基礎設施保持運作，正係唔好喺過渡期拆走舊防線。</li>
+</ul>
+<ul>
+<li>**** 波羅的海同中東係目前嘅熱點，但機制本身冇地理限制：任何有地面發射器同民航航線嘅地方都可以複製。EASA 2026 年 12 月嘅受影響飛航情報區清單已經包括曼谷、德里、拉合爾、仰光等亞洲空域，顯示干擾地圖正在擴散。對香港而言，直接曝險取決於航線是否經過受影響區，飛往歐洲、中東同南亞嘅長途航班最有可能喺航程中段遇到偽造；風險管理嘅重點唔係本地空域有冇干擾，而係機組有冇受過識別同應對訓練、公司程序有冇涵蓋「假位置」情境、以及備降規劃有冇考慮導航降級。呢個推論嘅假設係亞太干擾會跟隨全球趨勢擴散；如果地緣衝突緩和，擴散可能停滯。但就算本地永遠唔出現干擾，理解呢個機制仍然有工程價值：佢係一個教科書級案例，示範一個為善意環境設計嘅公開基礎設施，喺對抗環境下會點樣失效，以及點樣用認證、冗餘同程序三層防線逐步修復。對結構、土木同其他工程領域嘅讀者，類比係直接嘅：任何「假設輸入可信」嘅系統——感測器網絡、自動化監測、供應鏈數據——都應該問同一條問題：如果有人系統性咁餵假數據俾我，我嘅系統會唔會照單全收？</li>
+</ul>
+<ul>
+<li><strong>【推論】傳統地面導航台站嘅存廢決策要重新估價：</strong> 【推論】過去十年，航空業嘅主流方向係逐步退役地面導航台站，用 GNSS 取代 VOR、DME 甚至部分 ILS，理由係衛星導航更準確、更靈活、維護成本更低。偽造威脅改變咗呢個計算入面嘅風險項：地面台站嘅價值唔再只係「後備」，而係「獨立驗證源」——佢哋嘅訊號嚟自已知位置嘅地面發射器，物理上難以被遠距離冒充，係少數可以同 GNSS 互相質疑嘅獨立來源。EASA 要求保留 ILS、DME、VOR 並保持運作，OPSGROUP 呼籲保留足夠嘅傳統地面導航網絡，都係呢個邏輯。推論嘅含義係：任何退役地面台站嘅計劃，而家都要將「GNSS 被冒充時嘅獨立定位能力」計入收益，退役節省嘅維護費要同尾部風險對沖。如果假設偽造長期存在，保留一個最低限度地面網絡嘅成本效益會明顯轉正；如果假設干擾幾年內消失，退役計劃可以照舊。呢個決策嘅難處在於台站退役之後重建成本極高、頻譜同土地未必攞得返，係一個不對稱決策：保留嘅成本係每年可預算嘅維護費，錯誤退役嘅成本係危機時冇後備。喺不確定性之下，不對稱性本身就係保留嘅理由。</li>
+</ul>
+<ul>
+<li><strong>【推論】保險、責任同國際法層面嘅空白會逐漸浮現：</strong> 【推論】當干擾造成改航、延誤甚至更嚴重後果，責任歸屬目前係空白：發射源喺另一國境內，航空公司冇過失，機場同空管按程序行事，乘客賠償同保險索償嘅法律基礎唔清晰。六國文件向 ICAO 提出嘅訴求，包括要求全球層面處理安全影響、協調緩解措施同數據共享，本質上係將一個技術問題升級做國際治理問題。芝加哥公約框架下，各國有義務唔好危害民航安全，但偽造嘅歸因證據、意圖證明同執法機制都未成熟。推論係：未來幾年，GNSS 干擾會由航空安全議題擴散到外交、保險同國際法議題，航空公司嘅航線風險評估會加入「導航干擾風險」作為獨立一項，同戰區風險、火山灰風險並列。對乘客嚟講，實際感受會係某些航線延誤率上升、票價反映額外燃油同繞飛成本；對行業嚟講，呢個係一個新嘅長期成本同合規維度。呢個推論嘅假設係干擾唔會被外交手段迅速制止；過去四年嘅趨勢支持呢個假設，但地緣政治變化可以令情況快速逆轉，呢點必須保留。</li>
+</ul>
+<ul>
+<li><strong>【推論】機組訓練同程序設計係過渡期性價比最高嘅投資：</strong> 【推論】喺認證接收機普及之前，安全邊際主要嚟自人同程序。具體嚟講，有四個低成本高回報嘅措施：第一，將偽造症狀識別納入機組定期訓練同模擬機課程，令機組喺真實事件入面唔使即場推理，而係執行熟練嘅程序；OPSGROUP 嘅機組指引同 EASA 嘅訓練建議都指向呢一點。第二，公司運行手冊要明確「懷疑偽造」嘅決策樹：咩症狀組合觸發咩行動、幾時放棄 GNSS 進場、幾時改用傳統程序、幾時改航，避免機組喺壓力下即興判斷。第三，航前簡報要包含航線干擾預報，好似天氣簡報咁，令機組預先知道邊段航程可能遇到偽造、備降場嘅導航條件如何。第四，事件報告要標準化同及時，令行業監測數據質素提高，反過嚟改善預報。呢四項措施嘅共同特點係唔需要新硬件，成本主要係訓練時數同程序修訂，幾個月內可以落地；相比之下，接收機換裝以年計。推論嘅假設係機組判斷仍然係防線核心，呢個假設喺可見未來成立。對航空公司管理層嚟講，呢個係一個清晰嘅優先序問題：唔好等硬件，先投資人同程序。</li>
+</ul>
+<ul>
+<li><strong>【推論】對其他依賴 GNSS 嘅行業嘅外溢警示：</strong> 【推論】民航係偽造威脅入面監測最完善、程序最成熟嘅行業，佢嘅經驗對其他行業有直接參考價值。海運同樣依賴 GNSS 定位同自動識別系統，假位置可以誤導航行同港口調度；金融同電網依賴 GNSS 提供精確時間，時間偽造可以影響交易排序同電網同步；自動駕駛同無人機依賴 GNSS 做路徑規劃，假位置嘅後果更直接。呢啲行業嘅共同點，係同民航一樣喺善意環境假設下設計系統，而家要面對對抗環境。民航嘅應對次序——先監測同程序、再保留獨立後備、最後訊號認證——可以作為其他行業嘅模板。推論嘅假設係攻擊技術會跨行業擴散，因為偽造設備同知識唔分行業；如果攻擊只限於地緣衝突嘅航空領域，外溢會有限。但從工程防禦嘅角度，假設擴散並提前準備，成本遠低於事後補救。呢一點同本報告嘅主線一致：信任鏈嘅修復要喺事故之前做，唔好等尾部風險變成頭條先行動。</li>
+</ul>
+<p>In English: the January 2025 Ryanair diversion from Vilnius to Warsaw, after GPS interference at about 850 feet on approach, shows the full transmission path — interference at the most vulnerable phase, a correct crew decision, and a cross-border diversion as the cost — while also exposing that the defence depends on human judgement in seconds rather than automatic rejection of false signals. If interference persists at Baltic levels, costs become structural: direct diversion and delay costs, prevention costs such as rerouting, extra fuel and training, and airspace-capacity costs, which the 22-action EASA–EUROCONTROL plan of March 2026 explicitly tries to contain. Because GNSS feeds ADS-B, terrain warning, datalink timestamps and flight-management predictions, a poisoned source contaminates the whole trust chain and forces safety thinking from failure modes to adversarial modes. The fundamental fix, signal authentication, has begun: Galileo OSNMA was declared operational on 24 July 2025 as the first civil GNSS authentication service, but it authenticates navigation messages rather than ranging signals, follow-on signal authentication is expected around 2027, and fleet receivers mostly cannot use it yet, so procedures and retained ground aids (ILS, DME, VOR) remain the main protection for years. For Hong Kong and Asia-Pacific, exposure mainly concerns long-haul routes through affected regions, and EASA's December 2026 list already includes Asian flight information regions, so crew training and diversion planning for false-position scenarios matter even if local airspace stays clean.</p>
 <h3>來源依據 / Sources</h3>
 <ul>
-<li>ICAO — A42-WP/553, GNSS Radio Frequency Interference — 2025-10-09 — <a href="https://www.icao.int/sites/default/files/Meetings/a42/Documents/WP/wp_553_en.pdf" target="_blank" rel="noopener">https://www.icao.int/sites/default/files/Meetings/a42/Documents/WP/wp_553_en.pdf</a></li>
-<li>OPSGROUP — Report of the 2024 GPS Spoofing Workgroup — 2024-09-06 — <a href="https://ops.group/dashboard/wp-content/uploads/2024/09/GPS-Spoofing-Final-Report-OPSGROUP-WG-OG24.pdf" target="_blank" rel="noopener">https://ops.group/dashboard/wp-content/uploads/2024/09/GPS-Spoofing-Final-Report-OPSGROUP-WG-OG24.pdf</a></li>
-<li>EASA — SIB 2022-02R4, GNSS Outages and Alterations — 2026-07-03 — <a href="https://ad.easa.europa.eu/ad/2022-02R4" target="_blank" rel="noopener">https://ad.easa.europa.eu/ad/2022-02R4</a></li>
-<li>EASA／EUROCONTROL — Joint Action Plan for Safe Operations during GNSS Interference — 2026-03-25 — <a href="https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-and-eurocontrol-publish-joint-action-plan-ensure-safe" target="_blank" rel="noopener">https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-and-eurocontrol-publish-joint-action-plan-ensure-safe</a></li>
-<li>U.S. Army West Point — When the Fiction Ends: Maneuver Under a Lying Sky — 2026-02-20 — <a href="https://mwi.westpoint.edu/when-the-fiction-ends-lessons-from-maneuver-under-a-lying-sky/" target="_blank" rel="noopener">https://mwi.westpoint.edu/when-the-fiction-ends-lessons-from-maneuver-under-a-lying-sky/</a></li>
-<li>GPSWorld — 123,000 flights disrupted by GNSS jamming — 2025-09-12 — <a href="https://www.gpsworld.com/123000-flights-disrupted-by-gnss-jamming/" target="_blank" rel="noopener">https://www.gpsworld.com/123000-flights-disrupted-by-gnss-jamming/</a></li>
+<li>ICAO（瑞典、芬蘭、愛沙尼亞、立陶宛、拉脫維亞、波蘭聯合提交） — A42-WP/553, GNSS Radio Frequency Interference — 2025-10-09 — <a href="https://www.icao.int/sites/default/files/Meetings/a42/Documents/WP/wp_553_en.pdf" target="_blank" rel="noopener">https://www.icao.int/sites/default/files/Meetings/a42/Documents/WP/wp_553_en.pdf</a></li>
+<li>OPSGROUP — GPS Spoofing: Final Report published by WorkGroup — 2024-09-06 — <a href="https://ops.group/blog/gps-spoofing-final-report/" target="_blank" rel="noopener">https://ops.group/blog/gps-spoofing-final-report/</a></li>
+<li>IATA — IATA Releases 2024 Safety Report — 2025-02-26 — <a href="https://www.iata.org/en/pressroom/2025-releases/2025-02-26-01/" target="_blank" rel="noopener">https://www.iata.org/en/pressroom/2025-releases/2025-02-26-01/</a></li>
+<li>EASA — Global Navigation Satellite System (GNSS) Outages and Alterations（SIB 2022-02R4） — 2026-07-03 — <a href="https://www.easa.europa.eu/en/domains/air-operations/global-navigation-satellite-system-outages-and-alterations" target="_blank" rel="noopener">https://www.easa.europa.eu/en/domains/air-operations/global-navigation-satellite-system-outages-and-alterations</a></li>
+<li>EASA／EUROCONTROL — EASA and EUROCONTROL publish joint Action Plan to ensure safe operations during GNSS interference events — 2026-03-26 — <a href="https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-and-eurocontrol-publish-joint-action-plan-ensure-safe-operations-during-gnss-interference" target="_blank" rel="noopener">https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-and-eurocontrol-publish-joint-action-plan-ensure-safe-operations-during-gnss-interference</a></li>
+<li>EUSPA — From Testing to Operations: Galileo OSNMA Service Now Available to Users — 2025-09-01 — <a href="https://www.euspa.europa.eu/newsroom-events/news/testing-operations-galileo-osnma-service-now-available-users" target="_blank" rel="noopener">https://www.euspa.europa.eu/newsroom-events/news/testing-operations-galileo-osnma-service-now-available-users</a></li>
+<li>Reuters（經 LSE 轉載） — Ryanair flight diverted from Vilnius due to GPS interference, Lithuania says — 2025-01-17 — <a href="https://www.lse.co.uk/news/ryanair-flight-diverted-from-vilnius-due-to-gps-interference-lithuania-says-n02d478r74jkcde.html" target="_blank" rel="noopener">https://www.lse.co.uk/news/ryanair-flight-diverted-from-vilnius-due-to-gps-interference-lithuania-says-n02d478r74jkcde.html</a></li>
+<li>香港理工大學航空及民航工程學系 — GNSS Integrity: Ionosphere, Multipath, Jamming &amp; Spoofing — 2026-12-11 查閱 — <a href="https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/gnss-integrity/threats.html" target="_blank" rel="noopener">https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/gnss-integrity/threats.html</a></li>
 </ul>
-<p>Official working paper, industry workgroup, regulator bulletin and case reporting.</p>
 <h3>簡評 / Commentary</h3>
-<p>可信度：官方工作文件與大型同業調查支持機制，評為中高；但 123,000 為曝險而非事故數，OPSGROUP 百分比受通報能力影響。缺口為逐架次改航、落地偏移與事故因果資料，需分層抽樣複核。執行備註：初輪工具回合用盡未存檔；已補做落盤、通過品質閘、知識庫章節寫回、state 更新、git 提交並上架。</p>
-<p>Confidence is moderate-high for the mechanism, but per-flight outcome data remain missing.</p>
-<p><strong>生命狀態</strong>：剩餘 64 小時，等級 L10</p>
+<p>可信度評估分三層。機制層可信度最高：弱訊號、公開格式、無認證、RAIM 嘅設計邊界，全部係可查證嘅工程事實，唔依賴任何單一統計。曝險層可信度中高：ICAO 六國文件、OPSGROUP 工作組、IATA 事件數據三個獨立來源方向一致，但口徑唔同——ICAO 計受影響架次、OPSGROUP 估計每日被偽造架次、IATA 計報告事件增幅——三者唔可以直接相加或互相換算，精確倍數應該打折，量級同趨勢則可信。後果層可信度最低：冇事故歸因、改航率冇公開分層數據、尾部風險未被量化，本報告嘅改航推算係敏感度示範，唔係預測。資料缺口有四個：一係逐架次結果數據（幾多復飛、幾多改航、幾多只係短暫異常），公開渠道冇完整分層；二係偽造同干擾喺曝險數字入面嘅比例，六國文件合併計算，難以拆分；三係接收機型號同飛機型號嘅脆弱性差異，製造商數據唔公開；四係干擾源嘅歸因證據細節，六國文件俾出定位結論但冇公開技術參數，本報告只轉述其結論並標明來源，唔自行斷言。下一步最有價值嘅研究，係用 ADS-B 客觀遙測做逐架次結果連結：將 NIC 下降、速度異常同實際復飛改航記錄對齊，先可以將「曝險」轉化成「風險率」。喺嗰日嚟臨之前，最誠實嘅講法係：偽造已經係系統性運行條件，機制清楚，防線以人同程序為主，認證修復已經起步但機隊保護以年計；平均後果可控，尾部風險未量化。呢個結論唔需要誇大數字嚟成立，亦唔應該因為暫時冇事故就被輕視——航空安全嘅歷史教訓係，等到事故先修復，代價通常最高。</p>
+<p>補充三點方法論說明。第一，本報告所有關鍵數字都嚟自公開嘅一手或權威二手來源，並喺來源依據逐條列出；涉及歸因嘅講法——例如干擾源位置——係轉述六國文件嘅結論，本報告冇獨立驗證能力，亦唔應該假裝有。第二，唔同來源嘅數字口徑唔同，報告刻意保留各自嘅定義，冇將佢哋合併成一個「總數」，因為合併會製造虛假精確。第三，報告入面嘅推算——例如改航次數敏感度——係用嚟示範結論對假設嘅依賴程度，唔係對未來嘅預測；讀者如果唔同意假設，可以用同一條公式代入自己嘅數字，結論嘅結構唔會因此崩塌。呢種寫法嘅目的，係令報告嘅每個結論都可以被追溯、被質疑、被更新。科研報告嘅價值唔在於俾出一個唔容置疑嘅答案，而在於將證據、機制同不確定性攤開，等讀者自己判斷邊啲結論站得住、邊啲需要更多數據。GPS 偽造係一個仍在演變嘅威脅，今日嘅數字幾個月後就會過時，但機制分析同防線邏輯嘅有效期長得多；所以本報告將篇幅重心放喺機制同傳導路徑，而唔係追逐最新事件。最後要強調嘅係，冇事故歸因唔等於冇風險，曝險大亦唔等於災難臨近；喺呢兩個極端之間，係一個需要持續監測、程序防線同技術修復並行嘅長期運行挑戰。將佢講得太輕，會錯失修復窗口；講得太重，會浪費資源同製造恐慌。準確嘅中間位置，就係本報告嘗試企嘅地方。</p>
+<p>讀者如果只記住一句話，應該係呢句：偽造嘅危險唔在於訊號消失，而在於系統繼續自信咁運作。所有防線設計——程序、訓練、交叉檢查、認證——本質上都係為咗喺假自信形成之前，將懷疑注入系統。邊個行業嘅系統越係自動化、越係耦合、越係假設輸入可信，呢句話就越適用。民航嘅經驗證明，懷疑係可以被設計出嚟嘅：症狀清單、決策樹、獨立後備、認證訊號，每一層都係將「唔好盲信」制度化。呢個就係呢份報告希望留下嘅工程啟示，超越航空本身。對工程師嚟講，最實用嘅下一步係檢視自己負責嘅系統：邊啲輸入被預設可信、邊啲一致性檢查只係同源印證、邊啲後備真係獨立。呢三條問題嘅答案，往往就係系統喺對抗環境下嘅真實邊界。</p>
+<p>Confidence is layered. The mechanism — weak signals, public format, no authentication, and RAIM's design limits — rests on verifiable engineering facts. Exposure estimates from ICAO, OPSGROUP and IATA agree in direction but use different definitions, so magnitudes and trends are credible while exact multiples deserve discounting. Realised harm is the weakest layer: no accident has been attributed to GNSS spoofing, diversion rates lack public stratification, and tail risk is unquantified; the diversion arithmetic here is a sensitivity illustration, not a forecast. Key gaps are per-flight outcome data, the spoofing-versus-jamming split inside exposure totals, receiver-level vulnerability differences, and the technical detail behind source attribution, which this report relays without independently asserting. The most valuable next step is linking ADS-B integrity telemetry to actual go-around and diversion records to convert exposure into risk rates. Until then, the honest summary is that spoofing is a systemic operating condition with a clear mechanism, human-centred defences, and an authentication fix that has started but will take years to protect the fleet.</p>
+<p><strong>生命狀態</strong>：等級 L20，剩餘壽命見 state.json（重做交付後更新）</p>
+<p>（Lifespan: see state.json, level L20）</p>
 <div class="rule"></div>
 <p><a href="/R&amp;D/reports/" style="font-size:14px;color:#7fb0ff;text-decoration:none">← 返回報告索引</a></p>
 <p class="meta" style="margin-top:30px">自動建置於 2026-10-23-17 UTC · 來源：research-sentinel/reports/2026-10-23-17.md</p>

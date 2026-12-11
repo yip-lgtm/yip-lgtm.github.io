@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="sans-serif">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="42" font-size="26" font-weight="bold" text-anchor="middle" fill="#1a1a2e">固定式機器人嚴重事故：任務分佈 (n=54)</text>
+<text x="450" y="72" font-size="16" text-anchor="middle" fill="#555">Sanders et al. 2024, OSHA Severe Injury Reports 2015-2022</text>
+<!-- bars max 18 -> width 560 -->
+<g font-size="19" fill="#222">
+<text x="250" y="140" text-anchor="end">排障 Troubleshooting</text><rect x="265" y="115" width="404" height="34" fill="#c0392b"/><text x="682" y="140" font-weight="bold">13</text>
+<text x="250" y="205" text-anchor="end">檢查/設定 Inspection/setup</text><rect x="265" y="180" width="404" height="34" fill="#e67e22"/><text x="682" y="205" font-weight="bold">13</text>
+<text x="250" y="270" text-anchor="end">保養/清潔 Maintenance/cleaning</text><rect x="265" y="245" width="311" height="34" fill="#d4ac0d"/><text x="589" y="270" font-weight="bold">10</text>
+<text x="250" y="335" text-anchor="end">其他任務 Other tasks</text><rect x="265" y="310" width="560" height="34" fill="#7f8c8d"/><text x="838" y="335" font-weight="bold">18</text>
+</g>
+<rect x="265" y="385" width="560" height="52" fill="#fdedec" stroke="#c0392b"/>
+<text x="545" y="418" font-size="21" font-weight="bold" text-anchor="middle" fill="#922b21">非例行三類合計 36 / 54 = 66.7%</text>
+<text x="450" y="485" font-size="15" text-anchor="middle" fill="#555">固定式 54 宗事故 / 66 宗傷害；移動式 23 宗 / 27 宗傷害（對照）</text>
+</svg>

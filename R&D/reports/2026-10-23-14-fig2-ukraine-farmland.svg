@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="45" text-anchor="middle" font-size="26" font-family="sans-serif" font-weight="bold">烏克蘭農地：進度 vs 分母 (公頃)</text>
+<text x="450" y="75" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">CSIS 2024 / RDNA4；受污染農地約 25,000 平方公里</text>
+<g font-family="sans-serif" font-size="16">
+<text x="40" y="135">受污染農地估計</text>
+<rect x="40" y="150" width="720" height="40" fill="#c0392b"/>
+<text x="695" y="176" font-weight="bold">2,500,000</text>
+<text x="40" y="235">已勘測及清拆 (2024-10)</text>
+<rect x="40" y="250" width="153" height="40" fill="#2471a3"/>
+<text x="205" y="276" font-weight="bold">531,000</text>
+<text x="40" y="335">優先處理農地 (2023 計劃)</text>
+<rect x="40" y="350" width="135" height="40" fill="#7fb3d5"/>
+<text x="187" y="376" font-weight="bold">470,000</text>
+<text x="40" y="435">已交還農民生產</text>
+<rect x="40" y="450" width="126" height="40" fill="#27ae60"/>
+<text x="178" y="476" font-weight="bold">439,000</text>
+<text x="40" y="530" font-size="14" fill="#555">上限估計高達 8,000,000 公頃；全國污染 138,503 平方公里，需求約 298 億美元</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="36" font-size="22" font-weight="bold" text-anchor="middle">警報負擔與死亡證據 / Alert burden (NNE) and mortality evidence</text>
+<text x="60" y="130" font-size="16">4 小時窗口 NNE</text>
+<rect x="468" y="110" width="315" height="26" fill="#f59e0b"/>
+<text x="795" y="130" font-size="15">24–69 次評估 / 真病例</text>
+<text x="60" y="200" font-size="16">12 小時窗口 NNE</text>
+<rect x="447" y="180" width="98" height="26" fill="#f59e0b"/>
+<text x="557" y="200" font-size="15">21–35 次評估 / 真病例</text>
+<text x="60" y="270" font-size="16">住院全程 NNE</text>
+<rect x="328" y="250" width="28" height="26" fill="#f59e0b"/>
+<text x="368" y="270" font-size="15">4–8 次評估 / 真病例</text>
+<text x="60" y="345" font-size="17" font-weight="bold">死亡率效應（絕對百分點，非隨機證據為主）</text>
+<text x="60" y="395" font-size="15">TREWS 確認警報 (2022, 觀察)</text>
+<rect x="487.4" y="375" width="72.6" height="26" fill="#16a34a"/>
+<text x="575" y="395" font-size="15">-3.3 pp</text>
+<text x="60" y="450" font-size="15">COMPOSER 部署前後 (2024, 準實驗)</text>
+<rect x="518.2" y="430" width="41.8" height="26" fill="#16a34a"/>
+<text x="575" y="450" font-size="15">-1.9 pp</text>
+<text x="60" y="505" font-size="15">小型 RCT (2017, n=142)</text>
+<rect x="287.2" y="485" width="272.8" height="26" fill="#16a34a"/>
+<text x="575" y="505" font-size="15">-12.4 pp</text>
+<text x="60" y="545" font-size="14" fill="#555">RCT 荟萃 (2025, 7 試驗, n=3,409)：死亡 OR 0.84 (95% CI 0.60–1.18)，未達顯著</text>
+</svg>

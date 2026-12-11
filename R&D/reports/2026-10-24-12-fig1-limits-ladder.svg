@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-size="26" font-family="sans-serif" font-weight="bold">機床油霧限值階梯（mg/m³，對數尺度）</text>
+<text x="40" y="75" font-size="16" font-family="sans-serif" fill="#555">Exposure limits ladder (mg/m3, log scale)</text>
+<!-- log scale: x=260 at 0.1, 380 at 1, 500 at 10 ; width per decade 120; bar from 260 -->
+<g font-family="sans-serif" font-size="17">
+<text x="40" y="135">OSHA PNOC（其他MWF）15</text><rect x="260" y="115" width="261" height="26" fill="#c0392b"/>
+<text x="40" y="195">OSHA 礦物油霧 PEL 5</text><rect x="260" y="175" width="204" height="26" fill="#e67e22"/>
+<text x="40" y="255">英國舊WEL（已撤銷）1</text><rect x="260" y="235" width="120" height="26" fill="#95a5a6"/>
+<text x="40" y="315">NIOSH REL 總量 0.5</text><rect x="260" y="295" width="84" height="26" fill="#2471a3"/>
+<text x="40" y="375">NIOSH REL 胸腔 0.4</text><rect x="260" y="355" width="72" height="26" fill="#1a5276"/>
+</g>
+<g stroke="#ccc"><line x1="260" y1="100" x2="260" y2="400"/><line x1="380" y1="100" x2="380" y2="400"/><line x1="500" y1="100" x2="500" y2="400"/></g>
+<g font-family="sans-serif" font-size="15" fill="#555"><text x="245" y="425">0.1</text><text x="375" y="425">1</text><text x="490" y="425">10</text></g>
+<text x="40" y="470" font-size="16" font-family="sans-serif">同一車間濃度：以5判定合規，以0.5判定可超標10倍；英國1.0限值因低於限值仍發病而撤銷。</text>
+<text x="40" y="498" font-size="14" font-family="sans-serif" fill="#555">Sources: OSHA MWF manual; NIOSH 1998 criteria document; HSE history via RR1044.</text>
+</svg>

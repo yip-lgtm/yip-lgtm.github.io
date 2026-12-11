@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="42" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">胎面磨損升、煞車粉塵跌：兩股相反力量</text>
+<text x="450" y="70" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">Tread wear up, brake dust down (Woo et al. 2022; Hicks et al. 2023)</text>
+<text x="230" y="115" text-anchor="middle" font-size="17" font-family="sans-serif" font-weight="bold">胎面磨損 mg/km</text>
+<rect x="110" y="230" width="70" height="170" fill="#c62828"/>
+<rect x="205" y="266" width="70" height="134" fill="#616161"/>
+<rect x="300" y="259" width="70" height="141" fill="#424242"/>
+<text x="145" y="220" text-anchor="middle" font-size="15" font-family="sans-serif">201.7</text>
+<text x="240" y="256" text-anchor="middle" font-size="15" font-family="sans-serif">158.9</text>
+<text x="335" y="249" text-anchor="middle" font-size="15" font-family="sans-serif">167.4</text>
+<text x="145" y="425" text-anchor="middle" font-size="15" font-family="sans-serif">電動車</text>
+<text x="240" y="425" text-anchor="middle" font-size="15" font-family="sans-serif">汽油車</text>
+<text x="335" y="425" text-anchor="middle" font-size="15" font-family="sans-serif">柴油車</text>
+<text x="670" y="115" text-anchor="middle" font-size="17" font-family="sans-serif" font-weight="bold">再生制動減煞車磨損</text>
+<rect x="540" y="180" width="260" height="44" fill="#e0e0e0"/>
+<rect x="540" y="180" width="177" height="44" fill="#2e7d32"/>
+<text x="670" y="208" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#fff">平均 -68%</text>
+<rect x="540" y="260" width="260" height="44" fill="#e0e0e0"/>
+<rect x="540" y="260" width="247" height="44" fill="#1565c0"/>
+<text x="670" y="288" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#fff">範圍 -64% 至 -95%</text>
+<text x="670" y="350" text-anchor="middle" font-size="15" font-family="sans-serif">市區電動車煞車因子</text>
+<text x="670" y="378" text-anchor="middle" font-size="15" font-family="sans-serif">3.9-5.5 mg PM10/km</text>
+<text x="670" y="404" text-anchor="middle" font-size="15" font-family="sans-serif">1.5-2.1 mg PM2.5/km</text>
+<text x="450" y="500" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#555">胎面總磨損質量 ≠ 空氣中PM；僅約2.5%磨損質量屬PM10（JRC）</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="40" y="45" font-family="sans-serif" font-size="26" font-weight="bold" fill="#17365d">同一場訓練，不同核算邊界 / Same training, different boundaries</text>
+<text x="40" y="78" font-family="sans-serif" font-size="16" fill="#444">BLOOM final training (tCO2eq) — Luccioni et al. 2023</text>
+<rect x="300" y="105" width="123" height="38" fill="#4f81bd"/><text x="40" y="130" font-family="sans-serif" font-size="17">只計動態功耗 Dynamic only</text><text x="435" y="130" font-family="sans-serif" font-size="17" font-weight="bold">24.7</text>
+<rect x="300" y="160" width="253" height="38" fill="#c0504d"/><text x="40" y="185" font-family="sans-serif" font-size="17">全生命週期 Full lifecycle</text><text x="565" y="185" font-family="sans-serif" font-size="17" font-weight="bold">50.5（2.04×）</text>
+<text x="40" y="255" font-family="sans-serif" font-size="16" fill="#444">Llama 4 Scout + Maverick pre-training (tCO2eq) — Meta model card, 2025</text>
+<rect x="300" y="285" width="560" height="38" fill="#4f81bd"/><text x="40" y="310" font-family="sans-serif" font-size="17">地域法 Location-based</text><text x="872" y="310" font-family="sans-serif" font-size="17" font-weight="bold">1,999</text>
+<rect x="300" y="340" width="3" height="38" fill="#70ad47"/><text x="40" y="365" font-family="sans-serif" font-size="17">市場法 Market-based</text><text x="315" y="365" font-family="sans-serif" font-size="17" font-weight="bold">0</text>
+<text x="40" y="435" font-family="sans-serif" font-size="16" fill="#333">差異來自定義（邊界、待機、設備製造、購電合約），不是量度誤差。</text>
+<text x="40" y="465" font-family="sans-serif" font-size="16" fill="#333">The gap is definitional — boundary, idle power, embodied carbon, contracts — not measurement error.</text>
+<text x="40" y="515" font-family="sans-serif" font-size="14" fill="#666">註：兩組數字尺度不同，各自按比例繪製。Note: the two groups use different scales.</text>
+</svg>

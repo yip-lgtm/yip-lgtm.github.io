@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="36" font-size="22" font-weight="bold" text-anchor="middle">ESM v2 四院表現：AUROC 高，PPV 仍低 / AUROC vs PPV by site</text>
+<text x="450" y="62" font-size="14" text-anchor="middle" fill="#555">60% sensitivity threshold; Wong et al., JAMA Network Open 2026 (n=227,091)</text>
+<rect x="110" y="177.60000000000002" width="55" height="262.4" fill="#2563eb"/>
+<rect x="175" y="398.4" width="55" height="41.6" fill="#dc2626"/>
+<text x="137" y="167.60000000000002" font-size="15" text-anchor="middle">0.82</text>
+<text x="202" y="388.4" font-size="15" text-anchor="middle">0.13</text>
+<text x="170" y="465" font-size="15" text-anchor="middle">Michigan</text>
+<text x="170" y="488" font-size="13" text-anchor="middle" fill="#555">threshold 14</text>
+<rect x="310" y="168.0" width="55" height="272.0" fill="#2563eb"/>
+<rect x="375" y="356.8" width="55" height="83.2" fill="#dc2626"/>
+<text x="337" y="158.0" font-size="15" text-anchor="middle">0.85</text>
+<text x="402" y="346.8" font-size="15" text-anchor="middle">0.26</text>
+<text x="370" y="465" font-size="15" text-anchor="middle">OHSU</text>
+<text x="370" y="488" font-size="13" text-anchor="middle" fill="#555">threshold 29</text>
+<rect x="510" y="152.0" width="55" height="288.0" fill="#2563eb"/>
+<rect x="575" y="360.0" width="55" height="80.0" fill="#dc2626"/>
+<text x="537" y="142.0" font-size="15" text-anchor="middle">0.90</text>
+<text x="602" y="350.0" font-size="15" text-anchor="middle">0.25</text>
+<text x="570" y="465" font-size="15" text-anchor="middle">Emory</text>
+<text x="570" y="488" font-size="13" text-anchor="middle" fill="#555">threshold 37</text>
+<rect x="710" y="145.59999999999997" width="55" height="294.40000000000003" fill="#2563eb"/>
+<rect x="775" y="376.0" width="55" height="64.0" fill="#dc2626"/>
+<text x="737" y="135.59999999999997" font-size="15" text-anchor="middle">0.92</text>
+<text x="802" y="366.0" font-size="15" text-anchor="middle">0.20</text>
+<text x="770" y="465" font-size="15" text-anchor="middle">MetroHealth</text>
+<text x="770" y="488" font-size="13" text-anchor="middle" fill="#555">threshold 35</text>
+<line x1="80" y1="440" x2="860" y2="440" stroke="#333"/>
+<rect x="300" y="90" width="18" height="18" fill="#2563eb"/><text x="325" y="105" font-size="15">AUROC</text>
+<rect x="440" y="90" width="18" height="18" fill="#dc2626"/><text x="465" y="105" font-size="15">PPV 陽性預測值</text>
+</svg>
