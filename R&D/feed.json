@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-10",
+ "generated_utc": "2026-12-11",
  "reports": [
+  {
+   "stamp": "2026-12-11",
+   "title_zh": "鑽井成本跌一半，電價仍未贏天然氣：增強型地熱由每千瓦 7,000 美元降至 3,000 美元的三個槓桿",
+   "title_en": "Drilling costs halved, yet power still loses to gas: the three levers behind enhanced geothermal's fall from $7,000/kW to $3,000/kW",
+   "url": "/R&D/reports/2026-12-11.html",
+   "cjk": 8892,
+   "bytes": 80030,
+   "sources": 5,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-10",
    "title_zh": "二十秒把水泥「熔」出來：微波碳等離子體液相熟料，能否同時解決燃料排放與石灰石排放？",

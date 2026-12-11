@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#123">Cape Station LCOE scenarios vs benchmarks (USD/MWh)</text>
+<text x="500" y="62" text-anchor="middle" font-size="14" fill="#456">A: TFIE recalculation (4 Dec 2026), $7,000/kW base · B: Lazard 2026 at 8% real via TFIE</text>
+<text x="60" y="100" font-size="17" font-weight="bold" fill="#123">A — TFIE scenarios (unsubsidized)</text>
+<text x="60" y="136" font-size="13" fill="#123">Fervo IPO assumptions</text>
+<text x="60" y="153" font-size="12" fill="#567">$7,000/kW, 83% CF, 30 yr, 8%</text>
+<rect x="430" y="120" width="259" height="34" fill="#2a7fbe"/>
+<text x="697" y="143" font-size="15" font-weight="bold" fill="#123">$108</text>
+<text x="60" y="188" font-size="13" fill="#123">Cautious case</text>
+<text x="60" y="205" font-size="12" fill="#567">657 GWh, $20M O&amp;M, 25 yr, 8%</text>
+<rect x="430" y="172" width="312" height="34" fill="#2a7fbe"/>
+<text x="750" y="195" font-size="15" font-weight="bold" fill="#123">$130</text>
+<text x="60" y="240" font-size="13" fill="#123">Cautious case, 10% real</text>
+<text x="60" y="257" font-size="12" fill="#567">same operating assumptions</text>
+<rect x="430" y="224" width="355" height="34" fill="#2a7fbe"/>
+<text x="793" y="247" font-size="15" font-weight="bold" fill="#123">$148</text>
+<text x="60" y="292" font-size="13" fill="#123">Fleet CF 65.9% (520 GWh), 8%</text>
+<rect x="430" y="276" width="396" height="34" fill="#2a7fbe"/>
+<text x="834" y="299" font-size="15" font-weight="bold" fill="#123">$165</text>
+<text x="60" y="344" font-size="13" fill="#123">Fleet CF 65.9% (520 GWh), 10%</text>
+<rect x="430" y="328" width="449" height="34" fill="#2a7fbe"/>
+<text x="887" y="351" font-size="15" font-weight="bold" fill="#123">$187</text>
+<text x="60" y="398" font-size="17" font-weight="bold" fill="#123">B — Benchmarks at common 8% real discount rate</text>
+<text x="60" y="438" font-size="14" fill="#123">Utility solar (Lazard 2026)</text>
+<rect x="536" y="418" width="149" height="26" fill="#7fb069"/>
+<text x="692" y="437" font-size="14" fill="#123">$44–$106</text>
+<text x="60" y="480" font-size="14" fill="#123">Onshore wind</text>
+<rect x="526" y="460" width="163" height="26" fill="#7fb069"/>
+<text x="697" y="479" font-size="14" fill="#123">$40–$108</text>
+<text x="60" y="522" font-size="14" fill="#123">Gas combined-cycle</text>
+<rect x="533" y="502" width="156" height="26" fill="#7fb069"/>
+<text x="697" y="521" font-size="14" fill="#123">$43–$108</text>
+<line x1="538" y1="110" x2="538" y2="544" stroke="#b03030" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="544" y="125" font-size="14" font-weight="bold" fill="#b03030">DOE Shot target $45/MWh by 2035</text>
+<text x="60" y="566" font-size="14" fill="#123">Phase II $5,500/kW approx. $109/MWh (cautious) · Long-term $3,000/kW approx. $73/MWh (TFIE)</text>
+<text x="60" y="590" font-size="14" fill="#123">Fervo negotiations $100–130/MWh (Ulrey) · Prospectus illustration $115/MWh + $30/MWh PTC</text>
+<text x="60" y="626" font-size="13" fill="#678">Red dashed = DOE Enhanced Geothermal Shot target. Ranges are not hourly-equivalent services.</text>
+</svg>
