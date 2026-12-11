@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="622" viewBox="0 0 960 622">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#123">邊個槓桿先郁到每公斤成本 / Which lever moves $/kg</text>
+<text x="40" y="74" font-family="sans-serif" font-size="16" fill="#456">自算敏感度：52 kWh/kg、CAPEX 800 美元/kW、資本回收+固定運維 12.19%/年</text>
+<line x1="595" y1="95" x2="595" y2="552" stroke="#999"/>
+<text x="40" y="134" font-family="sans-serif" font-size="17" fill="#123">電價 +10 美元/MWh</text>
+<rect x="595" y="110" width="132" height="34" rx="4" fill="#d95f4b"/>
+<text x="735" y="134" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="start">0.52 $/kg</text>
+<text x="40" y="206" font-family="sans-serif" font-size="17" fill="#123">效率改善 20%（電費項）</text>
+<rect x="463" y="182" width="132" height="34" rx="4" fill="#3d9970"/>
+<text x="455" y="206" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="end">-0.52 $/kg</text>
+<text x="40" y="278" font-family="sans-serif" font-size="17" fill="#123">堆疊價跌 60%（CF 50%）</text>
+<rect x="501" y="254" width="94" height="34" rx="4" fill="#4a7fb5"/>
+<text x="493" y="278" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="end">-0.37 $/kg</text>
+<text x="40" y="350" font-family="sans-serif" font-size="17" fill="#123">容量因子 30%→50%（資本項）</text>
+<rect x="400" y="326" width="195" height="34" rx="4" fill="#7b5ea7"/>
+<text x="392" y="350" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="end">-0.77 $/kg</text>
+<text x="40" y="422" font-family="sans-serif" font-size="17" fill="#123">容量因子 50%→90%（資本項）</text>
+<rect x="466" y="398" width="129" height="34" rx="4" fill="#9b7ec8"/>
+<text x="458" y="422" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="end">-0.51 $/kg</text>
+<text x="40" y="494" font-family="sans-serif" font-size="17" fill="#123">效率差 5 kWh/kg（50 美元/MWh）</text>
+<rect x="595" y="470" width="63" height="34" rx="4" fill="#e08a3c"/>
+<text x="666" y="494" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="start">0.25 $/kg</text>
+<text x="40" y="594" font-family="sans-serif" font-size="14" fill="#567">假設見正文；堆疊由 425 跌至 170 美元/kW。方向與量級比較，非項目報價。</text></svg>

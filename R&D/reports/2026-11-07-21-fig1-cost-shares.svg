@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="550" viewBox="0 0 960 550">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#123">堆疊只是成本的一小塊 / The stack is a small slice</text>
+<text x="40" y="74" font-family="sans-serif" font-size="16" fill="#456">IEA 2026：項目 CAPEX 與平準化氫成本的構成（區間中點）</text>
+<line x1="330" y1="95" x2="330" y2="480" stroke="#999"/>
+<text x="40" y="134" font-family="sans-serif" font-size="17" fill="#123">工程採購施工及不可預見費 EPC+contingency</text>
+<rect x="330" y="110" width="399" height="34" rx="4" fill="#8aa8c8"/>
+<text x="737" y="134" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="start">52%</text>
+<text x="40" y="206" font-family="sans-serif" font-size="17" fill="#123">其他廠房部件 Other plant components</text>
+<rect x="330" y="182" width="211" height="34" rx="4" fill="#4a7fb5"/>
+<text x="549" y="206" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="start">27.5%</text>
+<text x="40" y="278" font-family="sans-serif" font-size="17" fill="#123">堆疊部件 Stack components</text>
+<rect x="330" y="254" width="134" height="34" rx="4" fill="#d95f4b"/>
+<text x="472" y="278" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="start">17.5%</text>
+<text x="40" y="350" font-family="sans-serif" font-size="17" fill="#123">堆疊佔 LCOH Stack share of LCOH</text>
+<rect x="330" y="326" width="58" height="34" rx="4" fill="#e08a3c"/>
+<text x="396" y="350" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="start">7.5%</text>
+<text x="40" y="422" font-family="sans-serif" font-size="17" fill="#123">電解系統佔 LCOH Electrolyser share of LCOH</text>
+<rect x="330" y="398" width="460" height="34" rx="4" fill="#3d9970"/>
+<text x="798" y="422" font-family="sans-serif" font-size="17" font-weight="bold" fill="#123" text-anchor="start">60%</text>
+<text x="40" y="522" font-family="sans-serif" font-size="14" fill="#567">來源：IEA 2026-10-15。EPC &gt;50%、其他部件 25–30%、堆疊 15–20%；堆疊佔 LCOH 僅 6–9%。</text></svg>

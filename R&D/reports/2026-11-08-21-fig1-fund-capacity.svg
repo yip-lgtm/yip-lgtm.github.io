@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="574" viewBox="0 0 980 574" font-family="sans-serif">
+<rect width="980" height="574" fill="#ffffff"/>
+<text x="40" y="44" font-size="26" font-weight="bold" fill="#1a1a2e">基金容量 vs 已付成本（十億美元）</text>
+<text x="40" y="74" font-size="16" fill="#555">AB 1054 / SB 254 名義容量與 2020–2026 費戶已付野火成本</text>
+<text x="40" y="132" font-size="17" fill="#222">AB 1054 帳戶容量</text>
+<rect x="330" y="110" width="309" height="30" rx="4" fill="#c0392b"/>
+<text x="647" y="132" font-size="17" font-weight="bold" fill="#222">$21B</text>
+<text x="40" y="196" font-size="17" fill="#222">SB 254 續期名義容量</text>
+<rect x="330" y="174" width="265" height="30" rx="4" fill="#e67e22"/>
+<text x="603" y="196" font-size="17" font-weight="bold" fill="#222">$18B</text>
+<text x="40" y="260" font-size="17" fill="#222">續期現值@5%（推算）</text>
+<rect x="330" y="238" width="112" height="30" rx="4" fill="#2980b9"/>
+<text x="450" y="260" font-size="17" font-weight="bold" fill="#222">~$7.6B</text>
+<text x="40" y="324" font-size="17" fill="#222">續期現時資產</text>
+<rect x="330" y="302" width="3" height="30" rx="4" fill="#27ae60"/>
+<text x="341" y="324" font-size="17" font-weight="bold" fill="#222">$0</text>
+<text x="40" y="388" font-size="17" fill="#222">2020–26 費戶已付</text>
+<rect x="330" y="366" width="516" height="30" rx="4" fill="#8e44ad"/>
+<text x="854" y="388" font-size="17" font-weight="bold" fill="#222">&gt;$35B</text>
+<text x="40" y="452" font-size="17" fill="#222">已批准待收</text>
+<rect x="330" y="430" width="236" height="30" rx="4" fill="#7f8c8d"/>
+<text x="574" y="452" font-size="17" font-weight="bold" fill="#222">$16B</text>
+<text x="40" y="550" font-size="14" fill="#666">來源：CPUC 2026-11-01；現值為本報告按供款時間表折現推算（不含或有$3.9B）</text></svg>

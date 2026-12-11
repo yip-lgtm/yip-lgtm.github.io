@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="40" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">MCP 成本對電價的敏感度 / Cost sensitivity to electricity price</text>
+<line x1="110" y1="450" x2="830" y2="450" stroke="#333" stroke-width="2"/>
+<line x1="110" y1="450" x2="110" y2="80" stroke="#333" stroke-width="2"/>
+<text x="470" y="495" text-anchor="middle" font-size="17" font-family="sans-serif">電價 Electricity price (USD/kWh)</text>
+<text x="35" y="270" text-anchor="middle" font-size="17" font-family="sans-serif" transform="rotate(-90 35 270)">每噸成本 Cost (USD/t)</text>
+<!-- y: 0->450, 90->90 ; x: 0->110, 0.08->830 -->
+<line x1="110" y1="250" x2="830" y2="250" stroke="#c0392b" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="820" y="240" text-anchor="end" font-size="16" font-family="sans-serif" fill="#c0392b">傳統 conventional ≈ 50</text>
+<polyline points="290,296 470,268 740,138" fill="none" stroke="#1a6fb5" stroke-width="4"/>
+<circle cx="290" cy="296" r="7" fill="#1a6fb5"/><circle cx="470" cy="268" r="7" fill="#1a6fb5"/><circle cx="740" cy="138" r="7" fill="#1a6fb5"/>
+<text x="290" y="325" text-anchor="middle" font-size="16" font-family="sans-serif">0.02 → 38.5</text>
+<text x="470" y="240" text-anchor="middle" font-size="16" font-family="sans-serif">0.04 → 45.5</text>
+<text x="740" y="112" text-anchor="middle" font-size="16" font-family="sans-serif">0.07 → 78</text>
+<text x="200" y="478" text-anchor="middle" font-size="15" font-family="sans-serif">0.01</text>
+<text x="380" y="478" text-anchor="middle" font-size="15" font-family="sans-serif">0.03</text>
+<text x="560" y="478" text-anchor="middle" font-size="15" font-family="sans-serif">0.05</text>
+<text x="740" y="478" text-anchor="middle" font-size="15" font-family="sans-serif">0.07</text>
+<text x="450" y="70" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">作者模型三個配對點；約 0.045 USD/kWh 附近與傳統打和（本報告內插）</text>
+</svg>

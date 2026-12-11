@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="40" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold">每噸熟料 CO₂ 情境 / CO₂ per tonne of clinker by scenario</text>
+<line x1="110" y1="460" x2="840" y2="460" stroke="#333" stroke-width="2"/>
+<!-- scale 900kg -> 360px -->
+<rect x="160" y="100" width="130" height="360" fill="#8a8d93"/>
+<rect x="160" y="100" width="130" height="204" fill="#c0392b"/>
+<text x="225" y="85" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold">≈900</text>
+<text x="225" y="490" text-anchor="middle" font-size="16" font-family="sans-serif">傳統回轉窯</text>
+<text x="225" y="512" text-anchor="middle" font-size="14" font-family="sans-serif">Conventional kiln</text>
+<text x="225" y="210" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#fff">原料 509</text>
+<text x="225" y="380" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#fff">能源 365</text>
+<rect x="400" y="316" width="130" height="144" fill="#e67e22"/>
+<text x="465" y="301" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold">≈360</text>
+<text x="465" y="490" text-anchor="middle" font-size="16" font-family="sans-serif">MCP 回收漿＋美國平均電網</text>
+<text x="465" y="512" text-anchor="middle" font-size="14" font-family="sans-serif">Recycled paste, avg US grid</text>
+<rect x="640" y="426" width="130" height="34" fill="#27ae60"/>
+<text x="705" y="411" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold">≈86</text>
+<text x="705" y="490" text-anchor="middle" font-size="16" font-family="sans-serif">MCP 回收漿＋再生電力</text>
+<text x="705" y="512" text-anchor="middle" font-size="14" font-family="sans-serif">Recycled paste, renewables</text>
+<text x="450" y="72" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#555">kg CO₂/t；後兩者為作者模型情境，非實測工廠數據</text>
+</svg>
