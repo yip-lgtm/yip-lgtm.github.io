@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-11",
+ "generated_utc": "2026-12-12",
  "reports": [
+  {
+   "stamp": "2026-12-12",
+   "title_zh": "五分之一的價錢，兩倍的耗損：100 小時鐵空氣電池能否贏長時市場，還是年循環次數一變結論即翻轉？",
+   "title_en": "One-fifth the price, double the losses: can 100-hour iron-air batteries win long-duration storage, or does the verdict flip with annual cycle count?",
+   "url": "/R&D/reports/2026-12-12.html",
+   "cjk": 9160,
+   "bytes": 80477,
+   "sources": 9,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-11",
    "title_zh": "鑽井成本跌一半，電價仍未贏天然氣：增強型地熱由每千瓦 7,000 美元降至 3,000 美元的三個槓桿",
