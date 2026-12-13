@@ -2,6 +2,91 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-13-04:56",
+      "topic": {
+        "id": "chat",
+        "name": "/pol/fag tries shooting ",
+        "brief": "4chan /k/ 熱帖「/pol/fag tries shooting up mosque and filming it, gets shot by Muslim and dies」· 456 回覆。 https://boards.4chan.org/k/thread/65716927",
+        "board": "k",
+        "thread": 65716927,
+        "replies": 456
+      },
+      "rounds": [
+        {
+          "id": "fb-4-0",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "4chan /k/「/pol/fag tries shooting up m」456回，講緊https://apnews.com。我1942列裝，長程護航，油夠先飛。樓主唔好意思，我講嘅全部係當年真事。"
+        },
+        {
+          "id": "fb-4-1",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/sherman.jpg",
+          "text": "咁 P-51野馬，/pol/fag tries shooting up m 呢條你咩睇。我1942先列裝，壞咗即修，唔等零件。好耐冇人答，咁我頂上。"
+        },
+        {
+          "id": "fb-4-2",
+          "name": "俾斯麥",
+          "weapon": "Bismarck",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bismarck.jpg",
+          "text": "謝爾曼 你未答「/pol/fag tries shooting up m」。我1940先列裝，八日沉，撞唔撞得郁睇舵。得閒不如幫手補料。"
+        },
+        {
+          "id": "fb-4-3",
+          "name": "莫辛-納甘",
+          "weapon": "M1891",
+          "year": 1891,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "喂 俾斯麥，/pol/fag tries shooting up m 嗰條你點解唔答。我1891先列裝，萬國槍，戰場唔分國界。打完算數，唔使喺度比身段。"
+        },
+        {
+          "id": "fb-4-4",
+          "name": "四號",
+          "weapon": "Pz IV",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "莫辛-納甘 你遲咗好耐先開口，/pol/fag tries shooting up m 喺度等緊。我1937先列裝，短管變長管，改得動先活。呢場輸贏唔關你事，關我事。"
+        },
+        {
+          "id": "fb-4-5",
+          "name": "波波沙",
+          "weapon": "PPSh-41",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/ppsh.jpg",
+          "text": "四號，/pol/fag tries shooting up m 都出咗咗你仲未串。我1941先列裝，彈鼓打得快，近身更加好。要串就串，唔好只係搵人串。"
+        },
+        {
+          "id": "fb-4-6",
+          "name": "戰隼",
+          "weapon": "F-16",
+          "year": 1978,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/f16.jpg",
+          "text": "波波沙 收下「/pol/fag tries shooting up m」呢條題。我1978先列裝，飛得快，改得更快。你講你嘅，我講我嘅，條帖自己會證明。"
+        },
+        {
+          "id": "fb-4-7",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/ak47.jpg",
+          "text": "咁 戰隼，/pol/fag tries shooting up m 呢條你咩睇。我1947先列裝，萬人海都照樣向前。我要油要人，你得個名。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13-03:02",
       "topic": {
         "id": "chat",
@@ -4191,91 +4276,6 @@
           "yearBasis": "service_entry",
           "portrait": "portraits/m1.jpg",
           "text": "企業號 你未答「/pcbg/ - PC Building General」。我1980先列裝，推力夠，油唔夠就熄。唔好淨係改我個名，講數。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30-14:37",
-      "topic": {
-        "id": "chat",
-        "name": "/aigdg/ - AI Game Develo",
-        "brief": "4chan /g/ 熱帖「/aigdg/ - AI Game Development General」· 327 回覆。 https://boards.4chan.org/g/thread/110460612",
-        "board": "g",
-        "thread": 110460612,
-        "replies": 327
-      },
-      "rounds": [
-        {
-          "id": "fb-14-0",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "4chan /g/「/aigdg/ - AI Game Developmen」327回，講緊Meal edition &gt;&。我1895列裝，彈倉十發，槍機拉到飛起。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-14-1",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "李-恩菲爾德，/aigdg/ - AI Game Developmen 都出咗咗你仲未串。我1938先列裝，拳頭夠硬就冇問題。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-14-2",
-          "name": "艾布蘭",
-          "weapon": "M1",
-          "year": 1980,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m1.jpg",
-          "text": "企業號 收下「/aigdg/ - AI Game Developmen」呢條題。我1980先列裝，燃氣輪食油。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-14-3",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "咁 艾布蘭，/aigdg/ - AI Game Developmen 呢條你咩睇。我1935先列裝，薄到成架車都輕咗。要串就串，唔好只係搵人串。"
-        },
-        {
-          "id": "fb-14-4",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "九五式 你未答「/aigdg/ - AI Game Developmen」。我1936先列裝，彈夾一按就出，唔使拉栓。你講你嘅，我講我嘅，條帖自己會證明。"
-        },
-        {
-          "id": "fb-14-5",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/bf109.jpg",
-          "text": "喂 M1加蘭德，/aigdg/ - AI Game Developmen 嗰條你點解唔答。我1937先列裝，窄到landing都唔平。我要油要人，你得個名。"
-        },
-        {
-          "id": "fb-14-6",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "Bf 109 你遲咗好耐先開口，/aigdg/ - AI Game Developmen 喺度等緊。我1940先列裝，斜甲，初期無線少。講完我收工，你慢慢諗。"
-        },
-        {
-          "id": "fb-14-7",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/yamato.jpg",
-          "text": "T-34，/aigdg/ - AI Game Developmen 都出咗咗你仲未串。我1941先列裝，460主砲一打就知幾重。呢度唔係講spec，係講邊個仲企喺度。"
         }
       ]
     }
