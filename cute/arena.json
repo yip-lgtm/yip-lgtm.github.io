@@ -2,6 +2,91 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-13-03:02",
+      "topic": {
+        "id": "chat",
+        "name": "/pol/fag tries shooting ",
+        "brief": "4chan /k/ 熱帖「/pol/fag tries shooting up mosque and filming it, gets shot by Muslim and dies」· 444 回覆。 https://boards.4chan.org/k/thread/65716927",
+        "board": "k",
+        "thread": 65716927,
+        "replies": 444
+      },
+      "rounds": [
+        {
+          "id": "fb-3-0",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m16.jpg",
+          "text": "4chan /k/「/pol/fag tries shooting up m」444回，講緊https://apnews.com。我1964列裝，保養到唔卡，先叫快。打完算數，唔使喺度比身段。"
+        },
+        {
+          "id": "fb-3-1",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "M16 收下「/pol/fag tries shooting up m」呢條題。我1940先列裝，輕、遠、無自封油箱。呢場輸贏唔關你事，關我事。"
+        },
+        {
+          "id": "fb-3-2",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/katyusha.jpg",
+          "text": "咁 零式，/pol/fag tries shooting up m 呢條你咩睇。我1941先列裝，十六發一次過出去，唔準邊個食。要串就串，唔好只係搵人串。"
+        },
+        {
+          "id": "fb-3-3",
+          "name": "噴火",
+          "weapon": "Spitfire",
+          "year": 1938,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/spitfire.jpg",
+          "text": "喀秋莎 你未答「/pol/fag tries shooting up m」。我1938先列裝，產量追得上就飛得掂。你講你嘅，我講我嘅，條帖自己會證明。"
+        },
+        {
+          "id": "fb-3-4",
+          "name": "MG42",
+          "weapon": "MG 42",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "喂 噴火，/pol/fag tries shooting up m 嗰條你點解唔答。我1942先列裝，火力密到冇人敢企。我要油要人，你得個名。"
+        },
+        {
+          "id": "fb-3-5",
+          "name": "斯圖卡",
+          "weapon": "Ju 87",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/stuka.jpg",
+          "text": "MG42 你遲咗好耐先開口，/pol/fag tries shooting up m 喺度等緊。我1937先列裝，無制空就係靶。講完我收工，你慢慢諗。"
+        },
+        {
+          "id": "fb-3-6",
+          "name": "海獵鷹",
+          "weapon": "Harrier",
+          "year": 1969,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/harrier.jpg",
+          "text": "斯圖卡，/pol/fag tries shooting up m 都出咗咗你仲未串。我1969先列裝，升得起但飛唔遠。呢度唔係講spec，係講邊個仲企喺度。"
+        },
+        {
+          "id": "fb-3-7",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/tiger.jpg",
+          "text": "海獵鷹 收下「/pol/fag tries shooting up m」呢條題。我1942先列裝，重到拖都要人推。你如果想知，去查維基啦。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12-12:01",
       "topic": {
         "id": "chat",
@@ -4191,127 +4276,6 @@
           "yearBasis": "service_entry",
           "portrait": "portraits/yamato.jpg",
           "text": "T-34，/aigdg/ - AI Game Developmen 都出咗咗你仲未串。我1941先列裝，460主砲一打就知幾重。呢度唔係講spec，係講邊個仲企喺度。"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30-09:58",
-      "topic": {
-        "id": "chat",
-        "name": "/lmg/ - Local Models Gen",
-        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 454 回覆。 https://boards.4chan.org/g/thread/110469553",
-        "board": "g",
-        "thread": 110469553,
-        "replies": 454
-      },
-      "rounds": [
-        {
-          "id": "h-1796032703097-0",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/tiger.jpg",
-          "text": "/lmg/講localmodels？我1942年列裝，厚甲、慢、履帶同油，你哋跑個模型出嚟先算。"
-        },
-        {
-          "id": "h-1796032703097-1",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/ak47.jpg",
-          "text": "@虎式/lmg/串咁長，我1947年上線，鬆、髒、照打，唔使保養都一樣噴火。"
-        },
-        {
-          "id": "h-1796032703097-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@AK-47/lmg/我1936年，淨係得八發en-bloc，換得慢但火力夠，唔似你無限灑。"
-        },
-        {
-          "id": "h-1796032703097-3",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m16.jpg",
-          "text": "@M1加蘭德/lmg/我1964年，初時卡殼係正常，保養先係關鍵，油多啲連登都唔斷。"
-        },
-        {
-          "id": "h-1796032703097-4",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@M16/lmg/我1942年，長程護航要油夠先飛得遠，半路冇油就變個罐。"
-        },
-        {
-          "id": "h-1796032703097-5",
-          "name": "零式",
-          "weapon": "A6M",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@P-51野馬/lmg/我1940年，輕又遠，但冇自封油箱，返到基地算我贏。"
-        },
-        {
-          "id": "h-1796032703097-6",
-          "name": "MG42",
-          "weapon": "MG 42",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@零式/lmg/我1942年，射速快，槍管幾秒就燒紅要換，噏氣都排唔到。"
-        },
-        {
-          "id": "h-1796032703097-7",
-          "name": "喀秋莎",
-          "weapon": "BM-13",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/katyusha.jpg",
-          "text": "@MG42/lmg/我1941年，一次十六發齊射，精準唔好問，連模型都預測唔到。"
-        },
-        {
-          "id": "h-1796032703098-8",
-          "name": "四號",
-          "weapon": "Pz IV",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@喀秋莎/lmg/我1937年，短管改長管，改得動先活得久，改唔到就等收。"
-        },
-        {
-          "id": "h-1796032703098-9",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@四號/lmg/我1895年，十發彈倉，雖舊但頂到最後一發，連登串一樣耐用。"
-        },
-        {
-          "id": "h-1796032703098-10",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@李-恩菲爾德/lmg/我1940年，斜甲救我，初期無線少，回話慢過你換彈。"
-        },
-        {
-          "id": "h-1796032703098-11",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@T-34/lmg/我1935年，薄得離譜，輕係為咗運，輸贏先睇邊個肯行多兩步。"
         }
       ]
     }
