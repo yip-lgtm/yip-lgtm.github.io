@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" font-family="sans-serif"><rect width="960" height="358" fill="#ffffff"/>
+<text x="480" y="34" text-anchor="middle" font-size="21" font-weight="bold" fill="#1a1a1a">圖解 2：減排成本對氫價敏感（氣價 $5/GJ，本報告計算）</text>
+<text x="480" y="58" text-anchor="middle" font-size="13" fill="#555">Fig. 2: Abatement cost sensitivity to H2 price (gas $5/GJ, own calculation)</text>
+<text x="40" y="95" font-size="13" fill="#222">綠氫 $1/kg — 20%摻混減排成本</text>
+<rect x="40" y="102" width="54" height="18" fill="#229954"/>
+<text x="102" y="116" font-size="13" font-weight="bold" fill="#111">$59/tCO₂  氣價+5%</text>
+<text x="40" y="147" font-size="13" fill="#222">綠氫 $2/kg — 20%摻混減排成本</text>
+<rect x="40" y="154" width="189" height="18" fill="#e67e22"/>
+<text x="237" y="168" font-size="13" font-weight="bold" fill="#111">$208/tCO₂  氣價+16%</text>
+<text x="40" y="199" font-size="13" fill="#222">綠氫 $4/kg — 20%摻混 (IRENA情境)</text>
+<rect x="40" y="206" width="459" height="18" fill="#c0392b"/>
+<text x="507" y="220" font-size="13" font-weight="bold" fill="#111">$505/tCO₂  氣價約+37~40%</text>
+<text x="40" y="251" font-size="13" fill="#222">綠氫 $4/kg — 5%摻混減排成本</text>
+<rect x="40" y="258" width="459" height="18" fill="#922b21"/>
+<text x="507" y="272" font-size="13" font-weight="bold" fill="#111">$505/tCO₂  氣價+9% (每噸同價)</text>
+</svg>

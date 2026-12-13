@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-12",
+ "generated_utc": "2026-12-13",
  "reports": [
+  {
+   "stamp": "2026-12-13",
+   "title_zh": "摻 20% 氫，只減 7% 碳：天然氣管網摻氫是過渡橋，還是把稀缺綠氫稀釋掉的昂貴象徵？",
+   "title_en": "Blend 20% hydrogen, cut only 7% of carbon: is gas-grid blending a transition bridge, or an expensive way to dilute scarce green hydrogen?",
+   "url": "/R&D/reports/2026-12-13.html",
+   "cjk": 9064,
+   "bytes": 75319,
+   "sources": 9,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-12",
    "title_zh": "五分之一的價錢，兩倍的耗損：100 小時鐵空氣電池能否贏長時市場，還是年循環次數一變結論即翻轉？",

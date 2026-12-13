@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" font-family="sans-serif"><rect width="960" height="462" fill="#ffffff"/>
+<text x="480" y="34" text-anchor="middle" font-size="21" font-weight="bold" fill="#1a1a1a">圖解 1：摻混體積% ≠ 能量%（LHV H₂ 10.8 / CH₄ 35.8 MJ/m³）</text>
+<text x="480" y="58" text-anchor="middle" font-size="13" fill="#555">Fig. 1: Volume % is not energy % — own calculation, see text</text>
+<text x="40" y="95" font-size="13" fill="#222">體積摻混 2% H₂ — 能量份額 / energy share</text>
+<rect x="40" y="102" width="14" height="18" fill="#2471a3"/>
+<text x="62" y="116" font-size="13" font-weight="bold" fill="#111">0.6%  (同能量流量 +1%)</text>
+<text x="40" y="147" font-size="13" fill="#222">體積摻混 5% H₂ — 能量份額 / energy share</text>
+<rect x="40" y="154" width="35" height="18" fill="#2471a3"/>
+<text x="83" y="168" font-size="13" font-weight="bold" fill="#111">1.6%  (同能量流量 +4%)</text>
+<text x="40" y="199" font-size="13" fill="#222">體積摻混 10% H₂ — 能量份額 / energy share</text>
+<rect x="40" y="206" width="73" height="18" fill="#2471a3"/>
+<text x="121" y="220" font-size="13" font-weight="bold" fill="#111">3.2%  (同能量流量 +8%)</text>
+<text x="40" y="251" font-size="13" fill="#222">體積摻混 20% H₂ — 能量份額 / energy share</text>
+<rect x="40" y="258" width="157" height="18" fill="#2471a3"/>
+<text x="205" y="272" font-size="13" font-weight="bold" fill="#111">7.0%  (同能量流量 +16%)</text>
+<text x="40" y="303" font-size="13" fill="#222">體積摻混 30% H₂ — 能量份額 / energy share</text>
+<rect x="40" y="310" width="256" height="18" fill="#2471a3"/>
+<text x="304" y="324" font-size="13" font-weight="bold" fill="#111">11.4%  (同能量流量 +27%)</text>
+<text x="40" y="355" font-size="13" fill="#222">體積摻混 50% H₂ — 能量份額 / energy share</text>
+<rect x="40" y="362" width="519" height="18" fill="#2471a3"/>
+<text x="567" y="376" font-size="13" font-weight="bold" fill="#111">23.2%  (同能量流量 +54%)</text>
+</svg>
