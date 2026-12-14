@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-14",
+ "generated_utc": "2026-12-15",
  "reports": [
+  {
+   "stamp": "2026-12-15",
+   "title_zh": "等一台變壓器要兩年半：需求翻倍、供應只跟上一半，電網擴張卡在一塊電工鋼上",
+   "title_en": "Two and a half years for one transformer: demand doubled, supply followed only halfway, and grid expansion is stuck on a sheet of electrical steel",
+   "url": "/R&D/reports/2026-12-15.html",
+   "cjk": 9070,
+   "bytes": 71077,
+   "sources": 6,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-14",
    "title_zh": "混燒 20% 氨，煙囪減 20% 碳，地球可能一噸都冇減：燃煤氨共燃的生命週期與成本判定",

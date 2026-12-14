@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="34" font-size="19" font-family="sans-serif" font-weight="bold">US demand vs implied supply, 2019 = 100 (2025)</text>
+<text x="70" y="56" font-size="13" font-family="sans-serif" fill="#444">美國需求 vs 推算供應（2019=100）｜Wood Mackenzie 2025；供應=需求×(1-缺口)，本報告計算</text>
+<line x1="80" y1="470" x2="860" y2="470" stroke="#333"/>
+<rect x="110" y="140" width="97" height="330" fill="#b45309"/>
+<text x="158" y="133" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">374</text>
+<text x="158" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">GSU demand</text>
+<text x="158" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">升壓需求</text>
+<text x="158" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">+274%</text>
+<rect x="266" y="279" width="97" height="191" fill="#b45309"/>
+<text x="314" y="272" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">216</text>
+<text x="314" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Power demand</text>
+<text x="314" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">電力需求</text>
+<text x="314" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">+116%</text>
+<rect x="422" y="337" width="97" height="133" fill="#b45309"/>
+<text x="470" y="330" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">151</text>
+<text x="470" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Power supply</text>
+<text x="470" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">電力供應*</text>
+<text x="470" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">30% deficit</text>
+<rect x="578" y="345" width="97" height="125" fill="#b45309"/>
+<text x="626" y="338" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">141</text>
+<text x="626" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Dist. demand</text>
+<text x="626" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">配電需求</text>
+<text x="626" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">+41%</text>
+<rect x="734" y="358" width="97" height="112" fill="#b45309"/>
+<text x="782" y="351" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">127</text>
+<text x="782" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Dist. supply</text>
+<text x="782" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">配電供應*</text>
+<text x="782" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">10% deficit</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="34" font-size="19" font-family="sans-serif" font-weight="bold">Transformer lead times: weeks from order to delivery</text>
+<text x="70" y="56" font-size="13" font-family="sans-serif" fill="#444">變壓器交貨期（週）｜APPA 2022、NREL 2024、Wood Mackenzie 經 POWER 2026、DOE 2024</text>
+<line x1="80" y1="470" x2="860" y2="470" stroke="#333"/>
+<rect x="96" y="456" width="54" height="14" fill="#2563eb"/>
+<text x="123" y="449" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">11 wk</text>
+<text x="123" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Distribution</text>
+<text x="123" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">配電 pre-2021</text>
+<text x="123" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">2-3 months</text>
+<rect x="183" y="404" width="54" height="66" fill="#2563eb"/>
+<text x="210" y="397" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">52 wk</text>
+<text x="210" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Distribution</text>
+<text x="210" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">配電 2022</text>
+<text x="210" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">APPA avg</text>
+<rect x="270" y="338" width="54" height="132" fill="#2563eb"/>
+<text x="297" y="331" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">104 wk</text>
+<text x="297" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Distribution</text>
+<text x="297" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">配電 2024 max</text>
+<text x="297" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">NREL up to 2 yr</text>
+<rect x="356" y="406" width="54" height="64" fill="#2563eb"/>
+<text x="383" y="399" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">50 wk</text>
+<text x="383" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Power</text>
+<text x="383" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">電力 2021 avg</text>
+<text x="383" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">WoodMac</text>
+<rect x="443" y="317" width="54" height="153" fill="#2563eb"/>
+<text x="470" y="310" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">120 wk</text>
+<text x="470" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Power</text>
+<text x="470" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">電力 2024 avg</text>
+<text x="470" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">WoodMac</text>
+<rect x="530" y="307" width="54" height="163" fill="#2563eb"/>
+<text x="557" y="300" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">128 wk</text>
+<text x="557" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">Power</text>
+<text x="557" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">電力 2025Q2</text>
+<text x="557" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">WoodMac survey</text>
+<rect x="616" y="287" width="54" height="183" fill="#2563eb"/>
+<text x="643" y="280" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">144 wk</text>
+<text x="643" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">GSU</text>
+<text x="643" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">升壓 2025Q2</text>
+<text x="643" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">WoodMac survey</text>
+<rect x="703" y="272" width="54" height="198" fill="#2563eb"/>
+<text x="730" y="265" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">156 wk</text>
+<text x="730" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">LPT</text>
+<text x="730" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">大型 常見</text>
+<text x="730" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">DOE 36 months</text>
+<rect x="790" y="140" width="54" height="330" fill="#2563eb"/>
+<text x="817" y="133" font-size="15" font-family="sans-serif" text-anchor="middle" font-weight="bold">260 wk</text>
+<text x="817" y="488" font-size="11" font-family="sans-serif" text-anchor="middle">LPT</text>
+<text x="817" y="503" font-size="11" font-family="sans-serif" text-anchor="middle">大型 最長</text>
+<text x="817" y="518" font-size="10" font-family="sans-serif" fill="#666" text-anchor="middle">DOE 60 months</text>
+</svg>
