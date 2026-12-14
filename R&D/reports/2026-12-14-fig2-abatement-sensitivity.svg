@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="80" y="32" font-size="19" font-family="sans-serif" font-weight="bold">Abatement cost vs ammonia price (20% co-firing, stack basis)</text>
+<text x="80" y="52" font-size="13" font-family="sans-serif" fill="#444">減排成本對氨價敏感度｜coal $100/t ($4/GJ), 40% eff., saving 0.173 tCO2/MWh, this report calc.</text>
+<rect x="435" y="60" width="335" height="350" fill="#229954" opacity="0.12"/>
+<text x="603" y="78" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1e8449">IRENA green 綠氨 $720-1400/t</text>
+<rect x="134" y="60" width="113" height="350" fill="#888" opacity="0.15"/>
+<text x="191" y="78" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#555">fossil 化石氨 $110-340/t</text>
+<polyline points="80,410 105,410 129,404 154,392 179,379 203,367 228,355 253,343 277,330 302,318 327,306 351,294 376,282 401,269 425,257 450,245 475,233 499,220 524,208 549,196 573,184 598,172 623,159 647,147 672,135 697,123 721,111 746,98 771,86 795,74 820,62" fill="none" stroke="#b03a2e" stroke-width="2.5"/>
+<text x="795" y="66" font-size="12" font-family="sans-serif" text-anchor="end" fill="#b03a2e">coal $100/t 煤價</text>
+<polyline points="80,410 105,410 129,410 154,401 179,388 203,376 228,364 253,352 277,340 302,327 327,315 351,303 376,291 401,278 425,266 450,254 475,242 499,230 524,217 549,205 573,193 598,181 623,168 647,156 672,144 697,132 721,120 746,107 771,95 795,83 820,71" fill="none" stroke="#2874a6" stroke-width="2.5"/>
+<text x="795" y="75" font-size="12" font-family="sans-serif" text-anchor="end" fill="#2874a6">coal $150/t</text>
+<circle cx="435" cy="252" r="5" fill="#b03a2e"/>
+<text x="435" y="240" font-size="13" font-family="sans-serif" text-anchor="middle" font-weight="bold">$361/t</text>
+<circle cx="771" cy="86" r="5" fill="#b03a2e"/>
+<text x="771" y="74" font-size="13" font-family="sans-serif" text-anchor="middle" font-weight="bold">$740/t</text>
+<line x1="80" y1="320" x2="820" y2="320" stroke="#7d3c98" stroke-dasharray="5,4"/>
+<text x="816" y="314" font-size="12" font-family="sans-serif" text-anchor="end" fill="#7d3c98">TransitionZero 2040 breakeven carbon $205/tCO2</text>
+<line x1="80" y1="410" x2="820" y2="410" stroke="#333"/><line x1="80" y1="60" x2="80" y2="410" stroke="#333"/>
+<text x="80" y="430" font-size="12" font-family="sans-serif" text-anchor="middle">$0/t NH3</text>
+<text x="228" y="430" font-size="12" font-family="sans-serif" text-anchor="middle">$300/t NH3</text>
+<text x="376" y="430" font-size="12" font-family="sans-serif" text-anchor="middle">$600/t NH3</text>
+<text x="524" y="430" font-size="12" font-family="sans-serif" text-anchor="middle">$900/t NH3</text>
+<text x="672" y="430" font-size="12" font-family="sans-serif" text-anchor="middle">$1200/t NH3</text>
+<text x="820" y="430" font-size="12" font-family="sans-serif" text-anchor="middle">$1500/t NH3</text>
+<text x="72" y="414" font-size="12" font-family="sans-serif" text-anchor="end">$0/t</text>
+<text x="72" y="326" font-size="12" font-family="sans-serif" text-anchor="end">$200/t</text>
+<text x="72" y="239" font-size="12" font-family="sans-serif" text-anchor="end">$400/t</text>
+<text x="72" y="152" font-size="12" font-family="sans-serif" text-anchor="end">$600/t</text>
+<text x="72" y="64" font-size="12" font-family="sans-serif" text-anchor="end">$800/t</text>
+<text x="80" y="472" font-size="12" font-family="sans-serif" fill="#444">Note: fossil-ammonia segment looks cheap only on stack basis; lifecycle saving is ~zero or negative (Fig.1).</text>
+<text x="80" y="492" font-size="12" font-family="sans-serif" fill="#444">註：化石氨段只在煙囪口徑便宜；計入製氨上游，生命週期減幅約為零或負數（圖1）。</text>
+</svg>

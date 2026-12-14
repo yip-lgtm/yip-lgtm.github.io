@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-13",
+ "generated_utc": "2026-12-14",
  "reports": [
+  {
+   "stamp": "2026-12-14",
+   "title_zh": "混燒 20% 氨，煙囪減 20% 碳，地球可能一噸都冇減：燃煤氨共燃的生命週期與成本判定",
+   "title_en": "Co-fire 20% ammonia, cut stack carbon 20%, and the planet may gain nothing: a lifecycle and cost verdict on ammonia–coal co-firing",
+   "url": "/R&D/reports/2026-12-14.html",
+   "cjk": 9182,
+   "bytes": 75622,
+   "sources": 10,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-13",
    "title_zh": "摻 20% 氫，只減 7% 碳：天然氣管網摻氫是過渡橋，還是把稀缺綠氫稀釋掉的昂貴象徵？",
