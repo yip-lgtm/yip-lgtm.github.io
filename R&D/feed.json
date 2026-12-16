@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-15",
+ "generated_utc": "2026-12-16",
  "reports": [
+  {
+   "stamp": "2026-12-16",
+   "title_zh": "熱泵效率是燃氣鍋爐三倍，運行費為何仍可更貴：電氣價比 4.19 如何吃掉季節性能係數 3.4",
+   "title_en": "Three times as efficient as a gas boiler, yet dearer to run: how an electricity-to-gas price ratio of 4.19 eats a seasonal performance factor of 3.4",
+   "url": "/R&D/reports/2026-12-16.html",
+   "cjk": 9073,
+   "bytes": 72552,
+   "sources": 9,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-15",
    "title_zh": "等一台變壓器要兩年半：需求翻倍、供應只跟上一半，電網擴張卡在一塊電工鋼上",
