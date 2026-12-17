@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-16",
+ "generated_utc": "2026-12-17",
  "reports": [
+  {
+   "stamp": "2026-12-17",
+   "title_zh": "捕集率九成為何全廠只減三成：碳捕集的三個分母——裝置效率、可用率與覆蓋範圍如何連乘打折",
+   "title_en": "Why 90% capture can mean only a 30% cut for the whole plant: the three denominators of carbon capture—unit efficiency, availability and coverage—multiplying against each other",
+   "url": "/R&D/reports/2026-12-17.html",
+   "cjk": 9059,
+   "bytes": 70441,
+   "sources": 11,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-16",
    "title_zh": "熱泵效率是燃氣鍋爐三倍，運行費為何仍可更貴：電氣價比 4.19 如何吃掉季節性能係數 3.4",

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-family="sans-serif" font-weight="bold">Cost per tonne captured vs actual output (% of design)</text>
+<text x="450" y="54" text-anchor="middle" font-size="12.5" font-family="sans-serif" fill="#555">NETL $61/t at design + $10/t transport/storage; 70% fixed cost assumption; 45Q credit $85/t</text>
+<line x1="90" y1="420" x2="850" y2="420" stroke="#ddd"/><text x="82" y="424" text-anchor="end" font-size="12" font-family="sans-serif">$0</text>
+<line x1="90" y1="360" x2="850" y2="360" stroke="#ddd"/><text x="82" y="364" text-anchor="end" font-size="12" font-family="sans-serif">$20</text>
+<line x1="90" y1="300" x2="850" y2="300" stroke="#ddd"/><text x="82" y="304" text-anchor="end" font-size="12" font-family="sans-serif">$40</text>
+<line x1="90" y1="240" x2="850" y2="240" stroke="#ddd"/><text x="82" y="244" text-anchor="end" font-size="12" font-family="sans-serif">$60</text>
+<line x1="90" y1="180" x2="850" y2="180" stroke="#ddd"/><text x="82" y="184" text-anchor="end" font-size="12" font-family="sans-serif">$80</text>
+<line x1="90" y1="120" x2="850" y2="120" stroke="#ddd"/><text x="82" y="124" text-anchor="end" font-size="12" font-family="sans-serif">$100</text>
+<line x1="90" y1="60" x2="850" y2="60" stroke="#ddd"/><text x="82" y="64" text-anchor="end" font-size="12" font-family="sans-serif">$120</text>
+<line x1="90" y1="165" x2="850" y2="165" stroke="#c0392b" stroke-dasharray="6 4"/><text x="845" y="157" text-anchor="end" font-size="12" font-family="sans-serif" fill="#c0392b">45Q $85/t</text>
+<circle cx="238.0" cy="117" r="6" fill="#2a7f62"/><text x="238.0" y="103" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">$101</text><text x="238.0" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">53%</text>
+<circle cx="431.53846153846155" cy="162" r="6" fill="#2a7f62"/><text x="431.53846153846155" y="148" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">$86</text><text x="431.53846153846155" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">70%</text>
+<circle cx="602.3076923076923" cy="201" r="6" fill="#2a7f62"/><text x="602.3076923076923" y="187" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">$73</text><text x="602.3076923076923" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">85%</text>
+<circle cx="738.9230769230769" cy="216" r="6" fill="#2a7f62"/><text x="738.9230769230769" y="202" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">$68</text><text x="738.9230769230769" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">97%</text>
+<circle cx="773.0769230769231" cy="219" r="6" fill="#2a7f62"/><text x="773.0769230769231" y="205" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">$67</text><text x="773.0769230769231" y="442" text-anchor="middle" font-size="12" font-family="sans-serif">100%</text>
+<polyline points="238.0,117 431.53846153846155,162 602.3076923076923,201 738.9230769230769,216 773.0769230769231,219" fill="none" stroke="#2a7f62" stroke-width="2.5"/>
+<text x="450" y="485" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#555">53% = Boundary Dam early record; 85% = Boundary Dam 2024; 97% = Quest average</text></svg>

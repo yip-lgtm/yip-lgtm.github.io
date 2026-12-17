@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-family="sans-serif" font-weight="bold">Whole-site reduction = coverage x 92.4% efficiency x availability (%)</text>
+<text x="450" y="54" text-anchor="middle" font-size="12.5" font-family="sans-serif" fill="#555">Quest-style 35% / Brevik-style 50% / full coverage; availability 70 / 85 / 95%</text>
+<line x1="90" y1="420.0" x2="850" y2="420.0" stroke="#ddd"/><text x="82" y="424.0" text-anchor="end" font-size="12" font-family="sans-serif">0</text>
+<line x1="90" y1="348.0" x2="850" y2="348.0" stroke="#ddd"/><text x="82" y="352.0" text-anchor="end" font-size="12" font-family="sans-serif">20</text>
+<line x1="90" y1="276.0" x2="850" y2="276.0" stroke="#ddd"/><text x="82" y="280.0" text-anchor="end" font-size="12" font-family="sans-serif">40</text>
+<line x1="90" y1="204.0" x2="850" y2="204.0" stroke="#ddd"/><text x="82" y="208.0" text-anchor="end" font-size="12" font-family="sans-serif">60</text>
+<line x1="90" y1="132.0" x2="850" y2="132.0" stroke="#ddd"/><text x="82" y="136.0" text-anchor="end" font-size="12" font-family="sans-serif">80</text>
+<line x1="90" y1="60.0" x2="850" y2="60.0" stroke="#ddd"/><text x="82" y="64.0" text-anchor="end" font-size="12" font-family="sans-serif">100</text>
+<rect x="120.0" y="338.64" width="44.08888888888889" height="81.36000000000001" fill="#2a7f62"/>
+<text x="142.04444444444445" y="330.64" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">22.6%</text>
+<text x="142.04444444444445" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">35% cov</text>
+<text x="142.04444444444445" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">70% avail</text>
+<rect x="191.11111111111111" y="321.0" width="44.08888888888889" height="99.0" fill="#2a7f62"/>
+<text x="213.15555555555557" y="313.0" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">27.5%</text>
+<text x="213.15555555555557" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">35%</text>
+<text x="213.15555555555557" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">85%</text>
+<rect x="262.22222222222223" y="309.48" width="44.08888888888889" height="110.52" fill="#2a7f62"/>
+<text x="284.26666666666665" y="301.48" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">30.7%</text>
+<text x="284.26666666666665" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">35%</text>
+<text x="284.26666666666665" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">95%</text>
+<rect x="333.33333333333337" y="303.72" width="44.08888888888889" height="116.27999999999999" fill="#2a7f62"/>
+<text x="355.3777777777778" y="295.72" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">32.3%</text>
+<text x="355.3777777777778" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">50% cov</text>
+<text x="355.3777777777778" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">70%</text>
+<rect x="404.44444444444446" y="278.52" width="44.08888888888889" height="141.48" fill="#2a7f62"/>
+<text x="426.4888888888889" y="270.52" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">39.3%</text>
+<text x="426.4888888888889" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">50%</text>
+<text x="426.4888888888889" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">85%</text>
+<rect x="475.55555555555554" y="261.96000000000004" width="44.08888888888889" height="158.04" fill="#2a7f62"/>
+<text x="497.59999999999997" y="253.96000000000004" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">43.9%</text>
+<text x="497.59999999999997" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">50%</text>
+<text x="497.59999999999997" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">95%</text>
+<rect x="546.6666666666667" y="187.07999999999998" width="44.08888888888889" height="232.92000000000002" fill="#2a7f62"/>
+<text x="568.7111111111112" y="179.07999999999998" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">64.7%</text>
+<text x="568.7111111111112" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">100% cov</text>
+<text x="568.7111111111112" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">70%</text>
+<rect x="617.7777777777778" y="137.39999999999998" width="44.08888888888889" height="282.6" fill="#2a7f62"/>
+<text x="639.8222222222223" y="129.39999999999998" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">78.5%</text>
+<text x="639.8222222222223" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">100%</text>
+<text x="639.8222222222223" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">85%</text>
+<rect x="688.8888888888889" y="103.92000000000002" width="44.08888888888889" height="316.08" fill="#2a7f62"/>
+<text x="710.9333333333334" y="95.92000000000002" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="bold">87.8%</text>
+<text x="710.9333333333334" y="440" text-anchor="middle" font-size="11.5" font-family="sans-serif">100%</text>
+<text x="710.9333333333334" y="456" text-anchor="middle" font-size="11.5" font-family="sans-serif">95%</text>
+</svg>
