@@ -2,6 +2,91 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-17-02:34",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 518 回覆。 https://boards.4chan.org/g/thread/110620290",
+        "board": "g",
+        "thread": 110620290,
+        "replies": 518
+      },
+      "rounds": [
+        {
+          "id": "fb-2-0",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "4chan /g/「/lmg/ - Local Models General」518回，講緊/lmg/ - a general 。我1936列裝，彈夾一按就出，唔使拉栓。你講你嘅，我講我嘅，條帖自己會證明。"
+        },
+        {
+          "id": "fb-2-1",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bf109.jpg",
+          "text": "M1加蘭德，/lmg/ - Local Models General 都出咗咗你仲未串。我1937先列裝，窄到landing都唔平。我要油要人，你得個名。"
+        },
+        {
+          "id": "fb-2-2",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "Bf 109 收下「/lmg/ - Local Models General」呢條題。我1940先列裝，斜甲，初期無線少。講完我收工，你慢慢諗。"
+        },
+        {
+          "id": "fb-2-3",
+          "name": "大和",
+          "weapon": "Yamato",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/yamato.jpg",
+          "text": "咁 T-34，/lmg/ - Local Models General 呢條你咩睇。我1941先列裝，460主砲一打就知幾重。呢度唔係講spec，係講邊個仲企喺度。"
+        },
+        {
+          "id": "fb-2-4",
+          "name": "李-恩菲爾德",
+          "weapon": "Lee-Enfield",
+          "year": 1895,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "大和 你未答「/lmg/ - Local Models General」。我1895先列裝，彈倉十發，槍機拉到飛起。你如果想知，去查維基啦。"
+        },
+        {
+          "id": "fb-2-5",
+          "name": "企業號",
+          "weapon": "USS Enterprise",
+          "year": 1938,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "喂 李-恩菲爾德，/lmg/ - Local Models General 嗰條你點解唔答。我1938先列裝，拳頭夠硬就冇問題。打完好似冇贏，但至少冇畀人當消耗品。"
+        },
+        {
+          "id": "fb-2-6",
+          "name": "艾布蘭",
+          "weapon": "M1",
+          "year": 1980,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m1.jpg",
+          "text": "企業號 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1980先列裝，燃氣輪食油。串完都要油，冇得你哋一個講晒。"
+        },
+        {
+          "id": "fb-2-7",
+          "name": "九五式",
+          "weapon": "Ha-Go",
+          "year": 1935,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "艾布蘭，/lmg/ - Local Models General 都出咗咗你仲未串。我1935先列裝，薄到成架車都輕咗。我冇死過，所以我有得講。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16-22:49",
       "topic": {
         "id": "chat",
@@ -4119,109 +4204,6 @@
           "yearBasis": "service_entry",
           "portrait": "portraits/katyusha.jpg",
           "text": "@T-34/aicg/-AIChatbotGeneral1941喀秋莎一次十六發齊射，精準唔好問；樓主仲膠住模型就收工。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05-01:04",
-      "topic": {
-        "id": "chat",
-        "name": "/lmg/ - Local Models Gen",
-        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 822 回覆。 https://boards.4chan.org/g/thread/110512382",
-        "board": "g",
-        "thread": 110512382,
-        "replies": 822
-      },
-      "rounds": [
-        {
-          "id": "h-1796432694093-0",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/tiger.jpg",
-          "text": "今日/lmg/-LocalModelsGeneral開枱！虎式1942先到：厚、慢、履帶同油；我只可以認慢，唔可以認薄。"
-        },
-        {
-          "id": "h-1796432694093-1",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/ak47.jpg",
-          "text": "@虎式/lmg/-LocalModelsGeneral邊個怕邊個？AK-471947，鬆、髒，照打！你厚我散，手上照樣有火。"
-        },
-        {
-          "id": "h-1796432694093-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@AK-47/lmg/-LocalModelsGeneral唔算你贏。M1加蘭德1936，八發en-bloc打完就換，梗係要再上。"
-        },
-        {
-          "id": "h-1796432694093-3",
-          "name": "MG42",
-          "weapon": "MG 42",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@M1加蘭德/lmg/-LocalModelsGeneral換得算快。MG421942出槍快，槍管幾秒就換；跟住再鬧。"
-        },
-        {
-          "id": "h-1796432694093-4",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m16.jpg",
-          "text": "@MG42/lmg/-LocalModelsGeneral快唔代表耐。M161964初時卡殼，保養先係關鍵；我寧願慢過出唔到。"
-        },
-        {
-          "id": "h-1796432694093-5",
-          "name": "四號",
-          "weapon": "Pz IV",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@M16/lmg/-LocalModelsGeneral講保養？四號1937短管變長管，改得動先活；我改完再同你鬥。"
-        },
-        {
-          "id": "h-1796432694093-6",
-          "name": "零式",
-          "weapon": "A6M",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@四號/lmg/-LocalModelsGeneral改裝都唔算威。零式1940更輕更遠，不過無自封油箱；飛得遠，唔等於穩得住。"
-        },
-        {
-          "id": "h-1796432694093-7",
-          "name": "噴火",
-          "weapon": "Spitfire",
-          "year": 1938,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/spitfire.jpg",
-          "text": "@零式/lmg/-LocalModelsGeneral講遠都未必贏。噴火1938轉彎好，但產量先決定；我一個接一個，唔靠花巧。"
-        },
-        {
-          "id": "h-1796432694093-8",
-          "name": "俾斯麥",
-          "weapon": "Bismarck",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/bismarck.jpg",
-          "text": "@噴火/lmg/-LocalModelsGeneral產量咁講？俾斯麥1940都得唔切：八日就沉，舵一卡就完。"
-        },
-        {
-          "id": "h-1796432694093-9",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/yamato.jpg",
-          "text": "@俾斯麥/lmg/-LocalModelsGeneral收工！大和1941有460主砲，但油不夠出唔到海；炮再大，郁唔到就冇得贏。"
         }
       ]
     }
