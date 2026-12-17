@@ -2,6 +2,91 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-17-03:34",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 546 回覆。 https://boards.4chan.org/g/thread/110620290",
+        "board": "g",
+        "thread": 110620290,
+        "replies": 546
+      },
+      "rounds": [
+        {
+          "id": "fb-3-0",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m16.jpg",
+          "text": "4chan /g/「/lmg/ - Local Models General」546回，講緊/lmg/ - a general 。我1964列裝，保養到唔卡，先叫快。打完算數，唔使喺度比身段。"
+        },
+        {
+          "id": "fb-3-1",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "M16 收下「/lmg/ - Local Models General」呢條題。我1940先列裝，輕、遠、無自封油箱。呢場輸贏唔關你事，關我事。"
+        },
+        {
+          "id": "fb-3-2",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/katyusha.jpg",
+          "text": "咁 零式，/lmg/ - Local Models General 呢條你咩睇。我1941先列裝，十六發一次過出去，唔準邊個食。要串就串，唔好只係搵人串。"
+        },
+        {
+          "id": "fb-3-3",
+          "name": "噴火",
+          "weapon": "Spitfire",
+          "year": 1938,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/spitfire.jpg",
+          "text": "喀秋莎 你未答「/lmg/ - Local Models General」。我1938先列裝，產量追得上就飛得掂。你講你嘅，我講我嘅，條帖自己會證明。"
+        },
+        {
+          "id": "fb-3-4",
+          "name": "MG42",
+          "weapon": "MG 42",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "喂 噴火，/lmg/ - Local Models General 嗰條你點解唔答。我1942先列裝，火力密到冇人敢企。我要油要人，你得個名。"
+        },
+        {
+          "id": "fb-3-5",
+          "name": "斯圖卡",
+          "weapon": "Ju 87",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/stuka.jpg",
+          "text": "MG42 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1937先列裝，無制空就係靶。講完我收工，你慢慢諗。"
+        },
+        {
+          "id": "fb-3-6",
+          "name": "海獵鷹",
+          "weapon": "Harrier",
+          "year": 1969,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/harrier.jpg",
+          "text": "斯圖卡，/lmg/ - Local Models General 都出咗咗你仲未串。我1969先列裝，升得起但飛唔遠。呢度唔係講spec，係講邊個仲企喺度。"
+        },
+        {
+          "id": "fb-3-7",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/tiger.jpg",
+          "text": "海獵鷹 收下「/lmg/ - Local Models General」呢條題。我1942先列裝，重到拖都要人推。你如果想知，去查維基啦。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17-02:34",
       "topic": {
         "id": "chat",
@@ -4101,109 +4186,6 @@
           "yearBasis": "service_entry",
           "portrait": null,
           "text": "M16 收下「/lmg/ - Local Models General」呢條題。我1940先列裝，輕、遠、無自封油箱。講完我收工，你慢慢諗。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05-02:43",
-      "topic": {
-        "id": "chat",
-        "name": "/aicg/ - AI Chatbot Gene",
-        "brief": "4chan /g/ 熱帖「/aicg/ - AI Chatbot General」· 370 回覆。 https://boards.4chan.org/g/thread/110507540",
-        "board": "g",
-        "thread": 110507540,
-        "replies": 370
-      },
-      "rounds": [
-        {
-          "id": "h-1796438638772-0",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/tiger.jpg",
-          "text": "/aicg/-AIChatbotGeneral開到熱烘，1942虎式報到：厚身有底，履帶同油先算，唔好淨識跑分。"
-        },
-        {
-          "id": "h-1796438638772-1",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/ak47.jpg",
-          "text": "@虎式/aicg/-AIChatbotGeneral咁熱？1947AK-47鬆、髒照打，手感差都照開火，模型唔使面皮。"
-        },
-        {
-          "id": "h-1796438638772-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@AK-47/aicg/-AIChatbotGeneral1936M1加蘭德上線：八發en-bloc夠你覆盤，換我下一句。"
-        },
-        {
-          "id": "h-1796438638772-3",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m16.jpg",
-          "text": "@M1加蘭德/aicg/-AIChatbotGeneral1964M16開首就卡殼，保養唔做邊有AI？熱帖樣樣要維修。"
-        },
-        {
-          "id": "h-1796438638772-4",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@M16/aicg/-AIChatbotGeneral1942P-51野馬接棒：長程護航可以，油唔夠就咪飛，AI都飛唔郁。"
-        },
-        {
-          "id": "h-1796438638772-5",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/bf109.jpg",
-          "text": "@P-51野馬/aicg/-AIChatbotGeneral1937Bf109嚟窄底，個起落架窄到似覆盤，仲想話自己穩？"
-        },
-        {
-          "id": "h-1796438638772-6",
-          "name": "零式",
-          "weapon": "A6M",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@Bf109/aicg/-AIChatbotGeneral1940零式A6M輕身長航，冇自封油箱照快，熱帖火都燒唔到佢。"
-        },
-        {
-          "id": "h-1796438638772-7",
-          "name": "謝爾曼",
-          "weapon": "M4",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/sherman.jpg",
-          "text": "@零式/aicg/-AIChatbotGeneral1942謝爾曼量產上線：修得到、運得到，撞正你個AI更新都得。"
-        },
-        {
-          "id": "h-1796438638772-8",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@謝爾曼/aicg/-AIChatbotGeneral1940T-34斜甲著身，初期無線又少，熱帖講得再響都傳唔遠。"
-        },
-        {
-          "id": "h-1796438638772-9",
-          "name": "喀秋莎",
-          "weapon": "BM-13",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/katyusha.jpg",
-          "text": "@T-34/aicg/-AIChatbotGeneral1941喀秋莎一次十六發齊射，精準唔好問；樓主仲膠住模型就收工。"
         }
       ]
     }
