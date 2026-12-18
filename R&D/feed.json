@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-18",
+ "generated_utc": "2026-12-18-18",
  "reports": [
+  {
+   "stamp": "2026-12-18-18",
+   "title_zh": "月產四萬發對消耗十八萬發：155 毫米炮彈擴產為何卡在鋼體合格率與四十年未產的 TNT",
+   "title_en": "40,000 rounds a month against 180,000 consumed: why the 155mm shell ramp is stuck on steel-body conformity and TNT not made at home since 1986",
+   "url": "/R&D/reports/2026-12-18-18.html",
+   "cjk": 9005,
+   "bytes": 71214,
+   "sources": 13,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-18",
    "title_zh": "中午棄電九成不是全州過剩：加州 3.42 太瓦時棄電中 92% 卡在本地輸電，新增太陽能的邊際棄電率 9% 是平均值的兩倍",

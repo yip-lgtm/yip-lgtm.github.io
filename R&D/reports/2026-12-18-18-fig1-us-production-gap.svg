@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<text x="40" y="48" font-size="27" font-weight="bold" fill="#f8fafc" font-family="sans-serif">美國 155 毫米炮彈月產量 vs 消耗</text>
+<text x="40" y="80" font-size="17" fill="#94a3b8" font-family="sans-serif">US 155mm monthly output vs wartime consumption (rounds/month)</text>
+<text x="40" y="142" font-size="18" fill="#e2e8f0" font-family="sans-serif">戰前產量 2022</text>
+<rect x="330" y="118" width="44" height="34" rx="5" fill="#64748b"/>
+<text x="384" y="142" font-size="18" font-weight="bold" fill="#f8fafc" font-family="sans-serif">14,000 發/月</text>
+<text x="40" y="216" font-size="18" fill="#e2e8f0" font-family="sans-serif">2024-02 產量</text>
+<rect x="330" y="192" width="93" height="34" rx="5" fill="#38bdf8"/>
+<text x="433" y="216" font-size="18" font-weight="bold" fill="#f8fafc" font-family="sans-serif">30,000 發/月</text>
+<text x="40" y="290" font-size="18" fill="#e2e8f0" font-family="sans-serif">2025-07 產量</text>
+<rect x="330" y="266" width="124" height="34" rx="5" fill="#38bdf8"/>
+<text x="464" y="290" font-size="18" font-weight="bold" fill="#f8fafc" font-family="sans-serif">40,000 發/月</text>
+<text x="40" y="364" font-size="18" fill="#e2e8f0" font-family="sans-serif">目標（未達）</text>
+<rect x="330" y="340" width="311" height="34" rx="5" fill="#f59e0b"/>
+<text x="651" y="364" font-size="18" font-weight="bold" fill="#f8fafc" font-family="sans-serif">100,000 發/月</text>
+<text x="40" y="438" font-size="18" fill="#e2e8f0" font-family="sans-serif">烏軍消耗 6,000/日</text>
+<rect x="330" y="414" width="560" height="34" rx="5" fill="#ef4444"/>
+<text x="900" y="438" font-size="18" font-weight="bold" fill="#f8fafc" font-family="sans-serif">180,000 發/月</text>
+<text x="40" y="536" font-size="15" fill="#94a3b8" font-family="sans-serif">來源：美國陸軍 2024-02-08；National Defense 2025-08-14；SIPRI 2024（消耗估算）</text></svg>
