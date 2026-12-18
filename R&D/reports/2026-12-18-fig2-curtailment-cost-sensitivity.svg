@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" font-family="sans-serif">
+<rect width="900" height="430" fill="#ffffff"/>
+<text x="450" y="34" text-anchor="middle" font-size="22" font-weight="bold">Curtailment rate vs delivered-cost multiplier 1/(1-c)</text>
+<line x1="90" y1="340" x2="810" y2="340" stroke="#333"/>
+<line x1="90" y1="80" x2="90" y2="340" stroke="#333"/>
+<polyline points="90,340 197,313 214,308 294,285 349,268 522,213 810,100" fill="none" stroke="#2471a3" stroke-width="3"/>
+<circle cx="90" cy="340" r="5" fill="#c0392b"/><circle cx="197" cy="313" r="5" fill="#c0392b"/><text x="205" y="305" font-size="13">CAISO avg 3.7% x1.038</text><circle cx="214" cy="308" r="5" fill="#c0392b"/><circle cx="294" cy="285" r="5" fill="#c0392b"/><text x="302" y="277" font-size="13">ERCOT avg 7.1% x1.076</text><circle cx="349" cy="268" r="5" fill="#c0392b"/><text x="357" y="260" font-size="13">Marginal 9% x1.099</text><circle cx="522" cy="213" r="5" fill="#c0392b"/><text x="530" y="205" font-size="13">15% x1.176</text><circle cx="810" cy="100" r="5" fill="#c0392b"/><text x="818" y="92" font-size="13">25% x1.333</text>
+<text x="450" y="375" text-anchor="middle" font-size="14">Curtailment rate c (%)</text>
+<text x="30" y="210" font-size="14" transform="rotate(-90 30 210)" text-anchor="middle">Cost multiplier</text>
+<text x="90" y="405" font-size="13" fill="#666">At $41/MWh (LBNL 2024 LCOE with credits): 9% marginal curtailment -&gt; $45.1/MWh delivered; 25% -&gt; $54.7/MWh.</text>
+</svg>

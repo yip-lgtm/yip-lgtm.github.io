@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<text x="450" y="36" text-anchor="middle" font-size="22" font-weight="bold">2024 CAISO curtailment by cause: 3,423,377 MWh</text>
+<text x="450" y="62" text-anchor="middle" font-size="14" fill="#555">Wind + solar, year-end ledger (CAISO, 31 Dec 2024)</text>
+<rect x="80" y="120" width="681" height="90" fill="#c0392b"/>
+<rect x="761" y="120" width="59" height="90" fill="#2471a3"/>
+<text x="420" y="158" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="bold">Local congestion 92.1%</text>
+<text x="420" y="186" text-anchor="middle" font-size="15" fill="#ffffff">3,152,255 MWh (economic 3,149,868 + self-schedule 2,387)</text>
+<text x="790" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#2471a3">System</text>
+<text x="790" y="158" text-anchor="middle" font-size="14" fill="#ffffff" font-weight="bold">7.9%</text>
+<text x="790" y="240" text-anchor="middle" font-size="13" fill="#2471a3">oversupply</text>
+<text x="790" y="260" text-anchor="middle" font-size="13" fill="#2471a3">271,122 MWh</text>
+<text x="80" y="300" font-size="15">Solar = 93% of curtailed energy (EIA). WEIM trading avoided &gt;274,000 MWh (~8.0%).</text>
+<text x="80" y="330" font-size="15">Diagnosis: nodal deliverability, not statewide surplus.</text>
+<text x="80" y="375" font-size="13" fill="#666">Sources: CAISO curtailment report 2024-12-31; EIA 2025-05-28. Shares recomputed.</text>
+</svg>

@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-17",
+ "generated_utc": "2026-12-18",
  "reports": [
+  {
+   "stamp": "2026-12-18",
+   "title_zh": "中午棄電九成不是全州過剩：加州 3.42 太瓦時棄電中 92% 卡在本地輸電，新增太陽能的邊際棄電率 9% 是平均值的兩倍",
+   "title_en": "Nine-tenths of midday curtailment is not statewide surplus: 92% of California's 3.42 TWh curtailed in 2024 was local transmission congestion, and marginal solar curtailment at 9% is twice the average rate",
+   "url": "/R&D/reports/2026-12-18.html",
+   "cjk": 9114,
+   "bytes": 70446,
+   "sources": 9,
+   "gate_pass": false
+  },
   {
    "stamp": "2026-12-17",
    "title_zh": "捕集率九成為何全廠只減三成：碳捕集的三個分母——裝置效率、可用率與覆蓋範圍如何連乘打折",
