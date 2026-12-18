@@ -9,7 +9,7 @@
    "cjk": 9005,
    "bytes": 71214,
    "sources": 13,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-18",
@@ -19,7 +19,7 @@
    "cjk": 9114,
    "bytes": 70446,
    "sources": 9,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-17",
@@ -29,7 +29,7 @@
    "cjk": 9059,
    "bytes": 70441,
    "sources": 11,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-16",
@@ -39,7 +39,7 @@
    "cjk": 9073,
    "bytes": 72552,
    "sources": 9,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-15",
@@ -49,7 +49,7 @@
    "cjk": 9070,
    "bytes": 71077,
    "sources": 6,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-14",
@@ -59,7 +59,7 @@
    "cjk": 9182,
    "bytes": 75622,
    "sources": 10,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-13",
@@ -69,7 +69,7 @@
    "cjk": 9064,
    "bytes": 75319,
    "sources": 9,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-12",
@@ -79,7 +79,7 @@
    "cjk": 9160,
    "bytes": 80477,
    "sources": 9,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-11",
@@ -89,7 +89,7 @@
    "cjk": 8892,
    "bytes": 80030,
    "sources": 5,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-12-10",
@@ -189,7 +189,7 @@
    "cjk": 753,
    "bytes": 7482,
    "sources": 7,
-   "gate_pass": false
+   "gate_pass": true
   },
   {
    "stamp": "2026-10-28-21",
