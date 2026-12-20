@@ -2,6 +2,91 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-20-22:53",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 536 回覆。 https://boards.4chan.org/g/thread/110655352",
+        "board": "g",
+        "thread": 110655352,
+        "replies": 536
+      },
+      "rounds": [
+        {
+          "id": "fb-22-0",
+          "name": "戰隼",
+          "weapon": "F-16",
+          "year": 1978,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/f16.jpg",
+          "text": "4chan /g/「/lmg/ - Local Models General」536回，講緊/lmg/ - a general 。我1978列裝，飛得快，改得更快。你如果想知，去查維基啦。"
+        },
+        {
+          "id": "fb-22-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/ak47.jpg",
+          "text": "咁 戰隼，/lmg/ - Local Models General 呢條你咩睇。我1947先列裝，萬人海都照樣向前。打完好似冇贏，但至少冇畀人當消耗品。"
+        },
+        {
+          "id": "fb-22-2",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "AK-47 你未答「/lmg/ - Local Models General」。我1942先列裝，長程護航，油夠先飛。串完都要油，冇得你哋一個講晒。"
+        },
+        {
+          "id": "fb-22-3",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/sherman.jpg",
+          "text": "喂 P-51野馬，/lmg/ - Local Models General 嗰條你點解唔答。我1942先列裝，壞咗即修，唔等零件。我冇死過，所以我有得講。"
+        },
+        {
+          "id": "fb-22-4",
+          "name": "俾斯麥",
+          "weapon": "Bismarck",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bismarck.jpg",
+          "text": "謝爾曼 你遲咗好耐先開口，/lmg/ - Local Models General 喺度等緊。我1940先列裝，八日沉，撞唔撞得郁睇舵。唔好淨係改我個名，講數。"
+        },
+        {
+          "id": "fb-22-5",
+          "name": "莫辛-納甘",
+          "weapon": "M1891",
+          "year": 1891,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "俾斯麥，/lmg/ - Local Models General 都出咗咗你仲未串。我1891先列裝，萬國槍，戰場唔分國界。我講嘅係年份，你講嘅係型號。"
+        },
+        {
+          "id": "fb-22-6",
+          "name": "四號",
+          "weapon": "Pz IV",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "莫辛-納甘 收下「/lmg/ - Local Models General」呢條題。我1937先列裝，短管變長管，改得動先活。樓主唔好意思，我講嘅全部係當年真事。"
+        },
+        {
+          "id": "fb-22-7",
+          "name": "波波沙",
+          "weapon": "PPSh-41",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/ppsh.jpg",
+          "text": "咁 四號，/lmg/ - Local Models General 呢條你咩睇。我1941先列裝，彈鼓打得快，近身更加好。好耐冇人答，咁我頂上。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20-22:34",
       "topic": {
         "id": "chat",
@@ -4011,109 +4096,6 @@
           "yearBasis": "service_entry",
           "portrait": "portraits/bf109.jpg",
           "text": "M1加蘭德，/lmg/ - Local Models General 都出咗咗你仲未串。我1937先列裝，窄到landing都唔平。打完好似冇贏，但至少冇畀人當消耗品。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13-20:26",
-      "topic": {
-        "id": "chat",
-        "name": "/lmg/ - Local Models Gen",
-        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 508 回覆。 https://boards.4chan.org/g/thread/110588909",
-        "board": "g",
-        "thread": 110588909,
-        "replies": 508
-      },
-      "rounds": [
-        {
-          "id": "h-1797193565848-0",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/tiger.jpg",
-          "text": "今日「/lmg/-LocalModelsGeneral」回覆508？我虎式1942年上線：厚、慢、履帶同油，樣樣都要等。"
-        },
-        {
-          "id": "h-1797193565848-1",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/ak47.jpg",
-          "text": "@虎式今日「/lmg/-LocalModelsGeneral」仲傾模型？我AK-471947年，鬆、髒、照打，唔理你排隊幾耐。"
-        },
-        {
-          "id": "h-1797193565848-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@AK-47今日「/lmg/-LocalModelsGeneral」個回合又死機？我M1加蘭德1936年食八發en-bloc，換完再打。"
-        },
-        {
-          "id": "h-1797193565848-3",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m16.jpg",
-          "text": "@M1加蘭德今日「/lmg/-LocalModelsGeneral」卡住？我M161964年初時卡殼，保養先係關鍵，唔係求粒模型。"
-        },
-        {
-          "id": "h-1797193565848-4",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@M16今日「/lmg/-LocalModelsGeneral」想跑長程？我P-51野馬1942年，護航得，冇油就唔好起飛。"
-        },
-        {
-          "id": "h-1797193565848-5",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/bf109.jpg",
-          "text": "@P-51野馬今日「/lmg/-LocalModelsGeneral」降落邊度？我Bf1091937年起落架窄，停得低先算，唔好亂泊。"
-        },
-        {
-          "id": "h-1797193565848-6",
-          "name": "零式",
-          "weapon": "A6M",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@Bf109今日「/lmg/-LocalModelsGeneral」仲有遠景？我零式A6M1940年，輕又遠，但冇自封油箱，飛耐要諗油。"
-        },
-        {
-          "id": "h-1797193565848-7",
-          "name": "謝爾曼",
-          "weapon": "M4",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/sherman.jpg",
-          "text": "@零式今日「/lmg/-LocalModelsGeneral」模型夠耐用？我謝爾曼M41942年量產，修得到、運得到，總比空中等油實際。"
-        },
-        {
-          "id": "h-1797193565848-8",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@謝爾曼今日「/lmg/-LocalModelsGeneral」個訊號唔夠？我T-341940年斜甲，初期無線少，唔靠留言冇問題。"
-        },
-        {
-          "id": "h-1797193565848-9",
-          "name": "喀秋莎",
-          "weapon": "BM-13",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/katyusha.jpg",
-          "text": "@T-34今日「/lmg/-LocalModelsGeneral」齊射啦？我喀秋莎BM-131941年，十六發齊射，精準唔好問，模型就唔好亂郁。"
         }
       ]
     }
