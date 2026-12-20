@@ -1,6 +1,26 @@
 {
- "generated_utc": "2026-12-18-18",
+ "generated_utc": "2026-12-20",
  "reports": [
+  {
+   "stamp": "2026-12-20",
+   "title_zh": "二千五百發就報廢的炮管：155毫米榴彈炮的壽命為何由裝藥決定、不由發數決定",
+   "title_en": "A barrel worn out in 2,500 rounds: why 155mm howitzer life is set by charge, not by round count",
+   "url": "/R&D/reports/2026-12-20.html",
+   "cjk": 9150,
+   "bytes": 63192,
+   "sources": 11,
+   "gate_pass": true
+  },
+  {
+   "stamp": "2026-12-19",
+   "title_zh": "六百一十四次彈射一次任務失效：電磁彈射器為何贏了能量帳、輸在可靠度帳",
+   "title_en": "One mission failure every 614 launches: why the electromagnetic catapult wins the energy ledger and loses the reliability ledger",
+   "url": "/R&D/reports/2026-12-19.html",
+   "cjk": 9053,
+   "bytes": 55798,
+   "sources": 11,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-18-18",
    "title_zh": "月產四萬發對消耗十八萬發：155 毫米炮彈擴產為何卡在鋼體合格率與四十年未產的 TNT",
