@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<text x="40" y="40" font-size="22" font-weight="bold" fill="#111">三條隊列 FY2016–2025：天數與成本 / Three queues: days and cost</text>
+<text x="40" y="68" font-size="14" fill="#444">GAO-26-109256；前兩者=損失作戰日 15,400日 / $3.4bn；退役閒置不計可用率</text>
+<!-- scale: 8906 -> 560px -->
+<text x="40" y="120" font-size="16" fill="#111">廠級維修延誤 Depot delay</text>
+<rect x="40" y="132" width="408" height="34" fill="#2563eb"/>
+<text x="460" y="155" font-size="16" fill="#111">6,494日 · $1.46bn</text>
+<text x="40" y="200" font-size="16" fill="#111">現役閒置 Active idle（等入廠）</text>
+<rect x="40" y="212" width="560" height="34" fill="#dc2626"/>
+<text x="612" y="235" font-size="16" fill="#111">8,906日 · $1.98bn</text>
+<text x="40" y="280" font-size="16" fill="#111">退役閒置 Inactive idle（等抽燃料）</text>
+<rect x="40" y="292" width="207" height="34" fill="#f59e0b"/>
+<text x="259" y="315" font-size="16" fill="#111">3,287日 · $0.722bn</text>
+<text x="40" y="365" font-size="15" fill="#333">合計 18,687日 · $4.17bn（2025年幣值）｜日均：洛杉磯級 $219,700 · 維珍尼亞級 $237,080</text>
+<text x="40" y="392" font-size="14" fill="#666">準時完成率（公營船廠）約11%｜平均維修期 744日→809日</text>
+</svg>

@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-20",
+ "generated_utc": "2026-12-21",
  "reports": [
+  {
+   "stamp": "2026-12-21",
+   "title_zh": "一萬五千四百日泊在碼頭：美國攻擊潛艇的可用率，為何被三條不同的維修隊列同時食掉",
+   "title_en": "15,400 days pier-side: how three different maintenance queues consume U.S. attack-submarine availability",
+   "url": "/R&D/reports/2026-12-21.html",
+   "cjk": 9198,
+   "bytes": 62997,
+   "sources": 7,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-20",
    "title_zh": "二千五百發就報廢的炮管：155毫米榴彈炮的壽命為何由裝藥決定、不由發數決定",

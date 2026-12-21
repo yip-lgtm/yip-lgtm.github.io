@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" font-family="sans-serif">
+<rect width="900" height="460" fill="#ffffff"/>
+<text x="40" y="40" font-size="22" font-weight="bold" fill="#111">退役閒置投影 FY2026–2030 / Inactive idle projection</text>
+<text x="40" y="68" font-size="14" fill="#444">15艘艇 · 合計14,172日 · 約$3.1bn（GAO引海軍2026年1月投影，無緩解）</text>
+<!-- scale 3675 -> 260px, baseline y=360 -->
+<line x1="60" y1="360" x2="860" y2="360" stroke="#999"/>
+<g font-size="15" fill="#111" text-anchor="middle">
+<rect x="90" y="274" width="90" height="86" fill="#f59e0b"/><text x="135" y="262">1,214</text><text x="135" y="385">2026</text>
+<rect x="230" y="185" width="90" height="175" fill="#f59e0b"/><text x="275" y="173">2,479</text><text x="275" y="385">2027</text>
+<rect x="370" y="127" width="90" height="233" fill="#ea580c"/><text x="415" y="115">3,299</text><text x="415" y="385">2028</text>
+<rect x="510" y="100" width="90" height="260" fill="#dc2626"/><text x="555" y="88">3,675</text><text x="555" y="385">2029</text>
+<rect x="650" y="112" width="90" height="248" fill="#dc2626"/><text x="695" y="100">3,505</text><text x="695" y="385">2030</text>
+</g>
+<text x="40" y="425" font-size="15" fill="#333">敏感度：兩艘延壽可減1,715日（約12.1%，待批准）≈ $377m機會成本【推論】｜平均每艘約945日</text>
+</svg>
