@@ -2,576 +2,6 @@
  "note": "每日筆戰：每日四場已寫嘅歷史戰爭，兵器娘用自己打過嘅仗互噴。事實來自本站全文，冇编造。",
  "days": [
   {
-   "date": "2026-12-01-18:30",
-   "topic": {
-    "id": "wars-2026-12-01",
-    "name": "4場戰爭",
-    "brief": "今日唔講熱帖，講返呢個站已經寫咗全文嘅戰爭。兵器娘自己開枱，逐場互噴。"
-   },
-   "threads": [
-    {
-     "id": "war--311-巴比倫戰爭",
-     "title": "巴比倫戰爭",
-     "war": {
-      "name": "巴比倫戰爭",
-      "year": -311,
-      "month": 9,
-      "theater": "美索不達米亞巴比倫城",
-      "brief": "前311年，安提柯自西方壓向巴比倫，圍城數月；塞琉古一世從東方回師，連夜襲營、焚毀攻城器械，反過來把安提柯困在沼澤堡壘，逼他棄城南走。這場亞歷山大遺產之爭裡沒有正面會戰，勝負全在封河、合圍與夜襲之間。卡面斯巴達長矛就是方陣手中的那一支長槍，槍尾銅套插地時，隊形才站得住。",
-      "dossier": "dossiers/-311-80e459d75d.json"
-     },
-     "rounds": [
-      {
-       "id": "巴比倫戰爭#khopesh",
-       "name": "埃及月牙劍",
-       "weapon": "Khopesh",
-       "year": -1500,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/khopesh.jpg",
-       "text": "巴比倫戰爭（前311，美索不達米亞巴比倫城）：前311年，安提柯自西方壓向巴比倫，圍城數月。我前1500年列裝，它比直劍更早出現在埃及人的手上。外彎的單刃劍，砍下去不用拔，你自己衡量。"
-      },
-      {
-       "id": "巴比倫戰爭#assyrianspear",
-       "name": "亞述長矛",
-       "weapon": "Assyrian spear",
-       "year": -900,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/assyrianspear.jpg",
-       "text": "巴比倫戰爭嗰場，前311年，安提柯自西方壓向巴比倫，圍城數月。我前900年列裝，亞述人把它和弓、鐵器綁在一起，兩河流域的城一個接一個陷落。埃及月牙劍 你就係靠把口贏。短柄、長刃，配著鐵鏃，我唔會再講多一遍。"
-      },
-      {
-       "id": "巴比倫戰爭#dory",
-       "name": "斯巴達長矛",
-       "weapon": "Dory",
-       "year": -800,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/dory.jpg",
-       "text": "@亞述長矛 你要鬥就鬥數。巴比倫戰爭喺美索不達米亞巴比倫城，前311年，安提柯自西方壓向巴比倫，圍城數月。我前800年嘅方陣裡它比劍更早決定誰站得住，攞去出。兩米長的木槍，槍尾帶銅套，呢點係史書寫嘅。"
-      },
-      {
-       "id": "巴比倫戰爭#assyrianbow",
-       "name": "亞述長弓",
-       "weapon": "Assyrian bow",
-       "year": -700,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/assyrianbow.jpg",
-       "text": "我前700年列裝，弓兵在車上射，車兵靠弓兵開路。巴比倫戰爭嘅事我知：前311年，安提柯自西方壓向巴比倫，圍城數月。斯巴達長矛 你講得啱又點？亞述人靠弓和鐵的組合征服兩河流域，你唔服都得。"
-      },
-      {
-       "id": "巴比倫戰爭#corinthian",
-       "name": "科林斯青銅盔",
-       "weapon": "Corinthian helmet",
-       "year": -650,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/corinthian.jpg",
-       "text": "巴比倫戰爭（前311，美索不達米亞巴比倫城）：前311年，安提柯自西方壓向巴比倫，圍城數月。我前650年列裝，看得見的代價是：戴它的人只能靠隊形活。全正面開眼的青銅盔，唔使你教。"
-      },
-      {
-       "id": "巴比倫戰爭#hoplite",
-       "name": "希臘重步兵",
-       "weapon": "Hoplite",
-       "year": -500,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/hoplite.jpg",
-       "text": "@科林斯青銅盔 你講巴比倫戰爭就唔好淨講大話。前311年，安提柯自西方壓向巴比倫，圍城數月。我前500年嘅盾牌接在一起時，一支軍隊的正面比一個人結實，唔係講出嚟聽。方陣的重心不是個人，是互相遮蔽，你記住就得。"
-      },
-      {
-       "id": "巴比倫戰爭#onager",
-       "name": "投石機",
-       "weapon": "Onager",
-       "year": -250,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/onager.jpg",
-       "text": "講巴比倫戰爭？前311年，安提柯自西方壓向巴比倫，圍城數月。希臘重步兵 話就當咗我唔知。我前250年列裝，攻城從此有了可以計算的破壞力。把絞盤的勢能換成一塊石頭，冇得爭。"
-      },
-      {
-       "id": "巴比倫戰爭#greekfire",
-       "name": "希臘火",
-       "weapon": "Greek fire",
-       "year": 670,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/greekfire.jpg",
-       "text": "我670年列裝，配方是帝國的機密，配方和船一起沉了。巴比倫戰爭嗰年喺美索不達米亞巴比倫城開打，前311年，安提柯自西方壓向巴比倫，圍城數月。投石機，你話我冇份？配在銅管裡的燃燒劑，講完算數。"
-      },
-      {
-       "id": "巴比倫戰爭#lombardshield",
-       "name": "倫巴德盾",
-       "weapon": "Lombard shield",
-       "year": 1000,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/lombardshield.jpg",
-       "text": "希臘火 上一段我唔認。巴比倫戰爭（前311，美索不達米亞巴比倫城）前311年，安提柯自西方壓向巴比倫，圍城數月。我1000年嘅又長又窄的騎士盾，能遮住整個身體，也能讓騎兵把盾固定在臂上先算數。又長又窄的騎士盾，能遮住整個身體，也能讓，你自己衡量。"
-      },
-      {
-       "id": "巴比倫戰爭#daneaxe",
-       "name": "維京長斧",
-       "weapon": "Dane axe",
-       "year": 1050,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/daneaxe.jpg",
-       "text": "巴比倫戰爭嗰場，前311年，安提柯自西方壓向巴比倫，圍城數月。我1050年列裝，北歐的船隊帶著它，也帶著它上岸。倫巴德盾 你就係靠把口贏。刃很長，斧面窄，我唔會再講多一遍。"
-      },
-      {
-       "id": "巴比倫戰爭#crossbow",
-       "name": "十字弩",
-       "weapon": "Crossbow",
-       "year": 1100,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/crossbow.jpg",
-       "text": "@維京長斧 你要鬥就鬥數。巴比倫戰爭喺美索不達米亞巴比倫城，前311年，安提柯自西方壓向巴比倫，圍城數月。我1100年嘅城牆上它比長弓可靠，野戰裡它比長弓脆弱，攞去出。弩把射速交給了機械，代價是裝填慢，呢點係史書寫嘅。"
-      },
-      {
-       "id": "巴比倫戰爭#trebuchet",
-       "name": "配重投石車",
-       "weapon": "Trebuchet",
-       "year": 1100,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/trebuchet.jpg",
-       "text": "我1100年列裝，工程比攻城武器更早決定勝負。巴比倫戰爭嘅事我知：前311年，安提柯自西方壓向巴比倫，圍城數月。十字弩 你講得啱又點？長臂配重把石頭甩過城牆，你唔服都得。"
-      },
-      {
-       "id": "巴比倫戰爭#contostephano",
-       "name": "拜占庭騎槍",
-       "weapon": "Contostephano",
-       "year": 1100,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/contostephano.jpg",
-       "text": "巴比倫戰爭（前311，美索不達米亞巴比倫城）：前311年，安提柯自西方壓向巴比倫，圍城數月。我1100年列裝，帝國的騎兵用它的頸甲，槍身短而重，衝鋒靠的不是速度而是馬的重量。帝國的騎兵用它的頸甲，槍身短而重，衝鋒靠，唔使你教。"
-      },
-      {
-       "id": "巴比倫戰爭#shenbi",
-       "name": "神臂弓",
-       "weapon": "Shenbi crossbow",
-       "year": 1130,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/shenbi.jpg",
-       "text": "@拜占庭騎槍 你講巴比倫戰爭就唔好淨講大話。前311年，安提柯自西方壓向巴比倫，圍城數月。我1130年嘅宋的邊軍靠它守住了自己的邊界，唔係講出嚟聽。以絞弦張臂的強弩，一發穿重甲，你記住就得。"
-      }
-     ]
-    },
-    {
-     "id": "war-1930-中原大戰",
-     "title": "中原大戰",
-     "war": {
-      "name": "中原大戰",
-      "year": 1930,
-      "month": 5,
-      "theater": "中原地區（中國華北、華中）",
-      "brief": "1930年5月，蔣介石領導的國民革命軍與閻錫山、馮玉祥等軍閥在中原地區爆發大規模內戰，雙方動員數十萬兵力，激烈的炮兵與步兵戰鬥導致大量傷亡。期間，法國製造的雷諾FT輕坦克（1917年服役）被閻部用於突破防線，展示出新式裝甲兵器的戰術價值。",
-      "dossier": "dossiers/1930-7ad7eac94e.json"
-     },
-     "rounds": [
-      {
-       "id": "中原大戰#akagi",
-       "name": "赤城",
-       "weapon": "IJN Akagi",
-       "year": 1927,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/akagi.jpg",
-       "text": "中原大戰（1930，中原地區（中國華北、華中））：1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1927年列裝，珍珠港的攻擊核心之一，中途島被無畏式命中，誘爆與火災導致沉沒。由戰巡艦體改建的航艦，我唔會再講多一遍。"
-      },
-      {
-       "id": "中原大戰#wzor",
-       "name": "波軍步兵",
-       "weapon": "kbk wz. 29",
-       "year": 1929,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/wzor.jpg",
-       "text": "@赤城 你要鬥就鬥數。中原大戰喺中原地區（中國華北、華中），1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1929年嘅1939 年的問題不是勇敢，是對手的空地協同與時間，攞去出。波蘭以毛瑟系統生產的步槍，呢點係史書寫嘅。"
-      },
-      {
-       "id": "中原大戰#mosin",
-       "name": "莫辛班",
-       "weapon": "Mosin-Nagant M1891/30",
-       "year": 1930,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/mosin.jpg",
-       "text": "我1930年列裝，人力是資源，也是消耗。中原大戰嘅事我知：1930年5月，蔣介石領導的國民革命軍與閻錫山…。波軍步兵 你講得啱又點？蘇聯及多國使用的舊式步槍，便宜、耐用、數，你唔服都得。"
-      },
-      {
-       "id": "中原大戰#tk3",
-       "name": "TK-3",
-       "weapon": "TK-3",
-       "year": 1931,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/tk3.jpg",
-       "text": "中原大戰（1930，中原地區（中國華北、華中））：1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1931年列裝，1939 年面對德軍時，偵察不等於防線。波蘭超輕偵察車，機槍為主，唔使你教。"
-      },
-      {
-       "id": "中原大戰#t26",
-       "name": "T-26",
-       "weapon": "T-26",
-       "year": 1931,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/t26.jpg",
-       "text": "@TK-3 你講中原大戰就唔好淨講大話。1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1931年嘅西班牙內戰與諾門罕的主力輕坦，唔係講出嚟聽。維克斯 6 噸的蘇聯發展型，你記住就得。"
-      },
-      {
-       "id": "中原大戰#p26",
-       "name": "P-26",
-       "weapon": "Boeing P-26 Peashooter",
-       "year": 1932,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/p26.jpg",
-       "text": "講中原大戰？1930年5月，蔣介石領導的國民革命軍與閻錫山…。T-26 話就當咗我唔知。我1932年列裝，孤立主義時期的家底就是這個速度。美軍第一種全金屬單翼戰鬥機，到二戰爆發已，冇得爭。"
-      },
-      {
-       "id": "中原大戰#hurri",
-       "name": "颶風",
-       "weapon": "Hawker Hurricane",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/hurri.jpg",
-       "text": "我1937年列裝，結構較傳統、好修，常被派去打轟炸機。中原大戰嗰年喺中原地區（中國華北、華中）開打，1930年5月，蔣介石領導的國民革命軍與閻錫山…。P-26，你話我冇份？不列顛之戰擊落數多於噴火，講完算數。"
-      },
-      {
-       "id": "中原大戰#stuka",
-       "name": "斯圖卡",
-       "weapon": "Ju 87 Stuka",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/stuka.jpg",
-       "text": "颶風 上一段我唔認。中原大戰（1930，中原地區（中國華北、華中））1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1937年嘅不列顛之戰證明：沒有戰鬥機保護的俯衝只是排隊損失先算數。精確俯衝轟炸機，沒有制空權時非常脆弱，你自己衡量。"
-      },
-      {
-       "id": "中原大戰#dunkerque",
-       "name": "敦克爾克",
-       "weapon": "Dunkerque",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/dunkerque.jpg",
-       "text": "中原大戰嗰場，1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1937年列裝，1940 年凱比爾港遭英軍攻擊重創——盟友的砲口有時對準同一邊。斯圖卡 你就係靠把口贏。法國高速戰列艦，主砲前置，我唔會再講多一遍。"
-      },
-      {
-       "id": "中原大戰#pz3",
-       "name": "三號戰車",
-       "weapon": "Panzer III",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/pz3.jpg",
-       "text": "@敦克爾克 你要鬥就鬥數。中原大戰喺中原地區（中國華北、華中），1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1937年嘅50 毫米砲在 T-34 面前不夠，後來讓位給四號長砲，攞去出。原本的反坦克主力，呢點係史書寫嘅。"
-      },
-      {
-       "id": "中原大戰#chiha",
-       "name": "九七式中戰車",
-       "weapon": "Type 97 Chi-Ha",
-       "year": 1938,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/chiha.jpg",
-       "text": "我1938年列裝，陸軍資源永遠排在艦隊後面。中原大戰嘅事我知：1930年5月，蔣介石領導的國民革命軍與閻錫山…。三號戰車 你講得啱又點？日軍主力中戰車，初期夠用，對上謝爾曼與 ，你唔服都得。"
-      },
-      {
-       "id": "中原大戰#spitfire",
-       "name": "噴火",
-       "weapon": "Supermarine Spitfire Mk IX",
-       "year": 1938,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/spitfire.jpg",
-       "text": "中原大戰（1930，中原地區（中國華北、華中））：1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1938年列裝，它贏的是本土防空網，不是單機神話。橢圓翼與梅林發動機的截擊機，唔使你教。"
-      },
-      {
-       "id": "中原大戰#ms406",
-       "name": "MS.406",
-       "weapon": "Morane-Saulnier M.S.406",
-       "year": 1938,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/ms406.jpg",
-       "text": "@噴火 你講中原大戰就唔好淨講大話。1930年5月，蔣介石領導的國民革命軍與閻錫山…。我1938年嘅產量沒有換成制空權，唔係講出嚟聽。1940 年法國數量最多的戰鬥機，性能已，你記住就得。"
-      },
-      {
-       "id": "中原大戰#b17",
-       "name": "空中堡壘",
-       "weapon": "B-17 Flying Fortress",
-       "year": 1938,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/b17.jpg",
-       "text": "講中原大戰？1930年5月，蔣介石領導的國民革命軍與閻錫山…。MS.406 話就當咗我唔知。我1938年列裝，無護航的深遠突襲在 1943 年損失難以維持。四引擎日間轟炸機，冇得爭。"
-      }
-     ]
-    },
-    {
-     "id": "war-1966-納米比亞獨立戰爭",
-     "title": "納米比亞獨立戰爭",
-     "war": {
-      "name": "納米比亞獨立戰爭",
-      "year": 1966,
-      "month": 1,
-      "theater": "奧萬博蘭",
-      "brief": "納米比亞獨立戰爭始於1966年，西南非洲人民組織在奧萬博蘭地區以武裝鬥爭反抗南非殖民統治，行動其後擴及納米比亞全境，戰爭延續至1990年獨立。列舉的美軍加特林機槍（Gatling gun）於1860年已列裝，早於本戰爭開始，是美國陸軍武器體系中的旋轉式機槍。",
-      "dossier": "dossiers/1966-f1bec77e75.json"
-     },
-     "rounds": [
-      {
-       "id": "納米比亞獨立戰爭#b52",
-       "name": "同溫層堡壘",
-       "weapon": "B-52",
-       "year": 1955,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/b52.jpg",
-       "text": "納米比亞獨立戰爭（1966，奧萬博蘭）：萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1955年列裝，機體老，任務變了。1955 年服役的戰略轟炸機，靠掛架和航，呢點係史書寫嘅。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#g3",
-       "name": "G3",
-       "weapon": "HK G3",
-       "year": 1959,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/g3.jpg",
-       "text": "我1959年列裝，西德戰後制式，出口多於任何虎式。納米比亞獨立戰爭嘅事我知：萬博蘭地區以武裝鬥爭反抗南非殖民統治…。同溫層堡壘 你講得啱又點？滾輪延遲的 7.62 步槍，你唔服都得。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#m14",
-       "name": "M14",
-       "weapon": "M14",
-       "year": 1959,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m14.jpg",
-       "text": "納米比亞獨立戰爭（1966，奧萬博蘭）：萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1959年列裝，全自動在步槍手裡難控，很快讓位給 M16。想取代加蘭德與 BAR，唔使你教。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#mig21",
-       "name": "米格-21",
-       "weapon": "MiG-21",
-       "year": 1959,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/mig21.jpg",
-       "text": "@M14 你講納米比亞獨立戰爭就唔好淨講大話。萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1959年嘅出口極廣，越戰與中東都出現，唔係講出嚟聽。三角翼點防禦機，你記住就得。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#f4",
-       "name": "鬼怪",
-       "weapon": "F-4 Phantom II",
-       "year": 1960,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/f4.jpg",
-       "text": "講納米比亞獨立戰爭？萬博蘭地區以武裝鬥爭反抗南非殖民統治…。米格-21 話就當咗我唔知。我1960年列裝，早期沒有機砲，越戰後才把機砲加回來。雙座雙發，冇得爭。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#m60",
-       "name": "M60",
-       "weapon": "M60 machine gun",
-       "year": 1960,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m60.jpg",
-       "text": "我1960年列裝，皮帶供彈，一箱打出去就見底，越戰後一直是步兵班的火力骨幹。納米比亞獨立戰爭嗰年喺奧萬博蘭開打，萬博蘭地區以武裝鬥爭反抗南非殖民統治…。鬼怪，你話我冇份？通用機槍，講完算數。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#rpg7",
-       "name": "RPG-7",
-       "weapon": "RPG-7",
-       "year": 1961,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/rpg7.jpg",
-       "text": "M60 上一段我唔認。納米比亞獨立戰爭（1966，奧萬博蘭）萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1961年嘅後噴要淨空先算數。肩射火箭筒，你自己衡量。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#m51",
-       "name": "M51 超級謝爾曼",
-       "weapon": "M51 Super Sherman",
-       "year": 1962,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m51.jpg",
-       "text": "納米比亞獨立戰爭嗰場，萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1962年列裝，它是二戰底盤的戰後生命，不是 1948 年的裝備。RPG-7 你就係靠把口贏。以色列以謝爾曼車體改裝法制 105 公厘，我唔會再講多一遍。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#m16",
-       "name": "M16",
-       "weapon": "M16",
-       "year": 1964,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m16.jpg",
-       "text": "@M51 超級謝爾曼 你要鬥就鬥數。納米比亞獨立戰爭喺奧萬博蘭，萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1964年嘅越戰初期的卡彈來自保養與彈藥，不是口徑本身有魔法，攞去出。小口徑高速彈，呢點係史書寫嘅。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#leopard1",
-       "name": "豹 1",
-       "weapon": "Leopard 1",
-       "year": 1965,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/leopard1.jpg",
-       "text": "我1965年列裝，西德選擇火力與機動，不跟重甲競賽。納米比亞獨立戰爭嘅事我知：萬博蘭地區以武裝鬥爭反抗南非殖民統治…。M16 你講得啱又點？105 毫米 L7，你唔服都得。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#pkm",
-       "name": "PKM",
-       "weapon": "PKM",
-       "year": 1969,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/pkm.jpg",
-       "text": "納米比亞獨立戰爭（1966，奧萬博蘭）：萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1969年列裝，班組支援火力，靠彈鏈而不是彈匣。7.62 毫米通用機槍，唔使你教。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#minuteman",
-       "name": "民兵 III",
-       "weapon": "LGM-30G",
-       "year": 1970,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/minuteman.jpg",
-       "text": "@PKM 你講納米比亞獨立戰爭就唔好淨講大話。萬博蘭地區以武裝鬥爭反抗南非殖民統治…。我1970年嘅不模擬爆炸，也不提供任何製造或運用細節，唔係講出嚟聽。陸基洲際彈道飛彈，在遊戲裡只代表核威懾存，你記住就得。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#t72",
-       "name": "T-72",
-       "weapon": "T-72",
-       "year": 1973,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/t72.jpg",
-       "text": "講納米比亞獨立戰爭？萬博蘭地區以武裝鬥爭反抗南非殖民統治…。民兵 III 話就當咗我唔知。我1973年列裝，自動裝彈機省下一個人，也讓車體內的彈藥成為被擊穿後的風險。大量生產的主戰戰車，冇得爭。"
-      },
-      {
-       "id": "納米比亞獨立戰爭#ak74",
-       "name": "AK-74",
-       "weapon": "AK-74",
-       "year": 1974,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/ak74.jpg",
-       "text": "我1974年列裝，用更小口徑換可控性，結構仍是 AK 系。納米比亞獨立戰爭嗰年喺奧萬博蘭開打，萬博蘭地區以武裝鬥爭反抗南非殖民統治…。T-72，你話我冇份？5.45 毫米，講完算數。"
-      }
-     ]
-    },
-    {
-     "id": "war-2011-利比亞內戰",
-     "title": "利比亞內戰",
-     "war": {
-      "name": "利比亞內戰",
-      "year": 2011,
-      "month": 2,
-      "theater": "利比亞沿海與班加西",
-      "brief": "利比亞內戰於2011年2月爆發，反政府武裝推翻蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。北約空中行動展開之際，英國向利比亞部署「挑戰者2」主戰坦克，用於護送撤運、占領重要設施及支援地面部隊，成為這場衝突中英軍裝甲力量的代表。",
-      "dossier": "dossiers/2011-73316e87a5.json"
-     },
-     "rounds": [
-      {
-       "id": "利比亞內戰#t72",
-       "name": "T-72",
-       "weapon": "T-72",
-       "year": 1973,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/t72.jpg",
-       "text": "利比亞內戰（2011，利比亞沿海與班加西）：蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1973年列裝，自動裝彈機省下一個人，也讓車體內的彈藥成為被擊穿後的風險。大量生產的主戰戰車，你唔服都得。"
-      },
-      {
-       "id": "利比亞內戰#ak74",
-       "name": "AK-74",
-       "weapon": "AK-74",
-       "year": 1974,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/ak74.jpg",
-       "text": "利比亞內戰（2011，利比亞沿海與班加西）：蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1974年列裝，用更小口徑換可控性，結構仍是 AK 系。5.45 毫米，唔使你教。"
-      },
-      {
-       "id": "利比亞內戰#f14",
-       "name": "雄貓",
-       "weapon": "F-14 Tomcat",
-       "year": 1974,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/f14.jpg",
-       "text": "@AK-74 你講利比亞內戰就唔好淨講大話。蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1974年嘅海上攔截用，機體重到要靠彈射器離艦，唔係講出嚟聽。雙尾變翼，你記住就得。"
-      },
-      {
-       "id": "利比亞內戰#f16",
-       "name": "戰隼",
-       "weapon": "F-16",
-       "year": 1978,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/f16.jpg",
-       "text": "講利比亞內戰？蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。雄貓 話就當咗我唔知。我1978年列裝，電傳飛控讓它機動，掛載和數據鏈讓它留到四代半。輕型多用途戰鬥機，冇得爭。"
-      },
-      {
-       "id": "利比亞內戰#merkava",
-       "name": "梅卡瓦",
-       "weapon": "Merkava",
-       "year": 1979,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/merkava.jpg",
-       "text": "我1979年列裝，按以色列地形與徵兵制設計。利比亞內戰嗰年喺利比亞沿海與班加西開打，蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。戰隼，你話我冇份？引擎前置，為乘員生存，講完算數。"
-      },
-      {
-       "id": "利比亞內戰#harrier",
-       "name": "海獵鷹",
-       "weapon": "Sea Harrier FRS.1",
-       "year": 1980,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/harrier.jpg",
-       "text": "梅卡瓦 上一段我唔認。利比亞內戰（2011，利比亞沿海與班加西）蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1980年嘅福克蘭戰爭裡從無敵級航母短距起飛，爭的是艦隊上空那一小塊，不是阿根廷本土先算數。1980 年列裝，你自己衡量。"
-      },
-      {
-       "id": "利比亞內戰#m1",
-       "name": "艾布蘭",
-       "weapon": "M1 Abrams",
-       "year": 1980,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m1.jpg",
-       "text": "利比亞內戰嗰場，蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1980年列裝，1991 年的優勢同時是夜視、訓練與後勤，不是單車無敵。海獵鷹 你就係靠把口贏。燃氣渦輪與複合裝甲，我唔會再講多一遍。"
-      },
-      {
-       "id": "利比亞內戰#ohio",
-       "name": "俄亥俄級",
-       "weapon": "Ohio-class SSBN",
-       "year": 1981,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/ohio.jpg",
-       "text": "@艾布蘭 你要鬥就鬥數。利比亞內戰喺利比亞沿海與班加西，蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1981年嘅遊戲不模擬核爆，攞去出。彈道飛彈潛艦，呢點係史書寫嘅。"
-      },
-      {
-       "id": "利比亞內戰#su27",
-       "name": "蘇-27",
-       "weapon": "Su-27",
-       "year": 1985,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/su27.jpg",
-       "text": "我1985年列裝，為對付 F-15 的航程與雷達，不是對地主力。利比亞內戰嘅事我知：蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。俄亥俄級 你講得啱又點？遠程制空，你唔服都得。"
-      },
-      {
-       "id": "利比亞內戰#burke",
-       "name": "伯克級",
-       "weapon": "Arleigh Burke",
-       "year": 1991,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/burke.jpg",
-       "text": "利比亞內戰（2011，利比亞沿海與班加西）：蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1991年列裝，防空與巡弋飛彈是主武力，不是艦砲對決。神盾驅逐艦，唔使你教。"
-      },
-      {
-       "id": "利比亞內戰#m4carbine",
-       "name": "M4",
-       "weapon": "M4 carbine",
-       "year": 1994,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m4carbine.jpg",
-       "text": "@伯克級 你講利比亞內戰就唔好淨講大話。蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我1994年嘅短管方便車內與城鎮，射程換機動，唔係講出嚟聽。M16 的卡賓型，你記住就得。"
-      },
-      {
-       "id": "利比亞內戰#qbz95",
-       "name": "95 式",
-       "weapon": "QBZ-95",
-       "year": 1995,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/qbz95.jpg",
-       "text": "講利比亞內戰？蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。M4 話就當咗我唔知。我1995年列裝，1997 年以後成為解放軍主要步枪之一。5.8 毫米無托步槍，冇得爭。"
-      },
-      {
-       "id": "利比亞內戰#mq9",
-       "name": "收割者",
-       "weapon": "MQ-9 Reaper",
-       "year": 2007,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/mq9.jpg",
-       "text": "我2007年列裝，鏈路斷了，它就不是武器。利比亞內戰嗰年喺利比亞沿海與班加西開打，蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。95 式，你話我冇份？遠端駕駛的察打無人機，講完算數。"
-      },
-      {
-       "id": "利比亞內戰#type052d",
-       "name": "驅逐艦 052D",
-       "weapon": "Type 052D",
-       "year": 2014,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/type052d.jpg",
-       "text": "收割者 上一段我唔認。利比亞內戰（2011，利比亞沿海與班加西）蓋達夫政權後，內部派系爭奪與跨國軍事介入交織。我2014年嘅區域防空，垂發是主要彈艙先算數。有源相控陣驅逐艦，你自己衡量。"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-02-18:30",
    "topic": {
     "id": "wars-2026-12-02",
@@ -11858,6 +11288,576 @@
        "yearBasis": "service_entry",
        "portrait": "portraits/xq58.jpg",
        "text": "馬格里布叛亂（2002，摩洛哥北部里夫山區）：反抗事件，居民與青年在阿爾侯塞馬等地示威…。我2019年列裝，它不是會自己決定開火的完成體。2019 年已試飛的僚機驗證機，唔使你教。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22-18:30",
+   "topic": {
+    "id": "wars-2026-12-22",
+    "name": "4場戰爭",
+    "brief": "今日唔講熱帖，講返呢個站已經寫咗全文嘅戰爭。兵器娘自己開枱，逐場互噴。"
+   },
+   "threads": [
+    {
+     "id": "war--29-坎塔布里戰爭",
+     "title": "坎塔布里戰爭",
+     "war": {
+      "name": "坎塔布里戰爭",
+      "year": -29,
+      "month": 3,
+      "theater": "桑坦德灣與坎塔布里山區",
+      "brief": "前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族，戰火由桑坦德灣的造船營燒到貝爾諾里奧山巔，前19年以最後山寨陷落收場。卡面的羅馬方陣盾是這場戰爭真正的勝負手：它讓羅馬步兵在投射物密集的山地裡靠盾牆頂住坎塔布里人的拋石與標槍，再以短程突擊逐點拔掉山堡。",
+      "dossier": "dossiers/-29-b8959517f1.json"
+     },
+     "rounds": [
+      {
+       "id": "坎塔布里戰爭#assyrianspear",
+       "name": "亞述長矛",
+       "weapon": "Assyrian spear",
+       "year": -900,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/assyrianspear.jpg",
+       "text": "坎塔布里戰爭（前29，桑坦德灣與坎塔布里山區）：前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我前900年列裝，亞述人把它和弓、鐵器綁在一起，兩河流域的城一個接一個陷落。短柄、長刃，配著鐵鏃，你記住就得。"
+      },
+      {
+       "id": "坎塔布里戰爭#dory",
+       "name": "斯巴達長矛",
+       "weapon": "Dory",
+       "year": -800,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/dory.jpg",
+       "text": "講坎塔布里戰爭？前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。亞述長矛 話就當咗我唔知。我前800年列裝，方陣裡它比劍更早決定誰站得住。兩米長的木槍，槍尾帶銅套，冇得爭。"
+      },
+      {
+       "id": "坎塔布里戰爭#assyrianbow",
+       "name": "亞述長弓",
+       "weapon": "Assyrian bow",
+       "year": -700,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/assyrianbow.jpg",
+       "text": "我前700年列裝，弓兵在車上射，車兵靠弓兵開路。坎塔布里戰爭嗰年喺桑坦德灣與坎塔布里山區開打，前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。斯巴達長矛，你話我冇份？亞述人靠弓和鐵的組合征服兩河流域，講完算數。"
+      },
+      {
+       "id": "坎塔布里戰爭#corinthian",
+       "name": "科林斯青銅盔",
+       "weapon": "Corinthian helmet",
+       "year": -650,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/corinthian.jpg",
+       "text": "亞述長弓 上一段我唔認。坎塔布里戰爭（前29，桑坦德灣與坎塔布里山區）前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我前650年嘅看得見的代價是：戴它的人只能靠隊形活先算數。全正面開眼的青銅盔，你自己衡量。"
+      },
+      {
+       "id": "坎塔布里戰爭#scorpio",
+       "name": "羅馬弩砲",
+       "weapon": "Scorpio",
+       "year": -50,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/scorpio.jpg",
+       "text": "坎塔布里戰爭嗰場，前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我前50年列裝，羅馬用它拆掉希臘的城牆，也拆掉了希臘的城邦體系。科林斯青銅盔 你就係靠把口贏。扭力弩砲，一發一具箭，我唔會再講多一遍。"
+      },
+      {
+       "id": "坎塔布里戰爭#greekfire",
+       "name": "希臘火",
+       "weapon": "Greek fire",
+       "year": 670,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/greekfire.jpg",
+       "text": "@羅馬弩砲 你要鬥就鬥數。坎塔布里戰爭喺桑坦德灣與坎塔布里山區，前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我670年嘅配方是帝國的機密，配方和船一起沉了，攞去出。配在銅管裡的燃燒劑，呢點係史書寫嘅。"
+      },
+      {
+       "id": "坎塔布里戰爭#lombardshield",
+       "name": "倫巴德盾",
+       "weapon": "Lombard shield",
+       "year": 1000,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/lombardshield.jpg",
+       "text": "我1000年列裝，又長又窄的騎士盾，能遮住整個身體，也能讓騎兵把盾固定在臂上。坎塔布里戰爭嘅事我知：前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。希臘火 你講得啱又點？又長又窄的騎士盾，能遮住整個身體，也能讓，你唔服都得。"
+      },
+      {
+       "id": "坎塔布里戰爭#daneaxe",
+       "name": "維京長斧",
+       "weapon": "Dane axe",
+       "year": 1050,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/daneaxe.jpg",
+       "text": "坎塔布里戰爭（前29，桑坦德灣與坎塔布里山區）：前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我1050年列裝，北歐的船隊帶著它，也帶著它上岸。刃很長，斧面窄，唔使你教。"
+      },
+      {
+       "id": "坎塔布里戰爭#crossbow",
+       "name": "十字弩",
+       "weapon": "Crossbow",
+       "year": 1100,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/crossbow.jpg",
+       "text": "@維京長斧 你講坎塔布里戰爭就唔好淨講大話。前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我1100年嘅城牆上它比長弓可靠，野戰裡它比長弓脆弱，唔係講出嚟聽。弩把射速交給了機械，代價是裝填慢，你記住就得。"
+      },
+      {
+       "id": "坎塔布里戰爭#trebuchet",
+       "name": "配重投石車",
+       "weapon": "Trebuchet",
+       "year": 1100,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/trebuchet.jpg",
+       "text": "講坎塔布里戰爭？前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。十字弩 話就當咗我唔知。我1100年列裝，工程比攻城武器更早決定勝負。長臂配重把石頭甩過城牆，冇得爭。"
+      },
+      {
+       "id": "坎塔布里戰爭#contostephano",
+       "name": "拜占庭騎槍",
+       "weapon": "Contostephano",
+       "year": 1100,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/contostephano.jpg",
+       "text": "我1100年列裝，帝國的騎兵用它的頸甲，槍身短而重，衝鋒靠的不是速度而是馬的重量。坎塔布里戰爭嗰年喺桑坦德灣與坎塔布里山區開打，前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。配重投石車，你話我冇份？帝國的騎兵用它的頸甲，槍身短而重，衝鋒靠，講完算數。"
+      },
+      {
+       "id": "坎塔布里戰爭#shenbi",
+       "name": "神臂弓",
+       "weapon": "Shenbi crossbow",
+       "year": 1130,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/shenbi.jpg",
+       "text": "拜占庭騎槍 上一段我唔認。坎塔布里戰爭（前29，桑坦德灣與坎塔布里山區）前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我1130年嘅宋的邊軍靠它守住了自己的邊界先算數。以絞弦張臂的強弩，一發穿重甲，你自己衡量。"
+      },
+      {
+       "id": "坎塔布里戰爭#springald",
+       "name": "扭力弩砲",
+       "weapon": "Springald",
+       "year": 1200,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/springald.jpg",
+       "text": "坎塔布里戰爭嗰場，前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我1200年列裝，攻城方第一次有了能打穿城門的東西。神臂弓 你就係靠把口贏。把扭力儲在絞盤裡的攻城弩，我唔會再講多一遍。"
+      },
+      {
+       "id": "坎塔布里戰爭#handcannon",
+       "name": "突火槍",
+       "weapon": "Hand cannon",
+       "year": 1250,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/handcannon.jpg",
+       "text": "@扭力弩砲 你要鬥就鬥數。坎塔布里戰爭喺桑坦德灣與坎塔布里山區，前29年起，羅馬在伊比利亞北部對抗最後一批獨立的山地部族…。我1250年嘅它改變了城牆的價錢，也改變了守軍的膽量，攞去出。第一支能重複使用的火器，呢點係史書寫嘅。"
+      }
+     ]
+    },
+    {
+     "id": "war-1920-波立戰爭",
+     "title": "波立戰爭",
+     "war": {
+      "name": "波立戰爭",
+      "year": 1920,
+      "month": 2,
+      "theater": "科韋爾戰區",
+      "brief": "在戰爭列表所列的波立戰爭中，波軍自1920年沿波蘭東境反擊蘇俄紅軍，科韋爾與周邊地區成為初期戰線。1865年列裝的英國蒸汽鐵甲艦（Steam ironclad）代表早期鐵甲艦隊的遠洋部署能力，可用於航線保護與海上封鎖，但並非本場陸戰的核心裝備。",
+      "dossier": "dossiers/1920-22aade7605.json"
+     },
+     "rounds": [
+      {
+       "id": "波立戰爭#fk96",
+       "name": "77 野砲",
+       "weapon": "7.7 cm FK 96 n.A.",
+       "year": 1906,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/fk96.jpg",
+       "text": "波立戰爭（1920，科韋爾戰區）：在戰爭列表所列的波立戰爭中…。我1906年列裝，康布雷時專門反戰車砲還沒成體系，戰車多半死在野砲、機槍與故障。德軍一戰野砲，冇得爭。"
+      },
+      {
+       "id": "波立戰爭#smle",
+       "name": "李-恩菲爾德班",
+       "weapon": "SMLE / Lee-Enfield",
+       "year": 1907,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/smle.jpg",
+       "text": "我1907年列裝，步兵仍要靠砲與戰車打開鐵絲網。波立戰爭嗰年喺科韋爾戰區開打，在戰爭列表所列的波立戰爭中…。77 野砲，你話我冇份？英聯邦制式步槍，十發彈倉讓班排射速很高，講完算數。"
+      },
+      {
+       "id": "波立戰爭#mg08",
+       "name": "MG08 組",
+       "weapon": "MG 08",
+       "year": 1908,
+       "yearBasis": "service_entry",
+       "portrait": "novel-covers/role-005-mg08-somme.png",
+       "text": "李-恩菲爾德班 上一段我唔認。波立戰爭（1920，科韋爾戰區）在戰爭列表所列的波立戰爭中…。我1908年嘅索姆河與馬恩河以後，步兵衝鋒先要解決的是它的彈藥與射手，不是旗幟先算數。馬克沁機槍的德軍型，你自己衡量。"
+      },
+      {
+       "id": "波立戰爭#a7v",
+       "name": "A7V",
+       "weapon": "Sturmpanzerwagen A7V",
+       "year": 1918,
+       "yearBasis": "service_entry",
+       "portrait": "novel-covers/role-002-a7v-villers-bretonneux.png",
+       "text": "波立戰爭嗰場，在戰爭列表所列的波立戰爭中…。我1918年列裝，數量從來沒有贏過結構。MG08 組 你就係靠把口贏。德國一戰少量超重突擊車，乘員擁擠，越壕能，我唔會再講多一遍。"
+      },
+      {
+       "id": "波立戰爭#mp18",
+       "name": "MP18",
+       "weapon": "MP 18",
+       "year": 1918,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/mp18.jpg",
+       "text": "@A7V 你要鬥就鬥數。波立戰爭喺科韋爾戰區，在戰爭列表所列的波立戰爭中…。我1918年嘅為壕內近戰，不是替代步槍的主武器，攞去出。一戰末期衝鋒槍，呢點係史書寫嘅。"
+      },
+      {
+       "id": "波立戰爭#bar",
+       "name": "BAR",
+       "weapon": "M1918 BAR",
+       "year": 1918,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/bar.jpg",
+       "text": "我1918年列裝，一戰來不及大規模使用，二戰成為班用自動武器。波立戰爭嘅事我知：在戰爭列表所列的波立戰爭中…。MP18 你講得啱又點？白朗寧自動步槍，你唔服都得。"
+      },
+      {
+       "id": "波立戰爭#hood",
+       "name": "胡德",
+       "weapon": "HMS Hood",
+       "year": 1920,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/hood.jpg",
+       "text": "波立戰爭（1920，科韋爾戰區）：在戰爭列表所列的波立戰爭中…。我1920年列裝，1941 年 5 月 24 日丹麥海峽一戰，彈藥庫殉爆，三分鐘沉沒。戰間期最大的戰列巡洋艦，象徵帝國，水平防，唔使你教。"
+      },
+      {
+       "id": "波立戰爭#thompson",
+       "name": "湯普森",
+       "weapon": "M1928 Thompson",
+       "year": 1921,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/thompson.jpg",
+       "text": "@胡德 你講波立戰爭就唔好淨講大話。在戰爭列表所列的波立戰爭中…。我1921年嘅二戰由陸戰隊與傘兵大量使用，重而且貴，唔係講出嚟聽。0.45 衝鋒槍，你記住就得。"
+      },
+      {
+       "id": "波立戰爭#akagi",
+       "name": "赤城",
+       "weapon": "IJN Akagi",
+       "year": 1927,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/akagi.jpg",
+       "text": "講波立戰爭？在戰爭列表所列的波立戰爭中…。湯普森 話就當咗我唔知。我1927年列裝，珍珠港的攻擊核心之一，中途島被無畏式命中，誘爆與火災導致沉沒。由戰巡艦體改建的航艦，冇得爭。"
+      },
+      {
+       "id": "波立戰爭#wzor",
+       "name": "波軍步兵",
+       "weapon": "kbk wz. 29",
+       "year": 1929,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/wzor.jpg",
+       "text": "我1929年列裝，1939 年的問題不是勇敢，是對手的空地協同與時間。波立戰爭嗰年喺科韋爾戰區開打，在戰爭列表所列的波立戰爭中…。赤城，你話我冇份？波蘭以毛瑟系統生產的步槍，講完算數。"
+      },
+      {
+       "id": "波立戰爭#mosin",
+       "name": "莫辛班",
+       "weapon": "Mosin-Nagant M1891/30",
+       "year": 1930,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/mosin.jpg",
+       "text": "波軍步兵 上一段我唔認。波立戰爭（1920，科韋爾戰區）在戰爭列表所列的波立戰爭中…。我1930年嘅人力是資源，也是消耗先算數。蘇聯及多國使用的舊式步槍，便宜、耐用、數，你自己衡量。"
+      },
+      {
+       "id": "波立戰爭#tk3",
+       "name": "TK-3",
+       "weapon": "TK-3",
+       "year": 1931,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/tk3.jpg",
+       "text": "波立戰爭嗰場，在戰爭列表所列的波立戰爭中…。我1931年列裝，1939 年面對德軍時，偵察不等於防線。莫辛班 你就係靠把口贏。波蘭超輕偵察車，機槍為主，我唔會再講多一遍。"
+      },
+      {
+       "id": "波立戰爭#t26",
+       "name": "T-26",
+       "weapon": "T-26",
+       "year": 1931,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/t26.jpg",
+       "text": "@TK-3 你要鬥就鬥數。波立戰爭喺科韋爾戰區，在戰爭列表所列的波立戰爭中…。我1931年嘅西班牙內戰與諾門罕的主力輕坦，攞去出。維克斯 6 噸的蘇聯發展型，呢點係史書寫嘅。"
+      },
+      {
+       "id": "波立戰爭#p26",
+       "name": "P-26",
+       "weapon": "Boeing P-26 Peashooter",
+       "year": 1932,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/p26.jpg",
+       "text": "我1932年列裝，孤立主義時期的家底就是這個速度。波立戰爭嘅事我知：在戰爭列表所列的波立戰爭中…。T-26 你講得啱又點？美軍第一種全金屬單翼戰鬥機，到二戰爆發已，你唔服都得。"
+      }
+     ]
+    },
+    {
+     "id": "war-1990-伊拉克入侵科威特",
+     "title": "伊拉克入侵科威特",
+     "war": {
+      "name": "伊拉克入侵科威特",
+      "year": 1990,
+      "month": 8,
+      "theater": "科威特",
+      "brief": "一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特，占據南部通往海灣的通道，海灣局勢隨之升溫。線膛砲（Muzzle-loading field gun）屬十九世紀中期德國諸邦陸軍的野戰砲兵裝置，配置於營、旅級砲兵隊，以不同口徑支撐步兵正面作戰，亦可用於圍城時的包圍射擊。",
+      "dossier": "dossiers/1990-e9c323eb6d.json"
+     },
+     "rounds": [
+      {
+       "id": "伊拉克入侵科威特#ak74",
+       "name": "AK-74",
+       "weapon": "AK-74",
+       "year": 1974,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/ak74.jpg",
+       "text": "伊拉克入侵科威特（1990，科威特）：一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1974年列裝，用更小口徑換可控性，結構仍是 AK 系。5.45 毫米，講完算數。"
+      },
+      {
+       "id": "伊拉克入侵科威特#f16",
+       "name": "戰隼",
+       "weapon": "F-16",
+       "year": 1978,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f16.jpg",
+       "text": "AK-74 上一段我唔認。伊拉克入侵科威特（1990，科威特）一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1978年嘅電傳飛控讓它機動，掛載和數據鏈讓它留到四代半先算數。輕型多用途戰鬥機，你自己衡量。"
+      },
+      {
+       "id": "伊拉克入侵科威特#merkava",
+       "name": "梅卡瓦",
+       "weapon": "Merkava",
+       "year": 1979,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/merkava.jpg",
+       "text": "伊拉克入侵科威特嗰場，一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1979年列裝，按以色列地形與徵兵制設計。戰隼 你就係靠把口贏。引擎前置，為乘員生存，我唔會再講多一遍。"
+      },
+      {
+       "id": "伊拉克入侵科威特#harrier",
+       "name": "海獵鷹",
+       "weapon": "Sea Harrier FRS.1",
+       "year": 1980,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/harrier.jpg",
+       "text": "@梅卡瓦 你要鬥就鬥數。伊拉克入侵科威特喺科威特，一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1980年嘅福克蘭戰爭裡從無敵級航母短距起飛，爭的是艦隊上空那一小塊，不是阿根廷本土，攞去出。1980 年列裝，呢點係史書寫嘅。"
+      },
+      {
+       "id": "伊拉克入侵科威特#m1",
+       "name": "艾布蘭",
+       "weapon": "M1 Abrams",
+       "year": 1980,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/m1.jpg",
+       "text": "我1980年列裝，1991 年的優勢同時是夜視、訓練與後勤，不是單車無敵。伊拉克入侵科威特嘅事我知：一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。海獵鷹 你講得啱又點？燃氣渦輪與複合裝甲，你唔服都得。"
+      },
+      {
+       "id": "伊拉克入侵科威特#ohio",
+       "name": "俄亥俄級",
+       "weapon": "Ohio-class SSBN",
+       "year": 1981,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/ohio.jpg",
+       "text": "伊拉克入侵科威特（1990，科威特）：一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1981年列裝，遊戲不模擬核爆。彈道飛彈潛艦，唔使你教。"
+      },
+      {
+       "id": "伊拉克入侵科威特#su27",
+       "name": "蘇-27",
+       "weapon": "Su-27",
+       "year": 1985,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/su27.jpg",
+       "text": "@俄亥俄級 你講伊拉克入侵科威特就唔好淨講大話。一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1985年嘅為對付 F-15 的航程與雷達，不是對地主力，唔係講出嚟聽。遠程制空，你記住就得。"
+      },
+      {
+       "id": "伊拉克入侵科威特#burke",
+       "name": "伯克級",
+       "weapon": "Arleigh Burke",
+       "year": 1991,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/burke.jpg",
+       "text": "講伊拉克入侵科威特？一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。蘇-27 話就當咗我唔知。我1991年列裝，防空與巡弋飛彈是主武力，不是艦砲對決。神盾驅逐艦，冇得爭。"
+      },
+      {
+       "id": "伊拉克入侵科威特#m4carbine",
+       "name": "M4",
+       "weapon": "M4 carbine",
+       "year": 1994,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/m4carbine.jpg",
+       "text": "我1994年列裝，短管方便車內與城鎮，射程換機動。伊拉克入侵科威特嗰年喺科威特開打，一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。伯克級，你話我冇份？M16 的卡賓型，講完算數。"
+      },
+      {
+       "id": "伊拉克入侵科威特#qbz95",
+       "name": "95 式",
+       "weapon": "QBZ-95",
+       "year": 1995,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/qbz95.jpg",
+       "text": "M4 上一段我唔認。伊拉克入侵科威特（1990，科威特）一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1995年嘅1997 年以後成為解放軍主要步枪之一先算數。5.8 毫米無托步槍，你自己衡量。"
+      },
+      {
+       "id": "伊拉克入侵科威特#type99",
+       "name": "99 式",
+       "weapon": "ZTZ-99",
+       "year": 1999,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/type99.jpg",
+       "text": "伊拉克入侵科威特嗰場，一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我1999年列裝，解放軍第三代主力，不是抗戰的九五式。95 式 你就係靠把口贏。125 毫米滑膛，我唔會再講多一遍。"
+      },
+      {
+       "id": "伊拉克入侵科威特#hk416",
+       "name": "HK416",
+       "weapon": "HK416",
+       "year": 2004,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/hk416.jpg",
+       "text": "@99 式 你要鬥就鬥數。伊拉克入侵科威特喺科威特，一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我2004年嘅多國特種部隊列裝，不是全民兵主力，攞去出。短行程活塞的 5.56 卡賓槍，呢點係史書寫嘅。"
+      },
+      {
+       "id": "伊拉克入侵科威特#himars",
+       "name": "海馬斯",
+       "weapon": "M142 HIMARS",
+       "year": 2005,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/himars.jpg",
+       "text": "我2005年列裝，它吃的是座標、彈藥和會不會被反砲兵找到，不是口號。伊拉克入侵科威特嘅事我知：一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。HK416 你講得啱又點？輪式多管火箭，你唔服都得。"
+      },
+      {
+       "id": "伊拉克入侵科威特#f22",
+       "name": "猛禽",
+       "weapon": "F-22 Raptor",
+       "year": 2005,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f22.jpg",
+       "text": "伊拉克入侵科威特（1990，科威特）：一九九〇年八月，伊拉克軍隊越過邊境並迅速控制科威特…。我2005年列裝，低可探測與超音速巡航，產量少。2005 年形成初始作戰能力，唔使你教。"
+      }
+     ]
+    },
+    {
+     "id": "war-2003-伊拉克戰爭",
+     "title": "伊拉克戰爭",
+     "war": {
+      "name": "伊拉克戰爭",
+      "year": 2003,
+      "month": 3,
+      "theater": "伊拉克",
+      "brief": "伊拉克戰爭是2003年以美國為首的多國聯軍對伊拉克發動的軍事行動，旨在消除薩達姆·侯賽因政權的大規模殺傷性武器威脅並推翻其政權。3月20日地面部隊突破伊拉克防線，佔領巴格達。期間，美軍主力戰車M1艾布拉姆斯（正式型號M1）在實戰中展現強大防護與火力，成為地面作戰核心。",
+      "dossier": "dossiers/2003-0c9b605583.json"
+     },
+     "rounds": [
+      {
+       "id": "伊拉克戰爭#t72",
+       "name": "T-72",
+       "weapon": "T-72",
+       "year": 1973,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/t72.jpg",
+       "text": "伊拉克戰爭（2003，伊拉克）：拉克發動的軍事行動…。我1973年列裝，自動裝彈機省下一個人，也讓車體內的彈藥成為被擊穿後的風險。大量生產的主戰戰車，你自己衡量。"
+      },
+      {
+       "id": "伊拉克戰爭#ak74",
+       "name": "AK-74",
+       "weapon": "AK-74",
+       "year": 1974,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/ak74.jpg",
+       "text": "伊拉克戰爭嗰場，拉克發動的軍事行動…。我1974年列裝，用更小口徑換可控性，結構仍是 AK 系。T-72 你就係靠把口贏。5.45 毫米，我唔會再講多一遍。"
+      },
+      {
+       "id": "伊拉克戰爭#f14",
+       "name": "雄貓",
+       "weapon": "F-14 Tomcat",
+       "year": 1974,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f14.jpg",
+       "text": "@AK-74 你要鬥就鬥數。伊拉克戰爭喺伊拉克，拉克發動的軍事行動…。我1974年嘅海上攔截用，機體重到要靠彈射器離艦，攞去出。雙尾變翼，呢點係史書寫嘅。"
+      },
+      {
+       "id": "伊拉克戰爭#f16",
+       "name": "戰隼",
+       "weapon": "F-16",
+       "year": 1978,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f16.jpg",
+       "text": "我1978年列裝，電傳飛控讓它機動，掛載和數據鏈讓它留到四代半。伊拉克戰爭嘅事我知：拉克發動的軍事行動…。雄貓 你講得啱又點？輕型多用途戰鬥機，你唔服都得。"
+      },
+      {
+       "id": "伊拉克戰爭#merkava",
+       "name": "梅卡瓦",
+       "weapon": "Merkava",
+       "year": 1979,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/merkava.jpg",
+       "text": "伊拉克戰爭（2003，伊拉克）：拉克發動的軍事行動…。我1979年列裝，按以色列地形與徵兵制設計。引擎前置，為乘員生存，唔使你教。"
+      },
+      {
+       "id": "伊拉克戰爭#harrier",
+       "name": "海獵鷹",
+       "weapon": "Sea Harrier FRS.1",
+       "year": 1980,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/harrier.jpg",
+       "text": "@梅卡瓦 你講伊拉克戰爭就唔好淨講大話。拉克發動的軍事行動…。我1980年嘅福克蘭戰爭裡從無敵級航母短距起飛，爭的是艦隊上空那一小塊，不是阿根廷本土，唔係講出嚟聽。1980 年列裝，你記住就得。"
+      },
+      {
+       "id": "伊拉克戰爭#m1",
+       "name": "艾布蘭",
+       "weapon": "M1 Abrams",
+       "year": 1980,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/m1.jpg",
+       "text": "講伊拉克戰爭？拉克發動的軍事行動…。海獵鷹 話就當咗我唔知。我1980年列裝，1991 年的優勢同時是夜視、訓練與後勤，不是單車無敵。燃氣渦輪與複合裝甲，冇得爭。"
+      },
+      {
+       "id": "伊拉克戰爭#ohio",
+       "name": "俄亥俄級",
+       "weapon": "Ohio-class SSBN",
+       "year": 1981,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/ohio.jpg",
+       "text": "我1981年列裝，遊戲不模擬核爆。伊拉克戰爭嗰年喺伊拉克開打，拉克發動的軍事行動…。艾布蘭，你話我冇份？彈道飛彈潛艦，講完算數。"
+      },
+      {
+       "id": "伊拉克戰爭#su27",
+       "name": "蘇-27",
+       "weapon": "Su-27",
+       "year": 1985,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/su27.jpg",
+       "text": "俄亥俄級 上一段我唔認。伊拉克戰爭（2003，伊拉克）拉克發動的軍事行動…。我1985年嘅為對付 F-15 的航程與雷達，不是對地主力先算數。遠程制空，你自己衡量。"
+      },
+      {
+       "id": "伊拉克戰爭#type99",
+       "name": "99 式",
+       "weapon": "ZTZ-99",
+       "year": 1999,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/type99.jpg",
+       "text": "伊拉克戰爭嗰場，拉克發動的軍事行動…。我1999年列裝，解放軍第三代主力，不是抗戰的九五式。蘇-27 你就係靠把口贏。125 毫米滑膛，我唔會再講多一遍。125 毫米滑膛，講完算數。"
+      },
+      {
+       "id": "伊拉克戰爭#hk416",
+       "name": "HK416",
+       "weapon": "HK416",
+       "year": 2004,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/hk416.jpg",
+       "text": "@99 式 你要鬥就鬥數。伊拉克戰爭喺伊拉克，拉克發動的軍事行動…。我2004年嘅多國特種部隊列裝，不是全民兵主力，攞去出。短行程活塞的 5.56 卡賓槍，呢點係史書寫嘅。短行程活塞的 5.56 卡賓槍，講完算數。"
+      },
+      {
+       "id": "伊拉克戰爭#f35",
+       "name": "閃電 II",
+       "weapon": "F-35",
+       "year": 2015,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f35.jpg",
+       "text": "我2015年列裝，它貴，維修工時也算進戰鬥力。伊拉克戰爭嘅事我知：拉克發動的軍事行動…。HK416 你講得啱又點？低可探測性與感測器融合，你唔服都得。"
+      },
+      {
+       "id": "伊拉克戰爭#j20",
+       "name": "殲-20",
+       "weapon": "殲-20",
+       "year": 2017,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/j20.jpg",
+       "text": "伊拉克戰爭（2003，伊拉克）：拉克發動的軍事行動…。我2017年列裝，紙面外形不能代替掛載、數量、飛手和地面體系。中國列裝的低可探測戰鬥機，唔使你教。"
+      },
+      {
+       "id": "伊拉克戰爭#xq58",
+       "name": "女武神",
+       "weapon": "XQ-58A Valkyrie",
+       "year": 2019,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/xq58.jpg",
+       "text": "@殲-20 你講伊拉克戰爭就唔好淨講大話。拉克發動的軍事行動…。我2019年嘅它不是會自己決定開火的完成體，唔係講出嚟聽。2019 年已試飛的僚機驗證機，你記住就得。"
       }
      ]
     }
