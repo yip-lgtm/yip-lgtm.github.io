@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#111">子層瓶頸鏈：總裝三倍要子層同步三倍 / Sub-tier bottleneck chain</text>
+<text x="480" y="64" text-anchor="middle" font-size="14" fill="#444">每枚一導引頭、一雙脈衝發動機；最慢一環定交付 / One seeker + one motor per missile; slowest link sets delivery</text>
+<g text-anchor="middle">
+<!-- box1 seeker -->
+<rect x="30" y="150" width="270" height="210" rx="14" fill="#eaf2f8" stroke="#2e5f86" stroke-width="2.5"/>
+<text x="165" y="188" font-size="19" font-weight="bold" fill="#2e5f86">導引頭 Seeker</text>
+<text x="165" y="220" font-size="15">Boeing Huntsville 單一設施</text>
+<text x="165" y="242" font-size="13" fill="#555">single facility, Alabama</text>
+<text x="165" y="278" font-size="22" font-weight="bold">650–700 / 年</text>
+<text x="165" y="304" font-size="13">2025 交付（FPRI）；對 620 枚</text>
+<text x="165" y="324" font-size="13">餘量僅 4.8–12.9%（未計備件/報廢）</text>
+<text x="165" y="346" font-size="13" fill="#b00020">三倍→1,950–2,100，啱啱對應目標</text>
+<!-- arrow -->
+<path d="M305 255 L340 255" stroke="#333" stroke-width="3"/><path d="M340 255 l-12 -7 v14 z" fill="#333"/>
+<!-- box2 motor -->
+<rect x="345" y="150" width="270" height="210" rx="14" fill="#fdf0e8" stroke="#c2552e" stroke-width="2.5"/>
+<text x="480" y="188" font-size="19" font-weight="bold" fill="#c2552e">雙脈衝固體發動機 Motor</text>
+<text x="480" y="220" font-size="15">L3Harris Camden, Arkansas</text>
+<text x="480" y="242" font-size="13" fill="#555">+ 姿態控制發動機、殺傷增強器</text>
+<text x="480" y="278" font-size="22" font-weight="bold">lead time 30 個月</text>
+<text x="480" y="304" font-size="13">固化時間長、新供應商認證多年</text>
+<text x="480" y="324" font-size="13">新兩設施 75,000 + 70,000 平方呎</text>
+<text x="480" y="346" font-size="13" fill="#b00020">預計 2027 年運作</text>
+<path d="M620 255 L655 255" stroke="#333" stroke-width="3"/><path d="M655 255 l-12 -7 v14 z" fill="#333"/>
+<!-- box3 final -->
+<rect x="660" y="150" width="270" height="210" rx="14" fill="#e8f5ef" stroke="#1f7a5c" stroke-width="2.5"/>
+<text x="795" y="188" font-size="19" font-weight="bold" fill="#1f7a5c">總裝 Final assembly</text>
+<text x="795" y="220" font-size="15">Lockheed Camden, Arkansas</text>
+<text x="795" y="242" font-size="13" fill="#555">職位 1,200 → 約 1,850</text>
+<text x="795" y="278" font-size="22" font-weight="bold">620 → ~2,000 / 年</text>
+<text x="795" y="304" font-size="13">2025 交付 620；lead time 24 個月</text>
+<text x="795" y="324" font-size="13">積壓逾 4,300 枚 ≈ 6.9 年（620/年）</text>
+<text x="795" y="346" font-size="13" fill="#b00020">目標 2030 年底三倍產能</text>
+</g>
+<rect x="110" y="400" width="740" height="86" rx="12" fill="#fff8e1" stroke="#b8860b" stroke-width="2"/>
+<text x="480" y="432" text-anchor="middle" font-size="16" font-weight="bold" fill="#7a5a00">物理時鐘：2026 年 4 月合約資助嘅彈，最早約 2028 年中先到（FPRI）</text>
+<text x="480" y="458" text-anchor="middle" font-size="14" fill="#555">Physics clock: missiles funded Apr 2026 arrive ~mid-2028 at earliest (FPRI) — money cannot cure propellant faster</text>
+<text x="480" y="518" text-anchor="middle" font-size="13" fill="#444">單一來源風險：固體火箭發動機製造商 1995 年 6 間 → 2 間（GAO-18-45）</text>
+</svg>

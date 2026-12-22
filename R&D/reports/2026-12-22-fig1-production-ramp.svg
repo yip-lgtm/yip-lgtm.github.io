@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif">
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#111">PAC-3 MSE 產量階梯與消耗對照 / Production ladder vs expenditure</text>
+<text x="480" y="64" text-anchor="middle" font-size="14" fill="#444">口徑唔同，唔可直接相加 / Different measures — not additive</text>
+<!-- axis: scale 2000 -> 380px, baseline y=450 -->
+<line x1="90" y1="450" x2="910" y2="450" stroke="#333" stroke-width="2"/>
+<g font-size="13" fill="#666">
+<line x1="90" y1="355" x2="910" y2="355" stroke="#ddd"/><text x="84" y="359" text-anchor="end">500</text>
+<line x1="90" y1="260" x2="910" y2="260" stroke="#ddd"/><text x="84" y="264" text-anchor="end">1,000</text>
+<line x1="90" y1="165" x2="910" y2="165" stroke="#ddd"/><text x="84" y="169" text-anchor="end">1,500</text>
+<line x1="90" y1="70" x2="910" y2="70" stroke="#ddd"/><text x="84" y="74" text-anchor="end">2,000</text>
+</g>
+<!-- bars: x,width=95 ; h=v*0.19 -->
+<g text-anchor="middle">
+<rect x="120" y="399" width="95" height="51" fill="#7aa6c2"/>
+<text x="167" y="388" font-size="17" font-weight="bold">~270</text>
+<text x="167" y="474" font-size="13">美採購均值</text><text x="167" y="492" font-size="12" fill="#555">FY15–24 U.S. buys/yr</text>
+<rect x="255" y="346" width="95" height="104" fill="#4a7ca5"/>
+<text x="302" y="335" font-size="17" font-weight="bold">550</text>
+<text x="302" y="474" font-size="13">年產率上限（舊）</text><text x="302" y="492" font-size="12" fill="#555">rate cap, pre-2024</text>
+<rect x="390" y="327" width="95" height="123" fill="#2e5f86"/>
+<text x="437" y="316" font-size="17" font-weight="bold">650</text>
+<text x="437" y="474" font-size="13">年產率上限（新）</text><text x="437" y="492" font-size="12" fill="#555">rate cap, 2024-10</text>
+<rect x="525" y="332" width="95" height="118" fill="#1f7a5c"/>
+<text x="572" y="321" font-size="17" font-weight="bold">620</text>
+<text x="572" y="474" font-size="13">2025 實際交付</text><text x="572" y="492" font-size="12" fill="#555">delivered 2025</text>
+<rect x="660" y="70" width="95" height="380" fill="#c2552e"/>
+<text x="707" y="59" font-size="17" font-weight="bold">~2,000</text>
+<text x="707" y="474" font-size="13">目標年產能</text><text x="707" y="492" font-size="12" fill="#555">target /yr</text>
+</g>
+<!-- expenditure dashed line 1700 -> y=450-323=127 -->
+<line x1="90" y1="127" x2="910" y2="127" stroke="#b00020" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="905" y="118" text-anchor="end" font-size="15" font-weight="bold" fill="#b00020">≥1,700 枚 / 五星期發射（FPRI 估算）≥1,700 fired in 5 weeks (FPRI est.)</text>
+<text x="480" y="526" text-anchor="middle" font-size="13" fill="#444">補回 1,700：620/年→2.74 年；600/年→2.83 年；2,000/年→0.85 年（本人計算，假設全部產量用嚟補）</text>
+</svg>
