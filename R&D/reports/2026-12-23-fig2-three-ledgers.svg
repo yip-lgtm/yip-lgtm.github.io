@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500">
+<rect width="920" height="500" fill="#ffffff"/>
+<text x="40" y="42" font-size="24" font-family="sans-serif" font-weight="bold">圖解2 三條機械帳與重置資金拆解</text>
+<rect x="40" y="80" width="270" height="150" rx="10" fill="#fdecea" stroke="#999"/>
+<text x="58" y="114" font-size="19" font-family="sans-serif" font-weight="bold">維修吞吐帳</text>
+<text x="58" y="148" font-size="15" font-family="sans-serif">模組流動 244→105日</text>
+<text x="58" y="178" font-size="15" font-family="sans-serif">產出73/網絡約120（61%）</text>
+<text x="58" y="208" font-size="15" font-family="sans-serif">Little定律：在修≈21個</text>
+<rect x="325" y="80" width="270" height="150" rx="10" fill="#fff4e0" stroke="#999"/>
+<text x="343" y="114" font-size="19" font-family="sans-serif" font-weight="bold">備件與產能帳</text>
+<text x="343" y="148" font-size="15" font-family="sans-serif">48種零件產能不足</text>
+<text x="343" y="178" font-size="15" font-family="sans-serif">2024年123台發動機全遲交</text>
+<text x="343" y="208" font-size="15" font-family="sans-serif">物料短缺或至2029年</text>
+<rect x="610" y="80" width="270" height="150" rx="10" fill="#e8f0fe" stroke="#999"/>
+<text x="628" y="114" font-size="19" font-family="sans-serif" font-weight="bold">冷卻熱帳</text>
+<text x="628" y="148" font-size="15" font-family="sans-serif">引氣↑ 渦輪溫度↑ 壽命↓</text>
+<text x="628" y="178" font-size="15" font-family="sans-serif">全壽命多花$38bn</text>
+<text x="628" y="208" font-size="15" font-family="sans-serif">核心升級2031年生產</text>
+<text x="40" y="285" font-size="18" font-family="sans-serif" font-weight="bold">重置增量 $13.7bn（FY2026-31）拆解 — 其中「重置」本身僅約$2.2bn</text>
+<rect x="40" y="305" width="448" height="46" fill="#4a7fb5"/>
+<text x="50" y="334" font-size="14" font-family="sans-serif" fill="#ffffff">備件物料 $7.3bn (53%)</text>
+<rect x="488" y="305" width="190" height="46" fill="#7aa95c"/>
+<text x="498" y="334" font-size="14" font-family="sans-serif" fill="#ffffff">採購/維修激活 $3.1bn (23%)</text>
+<rect x="678" y="305" width="202" height="46" fill="#c9a227"/>
+<text x="688" y="334" font-size="14" font-family="sans-serif" fill="#ffffff">運作維修 $3.3bn (24%)</text>
+<text x="40" y="395" font-size="15" font-family="sans-serif">最新F135合約 $2.525bn 未定價，簽約撥款約$436.7m（17.3%）；East Hartford 40% · Oklahoma City 21%</text>
+<text x="40" y="430" font-size="15" font-family="sans-serif">發動機不可用目標 6%（其他戰機 ≤1%）· 14個月僅1個月達標</text>
+<text x="40" y="472" font-size="13" font-family="sans-serif" fill="#666">來源：GAO-26-108113、GAO-22-104678、GAO-25-107632、國防部2026-11-25合約公告。</text>
+</svg>

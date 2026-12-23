@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460">
+<rect width="920" height="460" fill="#ffffff"/>
+<text x="40" y="42" font-size="24" font-family="sans-serif" font-weight="bold">圖解1 F-35可用率下跌與2030目標 (GAO-26-108113)</text>
+<text x="40" y="70" font-size="15" font-family="sans-serif" fill="#555">MC 67→44%（-23點）· FMC 38→25%（-13點）· 目標80%/65%，FMC需變2.6倍</text>
+<text x="40" y="128" font-size="17" font-family="sans-serif" font-weight="bold">任務可用率 MC</text>
+<rect x="40" y="140" width="429" height="30" fill="#4a7fb5"/>
+<text x="479" y="161" font-size="15" font-family="sans-serif">FY2021 67%</text>
+<rect x="40" y="182" width="282" height="30" fill="#c0504d"/>
+<text x="332" y="203" font-size="15" font-family="sans-serif">FY2025 44%</text>
+<rect x="40" y="224" width="512" height="30" fill="#7aa95c"/>
+<text x="562" y="245" font-size="15" font-family="sans-serif">2030目標 80%</text>
+<text x="40" y="306" font-size="17" font-family="sans-serif" font-weight="bold">完全可用率 FMC</text>
+<rect x="40" y="318" width="243" height="30" fill="#4a7fb5"/>
+<text x="293" y="339" font-size="15" font-family="sans-serif">FY2021 38%</text>
+<rect x="40" y="360" width="160" height="30" fill="#c0504d"/>
+<text x="210" y="381" font-size="15" font-family="sans-serif">FY2025 25%</text>
+<rect x="40" y="402" width="416" height="30" fill="#7aa95c"/>
+<text x="466" y="423" font-size="15" font-family="sans-serif">2030目標 65%</text>
+<text x="40" y="438" font-size="13" font-family="sans-serif" fill="#666">來源：U.S. GAO GAO-26-108113（2026-06-11）。可用率為時間比例，非架數比例。</text>
+</svg>

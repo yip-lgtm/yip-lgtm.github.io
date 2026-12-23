@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-22",
+ "generated_utc": "2026-12-23",
  "reports": [
+  {
+   "stamp": "2026-12-23",
+   "title_zh": "買到飛機不等於飛得起：F-35 可用率跌至百分之四十四，瓶頸在 F135 維修吞吐、備件與冷卻熱負荷",
+   "title_en": "Buying jets is not flying jets: F-35 availability fell to 44 percent, and the bottleneck is F135 depot throughput, spares and cooling heat load",
+   "url": "/R&D/reports/2026-12-23.html",
+   "cjk": 9231,
+   "bytes": 64032,
+   "sources": 10,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-22",
    "title_zh": "總裝三倍不等於交付三倍：PAC-3 MSE 的真正節拍器，是導引頭與雙脈衝發動機的子層產能",
