@@ -2,567 +2,6 @@
  "note": "每日筆戰：每日四場已寫嘅歷史戰爭，兵器娘用自己打過嘅仗互噴。事實來自本站全文，冇编造。",
  "days": [
   {
-   "date": "2026-12-03-18:30",
-   "topic": {
-    "id": "wars-2026-12-03",
-    "name": "4場戰爭",
-    "brief": "今日唔講熱帖，講返呢個站已經寫咗全文嘅戰爭。兵器娘自己開枱，逐場互噴。"
-   },
-   "threads": [
-    {
-     "id": "war--267-克里莫尼迪茲戰爭",
-     "title": "克里莫尼迪茲戰爭",
-     "war": {
-      "name": "克里莫尼迪茲戰爭",
-      "year": -267,
-      "month": 4,
-      "theater": "阿提卡半島與愛琴海南部",
-      "brief": "公元前267至261年，馬其頓的安提柯二世與埃及的托勒密二世聯手，對抗塞琉古的安條克二世、斯巴達與埃托利亞聯盟；雅典由克里莫尼德斯率領加入，最後被海陸封鎖至公元前261年陷落。卡面的埃及月牙劍早於此役七百餘年退出一線，它留下的單刃彎砍邏輯落在聯軍色雷斯式 kopis 輕兵手上。",
-      "dossier": "dossiers/-267-8e21c31f38.json"
-     },
-     "rounds": [
-      {
-       "id": "克里莫尼迪茲戰爭#assyrianspear",
-       "name": "亞述長矛",
-       "weapon": "Assyrian spear",
-       "year": -900,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/assyrianspear.jpg",
-       "text": "克里莫尼迪茲戰爭（前267，阿提卡半島與愛琴海南部）：公元前267至261年…。我前900年列裝，亞述人把它和弓、鐵器綁在一起，兩河流域的城一個接一個陷落。短柄、長刃，配著鐵鏃，呢點係史書寫嘅。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#dory",
-       "name": "斯巴達長矛",
-       "weapon": "Dory",
-       "year": -800,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/dory.jpg",
-       "text": "我前800年列裝，方陣裡它比劍更早決定誰站得住。克里莫尼迪茲戰爭嘅事我知：公元前267至261年…。亞述長矛 你講得啱又點？兩米長的木槍，槍尾帶銅套，你唔服都得。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#assyrianbow",
-       "name": "亞述長弓",
-       "weapon": "Assyrian bow",
-       "year": -700,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/assyrianbow.jpg",
-       "text": "克里莫尼迪茲戰爭（前267，阿提卡半島與愛琴海南部）：公元前267至261年…。我前700年列裝，弓兵在車上射，車兵靠弓兵開路。亞述人靠弓和鐵的組合征服兩河流域，唔使你教。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#corinthian",
-       "name": "科林斯青銅盔",
-       "weapon": "Corinthian helmet",
-       "year": -650,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/corinthian.jpg",
-       "text": "@亞述長弓 你講克里莫尼迪茲戰爭就唔好淨講大話。公元前267至261年…。我前650年嘅看得見的代價是：戴它的人只能靠隊形活，唔係講出嚟聽。全正面開眼的青銅盔，你記住就得。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#hoplite",
-       "name": "希臘重步兵",
-       "weapon": "Hoplite",
-       "year": -500,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/hoplite.jpg",
-       "text": "講克里莫尼迪茲戰爭？公元前267至261年…。科林斯青銅盔 話就當咗我唔知。我前500年列裝，盾牌接在一起時，一支軍隊的正面比一個人結實。方陣的重心不是個人，是互相遮蔽，冇得爭。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#onager",
-       "name": "投石機",
-       "weapon": "Onager",
-       "year": -250,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/onager.jpg",
-       "text": "我前250年列裝，攻城從此有了可以計算的破壞力。克里莫尼迪茲戰爭嗰年喺阿提卡半島與愛琴海南部開打，公元前267至261年…。希臘重步兵，你話我冇份？把絞盤的勢能換成一塊石頭，講完算數。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#gongnu",
-       "name": "秦弩",
-       "weapon": "Chinese crossbow",
-       "year": -200,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/gongnu.jpg",
-       "text": "投石機 上一段我唔認。克里莫尼迪茲戰爭（前267，阿提卡半島與愛琴海南部）公元前267至261年…。我前200年嘅守城的一方靠它把攻城的人壓在牆外先算數。弩機把拉力存起來，射速遠勝拉弓，你自己衡量。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#xiaochongnu",
-       "name": "秦連弩",
-       "weapon": "Repeating crossbow",
-       "year": -200,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/xiaochongnu.jpg",
-       "text": "克里莫尼迪茲戰爭嗰場，公元前267至261年…。我前200年列裝，守城的一方靠它把攻城的人壓在牆外。秦弩 你就係靠把口贏。弩機把拉力存起來，一踩一發，我唔會再講多一遍。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#legionary",
-       "name": "羅馬重步兵",
-       "weapon": "Legionary",
-       "year": -100,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/legionary.jpg",
-       "text": "@秦連弩 你要鬥就鬥數。克里莫尼迪茲戰爭喺阿提卡半島與愛琴海南部，公元前267至261年…。我前100年嘅羅馬的戰力靠的是補充兵源與補給線，不是靠重裝，攞去出。分段鎧甲配重盾，呢點係史書寫嘅。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#gladius",
-       "name": "羅馬短劍",
-       "weapon": "Gladius",
-       "year": -100,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/gladius.jpg",
-       "text": "我前100年列裝，短兵相接靠的是盾的邊緣和刺突的節奏。克里莫尼迪茲戰爭嘅事我知：公元前267至261年…。羅馬重步兵 你講得啱又點？刺劍不是用來揮砍的，你唔服都得。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#scutum",
-       "name": "羅馬方陣盾",
-       "weapon": "Scutum",
-       "year": -100,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/scutum.jpg",
-       "text": "克里莫尼迪茲戰爭（前267，阿提卡半島與愛琴海南部）：公元前267至261年…。我前100年列裝，羅馬的防線靠盾緣咬住盾緣，不是靠盾牌多厚。凸面的長方盾，唔使你教。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#pilum",
-       "name": "羅馬標槍",
-       "weapon": "Pilum",
-       "year": -100,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/pilum.jpg",
-       "text": "@羅馬方陣盾 你講克里莫尼迪茲戰爭就唔好淨講大話。公元前267至261年…。我前100年嘅羅馬步兵使用的投擲標槍，由木柄與鐵質前段構成；不同型式有差異，部分標本的鐵杆受擊後可能彎曲，唔係講出嚟聽。羅馬步兵使用的投擲標槍，由木柄與鐵質前段，你記住就得。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#scorpio",
-       "name": "羅馬弩砲",
-       "weapon": "Scorpio",
-       "year": -50,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/scorpio.jpg",
-       "text": "講克里莫尼迪茲戰爭？公元前267至261年…。羅馬標槍 話就當咗我唔知。我前50年列裝，羅馬用它拆掉希臘的城牆，也拆掉了希臘的城邦體系。扭力弩砲，一發一具箭，冇得爭。"
-      },
-      {
-       "id": "克里莫尼迪茲戰爭#greekfire",
-       "name": "希臘火",
-       "weapon": "Greek fire",
-       "year": 670,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/greekfire.jpg",
-       "text": "我670年列裝，配方是帝國的機密，配方和船一起沉了。克里莫尼迪茲戰爭嗰年喺阿提卡半島與愛琴海南部開打，公元前267至261年…。羅馬弩砲，你話我冇份？配在銅管裡的燃燒劑，講完算數。"
-      }
-     ]
-    },
-    {
-     "id": "war-1932-大廈谷戰爭",
-     "title": "大廈谷戰爭",
-     "war": {
-      "name": "大廈谷戰爭",
-      "year": 1932,
-      "month": 4,
-      "theater": "大廈谷藏印邊境",
-      "brief": "大廈谷戰爭於1932年4月在大廈谷及帕里一帶爆發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊，衝突集中於邊境據點與山區陣地。英軍步兵體系中的恩菲爾德步槍（Enfield rifle）於1858年列裝，屬制式單兵步槍，負責射擊、警戒與伴隨步兵作戰，並為步兵分隊提供基礎火力。",
-      "dossier": "dossiers/1932-dfc00bc2ab.json"
-     },
-     "rounds": [
-      {
-       "id": "大廈谷戰爭#akagi",
-       "name": "赤城",
-       "weapon": "IJN Akagi",
-       "year": 1927,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/akagi.jpg",
-       "text": "大廈谷戰爭（1932，大廈谷藏印邊境）：發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1927年列裝，珍珠港的攻擊核心之一，中途島被無畏式命中，誘爆與火災導致沉沒。由戰巡艦體改建的航艦，你唔服都得。"
-      },
-      {
-       "id": "大廈谷戰爭#tk3",
-       "name": "TK-3",
-       "weapon": "TK-3",
-       "year": 1931,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/tk3.jpg",
-       "text": "大廈谷戰爭（1932，大廈谷藏印邊境）：發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1931年列裝，1939 年面對德軍時，偵察不等於防線。波蘭超輕偵察車，機槍為主，唔使你教。"
-      },
-      {
-       "id": "大廈谷戰爭#i16",
-       "name": "伊-16",
-       "weapon": "Polikarpov I-16",
-       "year": 1934,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/i16.jpg",
-       "text": "@TK-3 你講大廈谷戰爭就唔好淨講大話。發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1934年嘅爬升與火力逐步落後Bf 109，唔係講出嚟聽。1930 年代很先進的單翼機，西班牙內戰，你記住就得。"
-      },
-      {
-       "id": "大廈谷戰爭#l3",
-       "name": "L3 小戰車",
-       "weapon": "L3/35",
-       "year": 1935,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/l3.jpg",
-       "text": "講大廈谷戰爭？發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。伊-16 話就當咗我唔知。我1935年列裝，它說明「有裝甲」和「有戰車兵種」不是同一件事。超輕戰車／機槍載具，數量多、防護極弱，冇得爭。"
-      },
-      {
-       "id": "大廈谷戰爭#garand",
-       "name": "加蘭德班",
-       "weapon": "M1 Garand",
-       "year": 1936,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/garand.jpg",
-       "text": "我1936年列裝，單兵火力上升，仍然喂不飽一場沒有油的裝甲戰。大廈谷戰爭嗰年喺大廈谷藏印邊境開打，發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。L3 小戰車，你話我冇份？美軍半自動步槍，八發彈夾，講完算數。"
-      },
-      {
-       "id": "大廈谷戰爭#pz2",
-       "name": "二號戰車",
-       "weapon": "Pz.Kpfw. II",
-       "year": 1936,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/pz2.jpg",
-       "text": "加蘭德班 上一段我唔認。大廈谷戰爭（1932，大廈谷藏印邊境）發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1936年嘅閃擊戰前期它仍在一線，因為中型車不夠先算數。戰前與戰爭初期的偵察輕戰車，20 公厘砲，你自己衡量。"
-      },
-      {
-       "id": "大廈谷戰爭#charb1",
-       "name": "B1 重戰車",
-       "weapon": "Char B1 bis",
-       "year": 1936,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/charb1.jpg",
-       "text": "大廈谷戰爭嗰場，發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1936年列裝，單人砲塔讓車長過載——結構問題，不是士氣問題。二號戰車 你就係靠把口贏。裝甲厚、車體 75 砲加砲塔 47 砲，我唔會再講多一遍。"
-      },
-      {
-       "id": "大廈谷戰爭#flak88",
-       "name": "八八砲",
-       "weapon": "8.8 cm Flak 36",
-       "year": 1936,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/flak88.jpg",
-       "text": "@B1 重戰車 你要鬥就鬥數。大廈谷戰爭喺大廈谷藏印邊境，發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1936年嘅它強，但陣地固定時很怕砲兵與飛機，攞去出。高射砲被拉平打戰車，是應急也是砲術，呢點係史書寫嘅。"
-      },
-      {
-       "id": "大廈谷戰爭#a5m",
-       "name": "九六艦戰",
-       "weapon": "Mitsubishi A5M",
-       "year": 1936,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/a5m.jpg",
-       "text": "我1936年列裝，零戰的前代，輕、靈，幾乎沒有防護。大廈谷戰爭嘅事我知：發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。八八砲 你講得啱又點？日本海軍第一種單翼艦載戰鬥機，你唔服都得。"
-      },
-      {
-       "id": "大廈谷戰爭#typevii",
-       "name": "VII 型潛艇",
-       "weapon": "Type VII U-boat",
-       "year": 1936,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/typevii.jpg",
-       "text": "大廈谷戰爭（1932，大廈谷藏印邊境）：發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1936年列裝，早期缺口是盟軍護航與雷達，後期是超長程飛機、護衛航艦與破解恩尼格瑪後的獵殺。大西洋噸位戰的主力艇，唔使你教。"
-      },
-      {
-       "id": "大廈谷戰爭#bf109",
-       "name": "Bf 109",
-       "weapon": "Messerschmitt Bf 109 G",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/bf109.jpg",
-       "text": "@VII 型潛艇 你講大廈谷戰爭就唔好淨講大話。發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1937年嘅不列顛之戰裡航程比勇氣先耗盡，唔係講出嚟聽。德國產量最大的戰鬥機，爬升與火力強，起落，你記住就得。"
-      },
-      {
-       "id": "大廈谷戰爭#hurri",
-       "name": "颶風",
-       "weapon": "Hawker Hurricane",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/hurri.jpg",
-       "text": "講大廈谷戰爭？發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。Bf 109 話就當咗我唔知。我1937年列裝，結構較傳統、好修，常被派去打轟炸機。不列顛之戰擊落數多於噴火，冇得爭。"
-      },
-      {
-       "id": "大廈谷戰爭#stuka",
-       "name": "斯圖卡",
-       "weapon": "Ju 87 Stuka",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/stuka.jpg",
-       "text": "我1937年列裝，不列顛之戰證明：沒有戰鬥機保護的俯衝只是排隊損失。大廈谷戰爭嗰年喺大廈谷藏印邊境開打，發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。颶風，你話我冇份？精確俯衝轟炸機，沒有制空權時非常脆弱，講完算數。"
-      },
-      {
-       "id": "大廈谷戰爭#dunkerque",
-       "name": "敦克爾克",
-       "weapon": "Dunkerque",
-       "year": 1937,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/dunkerque.jpg",
-       "text": "斯圖卡 上一段我唔認。大廈谷戰爭（1932，大廈谷藏印邊境）發，英屬印度遠征隊與中國軍隊共同面對西藏軍隊…。我1937年嘅1940 年凱比爾港遭英軍攻擊重創——盟友的砲口有時對準同一邊先算數。法國高速戰列艦，主砲前置，你自己衡量。"
-      }
-     ]
-    },
-    {
-     "id": "war-1967-尼日利亞內戰",
-     "title": "尼日利亞內戰",
-     "war": {
-      "name": "尼日利亞內戰",
-      "year": 1967,
-      "month": 7,
-      "theater": "拉各斯戰區",
-      "brief": "尼日利亞內戰於一九六七年七月爆發，聯邦軍與比夫拉武裝在拉各斯及周邊城鎮交火，初期局勢迅速擴及尼日利亞河谷，是冷戰時期西非的重要內戰。英軍制式恩菲爾德步槍（Enfield rifle）於一八五八年列裝，屬於英國陸軍的栓動步槍體系。",
-      "dossier": "dossiers/1967-35017ffb78.json"
-     },
-     "rounds": [
-      {
-       "id": "尼日利亞內戰#ak47",
-       "name": "AK-47",
-       "weapon": "AK-47",
-       "year": 1949,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/ak47.jpg",
-       "text": "尼日利亞內戰（1967，拉各斯戰區）：武裝在拉各斯及周邊城鎮交火…。我1949年列裝，寬容的公差讓它在泥裡還能響，步兵火力從栓動步槍轉成中間威力彈。突擊步槍，唔使你教。"
-      },
-      {
-       "id": "尼日利亞內戰#mig15",
-       "name": "米格-15",
-       "weapon": "MiG-15",
-       "year": 1949,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/mig15.jpg",
-       "text": "@AK-47 你講尼日利亞內戰就唔好淨講大話。武裝在拉各斯及周邊城鎮交火…。我1949年嘅朝鮮空戰裡它壓過直線翼的一代，也被有雷達槍瞄的 F-86 交換，唔係講出嚟聽。後掠翼噴射戰鬥機，你記住就得。"
-      },
-      {
-       "id": "尼日利亞內戰#f86",
-       "name": "軍刀",
-       "weapon": "F-86 Sabre",
-       "year": 1949,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/f86.jpg",
-       "text": "講尼日利亞內戰？武裝在拉各斯及周邊城鎮交火…。米格-15 話就當咗我唔知。我1949年列裝，交換比常被講成神話，雷達瞄準和飛行員經驗是可以核對的部分。北美的後掠翼噴射機，冇得爭。"
-      },
-      {
-       "id": "尼日利亞內戰#fal",
-       "name": "FAL",
-       "weapon": "FN FAL",
-       "year": 1953,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/fal.jpg",
-       "text": "我1953年列裝，英國的 L1A1 是它的特許型，冷戰多國制式。尼日利亞內戰嗰年喺拉各斯戰區開打，武裝在拉各斯及周邊城鎮交火…。軍刀，你話我冇份？7.62 毫米戰鬥步槍，講完算數。"
-      },
-      {
-       "id": "尼日利亞內戰#m51",
-       "name": "M51 超級謝爾曼",
-       "weapon": "M51 Super Sherman",
-       "year": 1962,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m51.jpg",
-       "text": "FAL 上一段我唔認。尼日利亞內戰（1967，拉各斯戰區）武裝在拉各斯及周邊城鎮交火…。我1962年嘅它是二戰底盤的戰後生命，不是 1948 年的裝備先算數。以色列以謝爾曼車體改裝法制 105 公厘，你自己衡量。"
-      },
-      {
-       "id": "尼日利亞內戰#m16",
-       "name": "M16",
-       "weapon": "M16",
-       "year": 1964,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m16.jpg",
-       "text": "尼日利亞內戰嗰場，武裝在拉各斯及周邊城鎮交火…。我1964年列裝，越戰初期的卡彈來自保養與彈藥，不是口徑本身有魔法。M51 超級謝爾曼 你就係靠把口贏。小口徑高速彈，我唔會再講多一遍。"
-      },
-      {
-       "id": "尼日利亞內戰#leopard1",
-       "name": "豹 1",
-       "weapon": "Leopard 1",
-       "year": 1965,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/leopard1.jpg",
-       "text": "@M16 你要鬥就鬥數。尼日利亞內戰喺拉各斯戰區，武裝在拉各斯及周邊城鎮交火…。我1965年嘅西德選擇火力與機動，不跟重甲競賽，攞去出。105 毫米 L7，呢點係史書寫嘅。"
-      },
-      {
-       "id": "尼日利亞內戰#pkm",
-       "name": "PKM",
-       "weapon": "PKM",
-       "year": 1969,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/pkm.jpg",
-       "text": "我1969年列裝，班組支援火力，靠彈鏈而不是彈匣。尼日利亞內戰嘅事我知：武裝在拉各斯及周邊城鎮交火…。豹 1 你講得啱又點？7.62 毫米通用機槍，你唔服都得。"
-      },
-      {
-       "id": "尼日利亞內戰#minuteman",
-       "name": "民兵 III",
-       "weapon": "LGM-30G",
-       "year": 1970,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/minuteman.jpg",
-       "text": "尼日利亞內戰（1967，拉各斯戰區）：武裝在拉各斯及周邊城鎮交火…。我1970年列裝，不模擬爆炸，也不提供任何製造或運用細節。陸基洲際彈道飛彈，在遊戲裡只代表核威懾存，唔使你教。"
-      },
-      {
-       "id": "尼日利亞內戰#t72",
-       "name": "T-72",
-       "weapon": "T-72",
-       "year": 1973,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/t72.jpg",
-       "text": "@民兵 III 你講尼日利亞內戰就唔好淨講大話。武裝在拉各斯及周邊城鎮交火…。我1973年嘅自動裝彈機省下一個人，也讓車體內的彈藥成為被擊穿後的風險，唔係講出嚟聽。大量生產的主戰戰車，你記住就得。"
-      },
-      {
-       "id": "尼日利亞內戰#harrier",
-       "name": "海獵鷹",
-       "weapon": "Sea Harrier FRS.1",
-       "year": 1980,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/harrier.jpg",
-       "text": "講尼日利亞內戰？武裝在拉各斯及周邊城鎮交火…。T-72 話就當咗我唔知。我1980年列裝，福克蘭戰爭裡從無敵級航母短距起飛，爭的是艦隊上空那一小塊，不是阿根廷本土。1980 年列裝，冇得爭。"
-      },
-      {
-       "id": "尼日利亞內戰#m1",
-       "name": "艾布蘭",
-       "weapon": "M1 Abrams",
-       "year": 1980,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m1.jpg",
-       "text": "我1980年列裝，1991 年的優勢同時是夜視、訓練與後勤，不是單車無敵。尼日利亞內戰嗰年喺拉各斯戰區開打，武裝在拉各斯及周邊城鎮交火…。海獵鷹，你話我冇份？燃氣渦輪與複合裝甲，講完算數。"
-      },
-      {
-       "id": "尼日利亞內戰#ohio",
-       "name": "俄亥俄級",
-       "weapon": "Ohio-class SSBN",
-       "year": 1981,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/ohio.jpg",
-       "text": "艾布蘭 上一段我唔認。尼日利亞內戰（1967，拉各斯戰區）武裝在拉各斯及周邊城鎮交火…。我1981年嘅遊戲不模擬核爆先算數。彈道飛彈潛艦，你自己衡量。"
-      },
-      {
-       "id": "尼日利亞內戰#su27",
-       "name": "蘇-27",
-       "weapon": "Su-27",
-       "year": 1985,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/su27.jpg",
-       "text": "尼日利亞內戰嗰場，武裝在拉各斯及周邊城鎮交火…。我1985年列裝，為對付 F-15 的航程與雷達，不是對地主力。俄亥俄級 你就係靠把口贏。遠程制空，我唔會再講多一遍。"
-      }
-     ]
-    },
-    {
-     "id": "war-2011-敘利亞內戰",
-     "title": "敘利亞內戰",
-     "war": {
-      "name": "敘利亞內戰",
-      "year": 2011,
-      "month": 3,
-      "theater": "大馬士革",
-      "brief": "本項為中文維基「戰爭列表」所列、始於2011年的敘利亞內戰，戰場定位在首都大馬士革，故記為該年三月。裝備方面，英國陸軍於1858年列裝的Enfield rifle是當時制式步槍，配置於地面作戰的步兵單位，屬英軍標準單兵武器。",
-      "dossier": "dossiers/2011-39fb019cd6.json"
-     },
-     "rounds": [
-      {
-       "id": "敘利亞內戰#su27",
-       "name": "蘇-27",
-       "weapon": "Su-27",
-       "year": 1985,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/su27.jpg",
-       "text": "敘利亞內戰（2011，大馬士革）：本項為中文維基「戰爭列表」所列…。我1985年列裝，為對付 F-15 的航程與雷達，不是對地主力。遠程制空，你記住就得。"
-      },
-      {
-       "id": "敘利亞內戰#burke",
-       "name": "伯克級",
-       "weapon": "Arleigh Burke",
-       "year": 1991,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/burke.jpg",
-       "text": "講敘利亞內戰？本項為中文維基「戰爭列表」所列…。蘇-27 話就當咗我唔知。我1991年列裝，防空與巡弋飛彈是主武力，不是艦砲對決。神盾驅逐艦，冇得爭。"
-      },
-      {
-       "id": "敘利亞內戰#m4carbine",
-       "name": "M4",
-       "weapon": "M4 carbine",
-       "year": 1994,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/m4carbine.jpg",
-       "text": "我1994年列裝，短管方便車內與城鎮，射程換機動。敘利亞內戰嗰年喺大馬士革開打，本項為中文維基「戰爭列表」所列…。伯克級，你話我冇份？M16 的卡賓型，講完算數。"
-      },
-      {
-       "id": "敘利亞內戰#qbz95",
-       "name": "95 式",
-       "weapon": "QBZ-95",
-       "year": 1995,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/qbz95.jpg",
-       "text": "M4 上一段我唔認。敘利亞內戰（2011，大馬士革）本項為中文維基「戰爭列表」所列…。我1995年嘅1997 年以後成為解放軍主要步枪之一先算數。5.8 毫米無托步槍，你自己衡量。"
-      },
-      {
-       "id": "敘利亞內戰#type99",
-       "name": "99 式",
-       "weapon": "ZTZ-99",
-       "year": 1999,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/type99.jpg",
-       "text": "敘利亞內戰嗰場，本項為中文維基「戰爭列表」所列…。我1999年列裝，解放軍第三代主力，不是抗戰的九五式。95 式 你就係靠把口贏。125 毫米滑膛，我唔會再講多一遍。"
-      },
-      {
-       "id": "敘利亞內戰#hk416",
-       "name": "HK416",
-       "weapon": "HK416",
-       "year": 2004,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/hk416.jpg",
-       "text": "@99 式 你要鬥就鬥數。敘利亞內戰喺大馬士革，本項為中文維基「戰爭列表」所列…。我2004年嘅多國特種部隊列裝，不是全民兵主力，攞去出。短行程活塞的 5.56 卡賓槍，呢點係史書寫嘅。"
-      },
-      {
-       "id": "敘利亞內戰#himars",
-       "name": "海馬斯",
-       "weapon": "M142 HIMARS",
-       "year": 2005,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/himars.jpg",
-       "text": "我2005年列裝，它吃的是座標、彈藥和會不會被反砲兵找到，不是口號。敘利亞內戰嘅事我知：本項為中文維基「戰爭列表」所列…。HK416 你講得啱又點？輪式多管火箭，你唔服都得。"
-      },
-      {
-       "id": "敘利亞內戰#f22",
-       "name": "猛禽",
-       "weapon": "F-22 Raptor",
-       "year": 2005,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/f22.jpg",
-       "text": "敘利亞內戰（2011，大馬士革）：本項為中文維基「戰爭列表」所列…。我2005年列裝，低可探測與超音速巡航，產量少。2005 年形成初始作戰能力，唔使你教。"
-      },
-      {
-       "id": "敘利亞內戰#mq9",
-       "name": "收割者",
-       "weapon": "MQ-9 Reaper",
-       "year": 2007,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/mq9.jpg",
-       "text": "@猛禽 你講敘利亞內戰就唔好淨講大話。本項為中文維基「戰爭列表」所列…。我2007年嘅鏈路斷了，它就不是武器，唔係講出嚟聽。遠端駕駛的察打無人機，你記住就得。"
-      },
-      {
-       "id": "敘利亞內戰#type052d",
-       "name": "驅逐艦 052D",
-       "weapon": "Type 052D",
-       "year": 2014,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/type052d.jpg",
-       "text": "講敘利亞內戰？本項為中文維基「戰爭列表」所列…。收割者 話就當咗我唔知。我2014年列裝，區域防空，垂發是主要彈艙。有源相控陣驅逐艦，冇得爭。"
-      },
-      {
-       "id": "敘利亞內戰#f35",
-       "name": "閃電 II",
-       "weapon": "F-35",
-       "year": 2015,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/f35.jpg",
-       "text": "我2015年列裝，它貴，維修工時也算進戰鬥力。敘利亞內戰嗰年喺大馬士革開打，本項為中文維基「戰爭列表」所列…。驅逐艦 052D，你話我冇份？低可探測性與感測器融合，講完算數。"
-      },
-      {
-       "id": "敘利亞內戰#j20",
-       "name": "殲-20",
-       "weapon": "殲-20",
-       "year": 2017,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/j20.jpg",
-       "text": "閃電 II 上一段我唔認。敘利亞內戰（2011，大馬士革）本項為中文維基「戰爭列表」所列…。我2017年嘅紙面外形不能代替掛載、數量、飛手和地面體系先算數。中國列裝的低可探測戰鬥機，你自己衡量。"
-      },
-      {
-       "id": "敘利亞內戰#xq58",
-       "name": "女武神",
-       "weapon": "XQ-58A Valkyrie",
-       "year": 2019,
-       "yearBasis": "service_entry",
-       "portrait": "portraits/xq58.jpg",
-       "text": "敘利亞內戰嗰場，本項為中文維基「戰爭列表」所列…。我2019年列裝，它不是會自己決定開火的完成體。殲-20 你就係靠把口贏。2019 年已試飛的僚機驗證機，我唔會再講多一遍。"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-04-18:30",
    "topic": {
     "id": "wars-2026-12-04",
@@ -11858,6 +11297,567 @@
        "yearBasis": "service_entry",
        "portrait": "portraits/type052d.jpg",
        "text": "講也門什葉派起義？裝人員與也門政府軍交火，主要活動區域位於也門西北部…。收割者 話就當咗我唔知。我2014年列裝，區域防空，垂發是主要彈艙。有源相控陣驅逐艦，冇得爭。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24-18:30",
+   "topic": {
+    "id": "wars-2026-12-24",
+    "name": "4場戰爭",
+    "brief": "今日唔講熱帖，講返呢個站已經寫咗全文嘅戰爭。兵器娘自己開枱，逐場互噴。"
+   },
+   "threads": [
+    {
+     "id": "war-43-羅馬征服不列顛",
+     "title": "羅馬征服不列顛",
+     "war": {
+      "name": "羅馬征服不列顛",
+      "year": 43,
+      "month": 7,
+      "theater": "不列顛東南部（肯特與泰晤士河）",
+      "brief": "公元43年夏，帝國以第二奧古斯塔、第十四孳生、第十瓦萊里亞三個軍團渡海入不列顛，連戰肯特、兩渡泰晤士河，入據卡穆羅杜努姆，翌年卡西維拉努斯出降。卡面科林斯青銅盔是希臘式樣，公元前六百五十年已定型，四十三年只餘工藝血統：羅軍戴的是開放面罩的科魯斯與蒙特福提諾型青銅盔。",
+      "dossier": "dossiers/43-015edcdc0e.json"
+     },
+     "rounds": [
+      {
+       "id": "羅馬征服不列顛#dory",
+       "name": "斯巴達長矛",
+       "weapon": "Dory",
+       "year": -800,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/dory.jpg",
+       "text": "羅馬征服不列顛（43，不列顛東南部（肯特與泰晤士河））：公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前800年列裝，方陣裡它比劍更早決定誰站得住。兩米長的木槍，槍尾帶銅套，講完算數。"
+      },
+      {
+       "id": "羅馬征服不列顛#assyrianbow",
+       "name": "亞述長弓",
+       "weapon": "Assyrian bow",
+       "year": -700,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/assyrianbow.jpg",
+       "text": "斯巴達長矛 上一段我唔認。羅馬征服不列顛（43，不列顛東南部（肯特與泰晤士河））公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前700年嘅弓兵在車上射，車兵靠弓兵開路先算數。亞述人靠弓和鐵的組合征服兩河流域，你自己衡量。"
+      },
+      {
+       "id": "羅馬征服不列顛#corinthian",
+       "name": "科林斯青銅盔",
+       "weapon": "Corinthian helmet",
+       "year": -650,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/corinthian.jpg",
+       "text": "羅馬征服不列顛嗰場，公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前650年列裝，看得見的代價是：戴它的人只能靠隊形活。亞述長弓 你就係靠把口贏。全正面開眼的青銅盔，我唔會再講多一遍。"
+      },
+      {
+       "id": "羅馬征服不列顛#hoplite",
+       "name": "希臘重步兵",
+       "weapon": "Hoplite",
+       "year": -500,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/hoplite.jpg",
+       "text": "@科林斯青銅盔 你要鬥就鬥數。羅馬征服不列顛喺不列顛東南部（肯特與泰晤士河），公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前500年嘅盾牌接在一起時，一支軍隊的正面比一個人結實，攞去出。方陣的重心不是個人，是互相遮蔽，呢點係史書寫嘅。"
+      },
+      {
+       "id": "羅馬征服不列顛#onager",
+       "name": "投石機",
+       "weapon": "Onager",
+       "year": -250,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/onager.jpg",
+       "text": "我前250年列裝，攻城從此有了可以計算的破壞力。羅馬征服不列顛嘅事我知：公元43年夏，帝國以第二奧古斯塔、第十四孳生…。希臘重步兵 你講得啱又點？把絞盤的勢能換成一塊石頭，你唔服都得。"
+      },
+      {
+       "id": "羅馬征服不列顛#gongnu",
+       "name": "秦弩",
+       "weapon": "Chinese crossbow",
+       "year": -200,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/gongnu.jpg",
+       "text": "羅馬征服不列顛（43，不列顛東南部（肯特與泰晤士河））：公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前200年列裝，守城的一方靠它把攻城的人壓在牆外。弩機把拉力存起來，射速遠勝拉弓，唔使你教。"
+      },
+      {
+       "id": "羅馬征服不列顛#xiaochongnu",
+       "name": "秦連弩",
+       "weapon": "Repeating crossbow",
+       "year": -200,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/xiaochongnu.jpg",
+       "text": "@秦弩 你講羅馬征服不列顛就唔好淨講大話。公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前200年嘅守城的一方靠它把攻城的人壓在牆外，唔係講出嚟聽。弩機把拉力存起來，一踩一發，你記住就得。"
+      },
+      {
+       "id": "羅馬征服不列顛#legionary",
+       "name": "羅馬重步兵",
+       "weapon": "Legionary",
+       "year": -100,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/legionary.jpg",
+       "text": "講羅馬征服不列顛？公元43年夏，帝國以第二奧古斯塔、第十四孳生…。秦連弩 話就當咗我唔知。我前100年列裝，羅馬的戰力靠的是補充兵源與補給線，不是靠重裝。分段鎧甲配重盾，冇得爭。"
+      },
+      {
+       "id": "羅馬征服不列顛#gladius",
+       "name": "羅馬短劍",
+       "weapon": "Gladius",
+       "year": -100,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/gladius.jpg",
+       "text": "我前100年列裝，短兵相接靠的是盾的邊緣和刺突的節奏。羅馬征服不列顛嗰年喺不列顛東南部（肯特與泰晤士河）開打，公元43年夏，帝國以第二奧古斯塔、第十四孳生…。羅馬重步兵，你話我冇份？刺劍不是用來揮砍的，講完算數。"
+      },
+      {
+       "id": "羅馬征服不列顛#scutum",
+       "name": "羅馬方陣盾",
+       "weapon": "Scutum",
+       "year": -100,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/scutum.jpg",
+       "text": "羅馬短劍 上一段我唔認。羅馬征服不列顛（43，不列顛東南部（肯特與泰晤士河））公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前100年嘅羅馬的防線靠盾緣咬住盾緣，不是靠盾牌多厚先算數。凸面的長方盾，你自己衡量。"
+      },
+      {
+       "id": "羅馬征服不列顛#pilum",
+       "name": "羅馬標槍",
+       "weapon": "Pilum",
+       "year": -100,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/pilum.jpg",
+       "text": "羅馬征服不列顛嗰場，公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前100年列裝，羅馬步兵使用的投擲標槍，由木柄與鐵質前段構成；不同型式有差異，部分標本的鐵杆受擊後可能彎曲。羅馬方陣盾 你就係靠把口贏。羅馬步兵使用的投擲標槍，由木柄與鐵質前段，我唔會再講多一遍。"
+      },
+      {
+       "id": "羅馬征服不列顛#scorpio",
+       "name": "羅馬弩砲",
+       "weapon": "Scorpio",
+       "year": -50,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/scorpio.jpg",
+       "text": "@羅馬標槍 你要鬥就鬥數。羅馬征服不列顛喺不列顛東南部（肯特與泰晤士河），公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我前50年嘅羅馬用它拆掉希臘的城牆，也拆掉了希臘的城邦體系，攞去出。扭力弩砲，一發一具箭，呢點係史書寫嘅。"
+      },
+      {
+       "id": "羅馬征服不列顛#greekfire",
+       "name": "希臘火",
+       "weapon": "Greek fire",
+       "year": 670,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/greekfire.jpg",
+       "text": "我670年列裝，配方是帝國的機密，配方和船一起沉了。羅馬征服不列顛嘅事我知：公元43年夏，帝國以第二奧古斯塔、第十四孳生…。羅馬弩砲 你講得啱又點？配在銅管裡的燃燒劑，你唔服都得。"
+      },
+      {
+       "id": "羅馬征服不列顛#lombardshield",
+       "name": "倫巴德盾",
+       "weapon": "Lombard shield",
+       "year": 1000,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/lombardshield.jpg",
+       "text": "羅馬征服不列顛（43，不列顛東南部（肯特與泰晤士河））：公元43年夏，帝國以第二奧古斯塔、第十四孳生…。我1000年列裝，又長又窄的騎士盾，能遮住整個身體，也能讓騎兵把盾固定在臂上。又長又窄的騎士盾，能遮住整個身體，也能讓，唔使你教。"
+      }
+     ]
+    },
+    {
+     "id": "war-1922-愛爾蘭內戰",
+     "title": "愛爾蘭內戰",
+     "war": {
+      "name": "愛爾蘭內戰",
+      "year": 1922,
+      "month": 6,
+      "theater": "愛爾蘭",
+      "brief": "愛爾蘭內戰於1922年6月爆發，反對《英愛條約》的國民軍與支持條約的自由邦軍在愛爾蘭交戰，戰線涵蓋都柏林、科克及德羅赫達等地。別丹步槍（Berdan rifle）於1866年列裝，是蘇俄陸軍制式步槍，亦為愛爾蘭國民軍使用的步兵裝備。",
+      "dossier": "dossiers/1922-35ec0cd498.json"
+     },
+     "rounds": [
+      {
+       "id": "愛爾蘭內戰#lion",
+       "name": "雄獅",
+       "weapon": "HMS Lion",
+       "year": 1912,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/lion.jpg",
+       "text": "愛爾蘭內戰（1922，愛爾蘭）：》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1912年列裝，戰巡的賭注是速度換裝甲。比蒂的戰巡旗艦，你自己衡量。"
+      },
+      {
+       "id": "愛爾蘭內戰#derff",
+       "name": "德弗林格",
+       "weapon": "SMS Derfflinger",
+       "year": 1914,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/derff.jpg",
+       "text": "愛爾蘭內戰嗰場，》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1914年列裝，同一天，幾艘英國戰巡死於彈藥庫，不是死於慢慢掉光的船體輪廓。雄獅 你就係靠把口贏。德國戰列巡洋艦，我唔會再講多一遍。"
+      },
+      {
+       "id": "愛爾蘭內戰#warspite",
+       "name": "厭戰",
+       "weapon": "HMS Warspite",
+       "year": 1915,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/warspite.jpg",
+       "text": "@德弗林格 你要鬥就鬥數。愛爾蘭內戰喺愛爾蘭，》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1915年嘅長壽來自現代化改裝與還能開的輪機，攞去出。伊莉莎白女王級，呢點係史書寫嘅。"
+      },
+      {
+       "id": "愛爾蘭內戰#fokker",
+       "name": "福克 E",
+       "weapon": "Fokker E.III",
+       "year": 1915,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/fokker.jpg",
+       "text": "我1915年列裝，1915 年的優勢很短，協約國很快有對策。愛爾蘭內戰嘅事我知：》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。厭戰 你講得啱又點？射過螺旋槳的機槍同步，你唔服都得。"
+      },
+      {
+       "id": "愛爾蘭內戰#mark1",
+       "name": "馬克 I",
+       "weapon": "Mark I",
+       "year": 1916,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/mark1.jpg",
+       "text": "愛爾蘭內戰（1922，愛爾蘭）：》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1916年列裝，到達敵陣前，機械故障淘汰的數量不比砲火少。1916 年 9 月索姆河首次投入，唔使你教。"
+      },
+      {
+       "id": "愛爾蘭內戰#nieuport",
+       "name": "紐波特",
+       "weapon": "Nieuport 17",
+       "year": 1916,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/nieuport.jpg",
+       "text": "@馬克 I 你講愛爾蘭內戰就唔好淨講大話。》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1916年嘅空戰此時開始決定砲兵觀察員能不能活著回報彈著，唔係講出嚟聽。1916 年西線常見的協約國戰鬥機，你記住就得。"
+      },
+      {
+       "id": "愛爾蘭內戰#spad",
+       "name": "斯巴德",
+       "weapon": "SPAD S.XIII",
+       "year": 1917,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/spad.jpg",
+       "text": "講愛爾蘭內戰？》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。紐波特 話就當咗我唔知。我1917年列裝，空戰開始決定地面砲兵能不能活著觀察。協約國後期主力戰鬥機之一，冇得爭。"
+      },
+      {
+       "id": "愛爾蘭內戰#thompson",
+       "name": "湯普森",
+       "weapon": "M1928 Thompson",
+       "year": 1921,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/thompson.jpg",
+       "text": "我1921年列裝，二戰由陸戰隊與傘兵大量使用，重而且貴。愛爾蘭內戰嗰年喺愛爾蘭開打，》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。斯巴德，你話我冇份？0.45 衝鋒槍，講完算數。"
+      },
+      {
+       "id": "愛爾蘭內戰#akagi",
+       "name": "赤城",
+       "weapon": "IJN Akagi",
+       "year": 1927,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/akagi.jpg",
+       "text": "湯普森 上一段我唔認。愛爾蘭內戰（1922，愛爾蘭）》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1927年嘅珍珠港的攻擊核心之一，中途島被無畏式命中，誘爆與火災導致沉沒先算數。由戰巡艦體改建的航艦，你自己衡量。"
+      },
+      {
+       "id": "愛爾蘭內戰#wzor",
+       "name": "波軍步兵",
+       "weapon": "kbk wz. 29",
+       "year": 1929,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/wzor.jpg",
+       "text": "愛爾蘭內戰嗰場，》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1929年列裝，1939 年的問題不是勇敢，是對手的空地協同與時間。赤城 你就係靠把口贏。波蘭以毛瑟系統生產的步槍，我唔會再講多一遍。"
+      },
+      {
+       "id": "愛爾蘭內戰#mosin",
+       "name": "莫辛班",
+       "weapon": "Mosin-Nagant M1891/30",
+       "year": 1930,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/mosin.jpg",
+       "text": "@波軍步兵 你要鬥就鬥數。愛爾蘭內戰喺愛爾蘭，》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1930年嘅人力是資源，也是消耗，攞去出。蘇聯及多國使用的舊式步槍，便宜、耐用、數，呢點係史書寫嘅。"
+      },
+      {
+       "id": "愛爾蘭內戰#tk3",
+       "name": "TK-3",
+       "weapon": "TK-3",
+       "year": 1931,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/tk3.jpg",
+       "text": "我1931年列裝，1939 年面對德軍時，偵察不等於防線。愛爾蘭內戰嘅事我知：》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。莫辛班 你講得啱又點？波蘭超輕偵察車，機槍為主，你唔服都得。"
+      },
+      {
+       "id": "愛爾蘭內戰#t26",
+       "name": "T-26",
+       "weapon": "T-26",
+       "year": 1931,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/t26.jpg",
+       "text": "愛爾蘭內戰（1922，愛爾蘭）：》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1931年列裝，西班牙內戰與諾門罕的主力輕坦。維克斯 6 噸的蘇聯發展型，唔使你教。"
+      },
+      {
+       "id": "愛爾蘭內戰#p26",
+       "name": "P-26",
+       "weapon": "Boeing P-26 Peashooter",
+       "year": 1932,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/p26.jpg",
+       "text": "@T-26 你講愛爾蘭內戰就唔好淨講大話。》的國民軍與支持條約的自由邦軍在愛爾蘭交戰…。我1932年嘅孤立主義時期的家底就是這個速度，唔係講出嚟聽。美軍第一種全金屬單翼戰鬥機，到二戰爆發已，你記住就得。"
+      }
+     ]
+    },
+    {
+     "id": "war-1991-十日戰爭",
+     "title": "十日戰爭",
+     "war": {
+      "name": "十日戰爭",
+      "year": 1991,
+      "month": 7,
+      "theater": "斯洛維尼亞",
+      "brief": "十日戰爭於1991年7月在斯洛維尼亞爆發，斯洛維尼亞地方防衛軍與南斯拉夫人民軍交戰，十日後斯洛維尼亞取得獨立。裝備方面，德國陸軍於1850年列裝線膛砲（Muzzle-loading field gun），屬當時野戰砲兵，用於火力支援。",
+      "dossier": "dossiers/1991-abd670b55f.json"
+     },
+     "rounds": [
+      {
+       "id": "十日戰爭#m51",
+       "name": "M51 超級謝爾曼",
+       "weapon": "M51 Super Sherman",
+       "year": 1962,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/m51.jpg",
+       "text": "十日戰爭（1991，斯洛維尼亞）：洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我1962年列裝，它是二戰底盤的戰後生命，不是 1948 年的裝備。以色列以謝爾曼車體改裝法制 105 公厘，我唔會再講多一遍。"
+      },
+      {
+       "id": "十日戰爭#m16",
+       "name": "M16",
+       "weapon": "M16",
+       "year": 1964,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/m16.jpg",
+       "text": "@M51 超級謝爾曼 你要鬥就鬥數。十日戰爭喺斯洛維尼亞，洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我1964年嘅越戰初期的卡彈來自保養與彈藥，不是口徑本身有魔法，攞去出。小口徑高速彈，呢點係史書寫嘅。"
+      },
+      {
+       "id": "十日戰爭#leopard1",
+       "name": "豹 1",
+       "weapon": "Leopard 1",
+       "year": 1965,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/leopard1.jpg",
+       "text": "我1965年列裝，西德選擇火力與機動，不跟重甲競賽。十日戰爭嘅事我知：洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。M16 你講得啱又點？105 毫米 L7，你唔服都得。"
+      },
+      {
+       "id": "十日戰爭#pkm",
+       "name": "PKM",
+       "weapon": "PKM",
+       "year": 1969,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/pkm.jpg",
+       "text": "十日戰爭（1991，斯洛維尼亞）：洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我1969年列裝，班組支援火力，靠彈鏈而不是彈匣。7.62 毫米通用機槍，唔使你教。"
+      },
+      {
+       "id": "十日戰爭#ohio",
+       "name": "俄亥俄級",
+       "weapon": "Ohio-class SSBN",
+       "year": 1981,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/ohio.jpg",
+       "text": "@PKM 你講十日戰爭就唔好淨講大話。洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我1981年嘅遊戲不模擬核爆，唔係講出嚟聽。彈道飛彈潛艦，你記住就得。"
+      },
+      {
+       "id": "十日戰爭#su27",
+       "name": "蘇-27",
+       "weapon": "Su-27",
+       "year": 1985,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/su27.jpg",
+       "text": "講十日戰爭？洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。俄亥俄級 話就當咗我唔知。我1985年列裝，為對付 F-15 的航程與雷達，不是對地主力。遠程制空，冇得爭。"
+      },
+      {
+       "id": "十日戰爭#burke",
+       "name": "伯克級",
+       "weapon": "Arleigh Burke",
+       "year": 1991,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/burke.jpg",
+       "text": "我1991年列裝，防空與巡弋飛彈是主武力，不是艦砲對決。十日戰爭嗰年喺斯洛維尼亞開打，洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。蘇-27，你話我冇份？神盾驅逐艦，講完算數。"
+      },
+      {
+       "id": "十日戰爭#m4carbine",
+       "name": "M4",
+       "weapon": "M4 carbine",
+       "year": 1994,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/m4carbine.jpg",
+       "text": "伯克級 上一段我唔認。十日戰爭（1991，斯洛維尼亞）洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我1994年嘅短管方便車內與城鎮，射程換機動先算數。M16 的卡賓型，你自己衡量。"
+      },
+      {
+       "id": "十日戰爭#qbz95",
+       "name": "95 式",
+       "weapon": "QBZ-95",
+       "year": 1995,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/qbz95.jpg",
+       "text": "十日戰爭嗰場，洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我1995年列裝，1997 年以後成為解放軍主要步枪之一。M4 你就係靠把口贏。5.8 毫米無托步槍，我唔會再講多一遍。"
+      },
+      {
+       "id": "十日戰爭#type99",
+       "name": "99 式",
+       "weapon": "ZTZ-99",
+       "year": 1999,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/type99.jpg",
+       "text": "@95 式 你要鬥就鬥數。十日戰爭喺斯洛維尼亞，洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我1999年嘅解放軍第三代主力，不是抗戰的九五式，攞去出。125 毫米滑膛，呢點係史書寫嘅。"
+      },
+      {
+       "id": "十日戰爭#type052d",
+       "name": "驅逐艦 052D",
+       "weapon": "Type 052D",
+       "year": 2014,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/type052d.jpg",
+       "text": "我2014年列裝，區域防空，垂發是主要彈艙。十日戰爭嘅事我知：洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。99 式 你講得啱又點？有源相控陣驅逐艦，你唔服都得。"
+      },
+      {
+       "id": "十日戰爭#f35",
+       "name": "閃電 II",
+       "weapon": "F-35",
+       "year": 2015,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f35.jpg",
+       "text": "十日戰爭（1991，斯洛維尼亞）：洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我2015年列裝，它貴，維修工時也算進戰鬥力。低可探測性與感測器融合，唔使你教。"
+      },
+      {
+       "id": "十日戰爭#j20",
+       "name": "殲-20",
+       "weapon": "殲-20",
+       "year": 2017,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/j20.jpg",
+       "text": "@閃電 II 你講十日戰爭就唔好淨講大話。洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。我2017年嘅紙面外形不能代替掛載、數量、飛手和地面體系，唔係講出嚟聽。中國列裝的低可探測戰鬥機，你記住就得。"
+      },
+      {
+       "id": "十日戰爭#xq58",
+       "name": "女武神",
+       "weapon": "XQ-58A Valkyrie",
+       "year": 2019,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/xq58.jpg",
+       "text": "講十日戰爭？洛維尼亞地方防衛軍與南斯拉夫人民軍交戰…。殲-20 話就當咗我唔知。我2019年列裝，它不是會自己決定開火的完成體。2019 年已試飛的僚機驗證機，冇得爭。"
+      }
+     ]
+    },
+    {
+     "id": "war-2004-2004年海地內戰",
+     "title": "2004年海地內戰",
+     "war": {
+      "name": "2004年海地內戰",
+      "year": 2004,
+      "month": 2,
+      "theater": "海地北部",
+      "brief": "2004年海地內戰為維基戰爭列表所列衝突，起於2004年2月海地北部的武裝起事。叛軍攻占戈納伊夫等城鎮，戰事擴展至太子港，政府軍與叛軍對峙，軍政秩序因而震盪。條目裝備為英國蒸汽鐵甲艦（Steam ironclad，1865年），是蒸汽動力與鐵甲防護並用的水面軍艦。",
+      "dossier": "dossiers/2004-cf25bc98b9.json"
+     },
+     "rounds": [
+      {
+       "id": "2004年海地內戰#su27",
+       "name": "蘇-27",
+       "weapon": "Su-27",
+       "year": 1985,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/su27.jpg",
+       "text": "2004年海地內戰（2004，海地北部）：年2月海地北部的武裝起事。我1985年列裝，為對付 F-15 的航程與雷達，不是對地主力。遠程制空，呢點係史書寫嘅。"
+      },
+      {
+       "id": "2004年海地內戰#burke",
+       "name": "伯克級",
+       "weapon": "Arleigh Burke",
+       "year": 1991,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/burke.jpg",
+       "text": "我1991年列裝，防空與巡弋飛彈是主武力，不是艦砲對決。2004年海地內戰嘅事我知：年2月海地北部的武裝起事。蘇-27 你講得啱又點？神盾驅逐艦，你唔服都得。"
+      },
+      {
+       "id": "2004年海地內戰#m4carbine",
+       "name": "M4",
+       "weapon": "M4 carbine",
+       "year": 1994,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/m4carbine.jpg",
+       "text": "2004年海地內戰（2004，海地北部）：年2月海地北部的武裝起事。我1994年列裝，短管方便車內與城鎮，射程換機動。M16 的卡賓型，唔使你教。"
+      },
+      {
+       "id": "2004年海地內戰#qbz95",
+       "name": "95 式",
+       "weapon": "QBZ-95",
+       "year": 1995,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/qbz95.jpg",
+       "text": "@M4 你講2004年海地內戰就唔好淨講大話。年2月海地北部的武裝起事。我1995年嘅1997 年以後成為解放軍主要步枪之一，唔係講出嚟聽。5.8 毫米無托步槍，你記住就得。"
+      },
+      {
+       "id": "2004年海地內戰#type99",
+       "name": "99 式",
+       "weapon": "ZTZ-99",
+       "year": 1999,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/type99.jpg",
+       "text": "講2004年海地內戰？年2月海地北部的武裝起事。95 式 話就當咗我唔知。我1999年列裝，解放軍第三代主力，不是抗戰的九五式。125 毫米滑膛，冇得爭。"
+      },
+      {
+       "id": "2004年海地內戰#hk416",
+       "name": "HK416",
+       "weapon": "HK416",
+       "year": 2004,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/hk416.jpg",
+       "text": "我2004年列裝，多國特種部隊列裝，不是全民兵主力。2004年海地內戰嗰年喺海地北部開打，年2月海地北部的武裝起事。99 式，你話我冇份？短行程活塞的 5.56 卡賓槍，講完算數。"
+      },
+      {
+       "id": "2004年海地內戰#himars",
+       "name": "海馬斯",
+       "weapon": "M142 HIMARS",
+       "year": 2005,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/himars.jpg",
+       "text": "HK416 上一段我唔認。2004年海地內戰（2004，海地北部）年2月海地北部的武裝起事。我2005年嘅它吃的是座標、彈藥和會不會被反砲兵找到，不是口號先算數。輪式多管火箭，你自己衡量。"
+      },
+      {
+       "id": "2004年海地內戰#f22",
+       "name": "猛禽",
+       "weapon": "F-22 Raptor",
+       "year": 2005,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f22.jpg",
+       "text": "2004年海地內戰嗰場，年2月海地北部的武裝起事。我2005年列裝，低可探測與超音速巡航，產量少。海馬斯 你就係靠把口贏。2005 年形成初始作戰能力，我唔會再講多一遍。"
+      },
+      {
+       "id": "2004年海地內戰#mq9",
+       "name": "收割者",
+       "weapon": "MQ-9 Reaper",
+       "year": 2007,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/mq9.jpg",
+       "text": "@猛禽 你要鬥就鬥數。2004年海地內戰喺海地北部，年2月海地北部的武裝起事。我2007年嘅鏈路斷了，它就不是武器，攞去出。遠端駕駛的察打無人機，呢點係史書寫嘅。"
+      },
+      {
+       "id": "2004年海地內戰#type052d",
+       "name": "驅逐艦 052D",
+       "weapon": "Type 052D",
+       "year": 2014,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/type052d.jpg",
+       "text": "我2014年列裝，區域防空，垂發是主要彈艙。2004年海地內戰嘅事我知：年2月海地北部的武裝起事。收割者 你講得啱又點？有源相控陣驅逐艦，你唔服都得。"
+      },
+      {
+       "id": "2004年海地內戰#f35",
+       "name": "閃電 II",
+       "weapon": "F-35",
+       "year": 2015,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/f35.jpg",
+       "text": "2004年海地內戰（2004，海地北部）：年2月海地北部的武裝起事。我2015年列裝，它貴，維修工時也算進戰鬥力。低可探測性與感測器融合，唔使你教。低可探測性與感測器融合，講完算數。"
+      },
+      {
+       "id": "2004年海地內戰#j20",
+       "name": "殲-20",
+       "weapon": "殲-20",
+       "year": 2017,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/j20.jpg",
+       "text": "@閃電 II 你講2004年海地內戰就唔好淨講大話。年2月海地北部的武裝起事。我2017年嘅紙面外形不能代替掛載、數量、飛手和地面體系，唔係講出嚟聽。中國列裝的低可探測戰鬥機，你記住就得。中國列裝的低可探測戰鬥機，講完算數。"
+      },
+      {
+       "id": "2004年海地內戰#xq58",
+       "name": "女武神",
+       "weapon": "XQ-58A Valkyrie",
+       "year": 2019,
+       "yearBasis": "service_entry",
+       "portrait": "portraits/xq58.jpg",
+       "text": "講2004年海地內戰？年2月海地北部的武裝起事。殲-20 話就當咗我唔知。我2019年列裝，它不是會自己決定開火的完成體。2019 年已試飛的僚機驗證機，冇得爭。2019 年已試飛的僚機驗證機，講完算數。"
       }
      ]
     }
