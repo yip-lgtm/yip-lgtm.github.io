@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-23",
+ "generated_utc": "2026-12-24",
  "reports": [
+  {
+   "stamp": "2026-12-24",
+   "title_zh": "兩條傳動失效鏈困住一支機隊：V-22 離合器硬接合與齒輪鋼夾雜，為何修復要排到二零三三年",
+   "title_en": "Two drivetrain failure chains trap a fleet: V-22 hard clutch engagements and gear-steel inclusions, and why the fix queues until 2033",
+   "url": "/R&D/reports/2026-12-24.html",
+   "cjk": 9240,
+   "bytes": 65006,
+   "sources": 10,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-23",
    "title_zh": "買到飛機不等於飛得起：F-35 可用率跌至百分之四十四，瓶頸在 F135 維修吞吐、備件與冷卻熱負荷",
