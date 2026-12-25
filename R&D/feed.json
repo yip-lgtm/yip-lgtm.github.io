@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-24",
+ "generated_utc": "2026-12-25",
  "reports": [
+  {
+   "stamp": "2026-12-25",
+   "title_zh": "彈匣深度唔係格數，係相對運動與裝填節拍——Mk 41 垂發海上再裝填 TRAM 證明咗原理，未證明三本帳",
+   "title_en": "Magazine depth is not cell count but relative motion and reload tempo—Mk 41 at-sea TRAM proved the principle, not the three ledgers",
+   "url": "/R&D/reports/2026-12-25.html",
+   "cjk": 9330,
+   "bytes": 67209,
+   "sources": 10,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-24",
    "title_zh": "兩條傳動失效鏈困住一支機隊：V-22 離合器硬接合與齒輪鋼夾雜，為何修復要排到二零三三年",

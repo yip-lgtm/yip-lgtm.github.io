@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="42" font-size="26" font-weight="bold" fill="#123">圖1 時間帳：裝填節拍與返港航程 / Fig.1 Time ledgers: reload tempo and transit</text>
+<text x="40" y="72" font-size="16" fill="#456">假設：碼頭每格0.5小時外推（本報告換算）/ Assumption: 0.5 h/cell pier rate extrapolated (report arithmetic)</text>
+<text x="40" y="112" font-size="19" font-weight="bold" fill="#123">A. 裝填小時 / Reload hours</text>
+<text x="40" y="156" font-size="15" fill="#222">補24格 單隊/24 cells, 1 team</text>
+<rect x="330" y="140" width="84" height="22" fill="#2e6f9e"/>
+<text x="424" y="156" font-size="15" font-weight="bold">12 h</text>
+<text x="40" y="192" font-size="15" fill="#222">補24格 並行/24 cells, 2 teams</text>
+<rect x="330" y="176" width="42" height="22" fill="#7fb3d5"/>
+<text x="382" y="192" font-size="15" font-weight="bold">6 h</text>
+<text x="40" y="228" font-size="15" fill="#222">補48格 單隊/48 cells, 1 team</text>
+<rect x="330" y="212" width="168" height="22" fill="#2e6f9e"/>
+<text x="508" y="228" font-size="15" font-weight="bold">24 h</text>
+<text x="40" y="264" font-size="15" fill="#222">補48格 並行/48 cells, 2 teams</text>
+<rect x="330" y="248" width="84" height="22" fill="#7fb3d5"/>
+<text x="424" y="264" font-size="15" font-weight="bold">12 h</text>
+<text x="40" y="300" font-size="15" fill="#222">補96格 單隊/96 cells, 1 team</text>
+<rect x="330" y="284" width="336" height="22" fill="#b03a2e"/>
+<text x="676" y="300" font-size="15" font-weight="bold">48 h</text>
+<text x="40" y="336" font-size="15" fill="#222">補96格 並行/96 cells, 2 teams</text>
+<rect x="330" y="320" width="168" height="22" fill="#e5989b"/>
+<text x="508" y="336" font-size="15" font-weight="bold">24 h</text>
+<line x1="330" y1="132" x2="330" y2="356" stroke="#999"/>
+<line x1="400" y1="132" x2="400" y2="356" stroke="#e67e22" stroke-dasharray="5 4"/>
+<text x="406" y="128" font-size="14" fill="#e67e22">10 h 標準 onload</text>
+<text x="40" y="374" font-size="19" font-weight="bold" fill="#123">B. 往返航程（日，未計裝填/等泊）/ Round-trip transit (days, excl. loading/waiting)</text>
+<text x="40" y="404" font-size="15" fill="#222">蘇達灣約1,900英里 20節/Souda ~1,900 mi, 20 kt</text>
+<rect x="430" y="388" width="262.2" height="22" fill="#2e6f9e"/>
+<text x="702.2" y="404" font-size="15" font-weight="bold">6.9 d</text>
+<text x="40" y="440" font-size="15" fill="#222">蘇達灣 15節/Souda, 15 kt</text>
+<rect x="430" y="424" width="349.59999999999997" height="22" fill="#7fb3d5"/>
+<text x="789.5999999999999" y="440" font-size="15" font-weight="bold">9.2 d</text>
+<text x="40" y="476" font-size="15" fill="#222">巴林約2,500英里 20節/Bahrain ~2,500 mi, 20 kt</text>
+<rect x="430" y="460" width="345.8" height="22" fill="#b03a2e"/>
+<text x="785.8" y="476" font-size="15" font-weight="bold">9.1 d</text>
+<text x="40" y="512" font-size="15" fill="#222">巴林 15節/Bahrain, 15 kt</text>
+<rect x="430" y="496" width="459.8" height="22" fill="#e5989b"/>
+<text x="899.8" y="512" font-size="15" font-weight="bold">12.1 d</text>
+<text x="40" y="546" font-size="14" fill="#456">航線為報道推測、海軍未確認裝彈地點 / Routes are reported inference; Navy has not confirmed reload ports</text>
+</svg>
