@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#111827"/>
+<text x="40" y="45" fill="#f8fafc" font-size="26" font-family="sans-serif">亂序施工 × 單一供應商：延誤傳導鏈</text>
+<g font-family="sans-serif" font-size="16" fill="#111827" text-anchor="middle">
+<rect x="30" y="90" width="200" height="90" rx="10" fill="#fca5a5"/><text x="130" y="125">渦輪發電機遲逾2年</text><text x="130" y="150" font-size="13">合同2021-11→2025初</text>
+<rect x="270" y="90" width="200" height="90" rx="10" fill="#fcd34d"/><text x="370" y="125">艦艏遲到</text><text x="370" y="150" font-size="13">原定2025-05 實際2025-11</text>
+<rect x="510" y="90" width="200" height="90" rx="10" fill="#fcd34d"/><text x="610" y="125">設計產品缺指示</text><text x="610" y="150" font-size="13">缺電氣/管路開孔</text>
+<rect x="750" y="90" width="180" height="90" rx="10" fill="#fca5a5"/><text x="840" y="125">亂序施工</text><text x="840" y="150" font-size="13">機艙重排</text>
+<rect x="510" y="250" width="200" height="90" rx="10" fill="#f87171"/><text x="610" y="285">大量返工</text><text x="610" y="310" font-size="13">佔用焊工/熟工</text>
+<rect x="270" y="250" width="200" height="90" rx="10" fill="#93c5fd"/><text x="370" y="285">兩廠+70%單一來源</text><text x="370" y="310" font-size="13">無替代產能對沖</text>
+<rect x="30" y="250" width="200" height="90" rx="10" fill="#c4b5fd"/><text x="130" y="285">優先級再分配</text><text x="130" y="310" font-size="13">Virginia半速 首10艘+3年</text>
+<rect x="270" y="400" width="420" height="80" rx="10" fill="#f8fafc"/><text x="480" y="432">首艦18+個月 / 成本+$11.7bn (+9%)</text><text x="480" y="458" font-size="13">Ohio 2027起退役 → 2031首次巡邏窗口受壓</text>
+</g>
+<g stroke="#e5e7eb" stroke-width="3" marker-end="url(#a)"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6" fill="#e5e7eb"/></marker></defs>
+<line x1="230" y1="135" x2="265" y2="135"/><line x1="470" y1="135" x2="505" y2="135"/><line x1="710" y1="135" x2="745" y2="135"/>
+<line x1="840" y1="180" x2="660" y2="245"/><line x1="510" y1="295" x2="475" y2="295"/><line x1="270" y1="295" x2="235" y2="295"/>
+<line x1="130" y1="340" x2="330" y2="395"/></g>
+<text x="40" y="520" fill="#94a3b8" font-size="13" font-family="sans-serif">來源: GAO-27-109418; CRS R41129 (GAO 2025評估轉引); USNI 2025-11-20 / 2026-02-11</text>
+</svg>
