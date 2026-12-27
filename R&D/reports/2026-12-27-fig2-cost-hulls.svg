@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#0f172a"/>
+<text x="40" y="45" fill="#f8fafc" font-size="25" font-family="sans-serif">星座級：成本帳與艦數帳</text>
+<text x="40" y="75" fill="#94a3b8" font-size="15" font-family="sans-serif">前10艦平均（2020年美元）：海軍 8.7億 vs CBO 約12.3億（+約41%）；首艦 CBO 16億</text>
+<g font-family="sans-serif" font-size="16">
+<rect x="80" y="105" width="348" height="32" fill="#22c55e"/><text x="438" y="127" fill="#e2e8f0">海軍 $0.87bn/艦</text>
+<rect x="80" y="150" width="492" height="32" fill="#f59e0b"/><text x="582" y="172" fill="#e2e8f0">CBO $1.23bn/艦</text>
+<rect x="80" y="195" width="640" height="32" fill="#ef4444"/><text x="730" y="217" fill="#e2e8f0">首艦 $1.6bn</text>
+</g>
+<text x="40" y="280" fill="#f8fafc" font-size="20" font-family="sans-serif">艦數：計劃至少20 → 已採購6 → 取消4 → 餘2審查中；首艦2025-11約12%完成</text>
+<g font-family="sans-serif" font-size="15" fill="#e2e8f0">
+<rect x="80" y="305" width="640" height="30" fill="#38bdf8"/><text x="730" y="326">20 計劃</text>
+<rect x="80" y="350" width="192" height="30" fill="#f59e0b"/><text x="282" y="371">6 已採購（選項值逾$3.4bn）</text>
+<rect x="80" y="395" width="64" height="30" fill="#ef4444"/><text x="154" y="416">2 餘下審查中（取消4）</text>
+</g>
+<text x="40" y="470" fill="#fbbf24" font-size="16" font-family="sans-serif">交付：合同 2026-04 → 2029-04（遲36個月）；單艦價實質 +29%（2023–2026, CBO）</text>
+<text x="40" y="505" fill="#94a3b8" font-size="13" font-family="sans-serif">來源: CBO 2020-10; CBO 2026-04-22證詞; CRS R44972; GAO-26-109068. 選項值為承諾額, 非已支出.</text>
+</svg>

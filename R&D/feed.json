@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-26",
+ "generated_utc": "2026-12-27",
  "reports": [
+  {
+   "stamp": "2026-12-27",
+   "title_zh": "母型設計唔等於成熟設計——星座級護衛艦共同性跌穿一成半、重量漲近一成三，二十艦計劃點解縮到兩艦審查",
+   "title_en": "A parent design is not a mature design—how Constellation commonality fell below 15 percent, weight grew nearly 13 percent, and a 20-ship plan shrank to two hulls under review",
+   "url": "/R&D/reports/2026-12-27.html",
+   "cjk": 9108,
+   "bytes": 54947,
+   "sources": 10,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-26",
    "title_zh": "十八個月唔係一個零件遲到，係亂序施工乘上單一供應商——哥倫比亞級首艦為何加速後仍未追回合同",

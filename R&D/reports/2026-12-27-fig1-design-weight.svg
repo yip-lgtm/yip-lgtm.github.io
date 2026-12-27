@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#0f172a"/>
+<text x="40" y="45" fill="#f8fafc" font-size="25" font-family="sans-serif">星座級：設計完成率三本帳與重量增長</text>
+<text x="40" y="75" fill="#94a3b8" font-size="15" font-family="sans-serif">功能設計：92%（2023-08 舊指標）→ 70%（2024-12 重構指標）→ 87%（2025-09 仍未完成）</text>
+<g font-family="sans-serif" font-size="16">
+<rect x="80" y="105" width="552" height="32" fill="#64748b"/><text x="642" y="127" fill="#e2e8f0">92% 舊指標</text>
+<rect x="80" y="150" width="420" height="32" fill="#f59e0b"/><text x="510" y="172" fill="#e2e8f0">70% 重構後</text>
+<rect x="80" y="195" width="522" height="32" fill="#38bdf8"/><text x="612" y="217" fill="#e2e8f0">87% 2025-09</text>
+</g>
+<text x="40" y="280" fill="#f8fafc" font-size="20" font-family="sans-serif">重量：滿載排水量約 7,300–7,400 噸 → 接近 8,000 噸；增長 759 公噸（近 13%）</text>
+<g font-family="sans-serif" font-size="15" fill="#e2e8f0">
+<rect x="80" y="305" width="584" height="30" fill="#22c55e"/><text x="674" y="326">約7,300噸</text>
+<rect x="80" y="350" width="640" height="30" fill="#ef4444"/><text x="730" y="371">近8,000噸</text>
+</g>
+<text x="40" y="425" fill="#fbbf24" font-size="16" font-family="sans-serif">【推論】排水量 +13%：同速功率約 +8.5%；同功率航速約 -2.7%（P ∝ Δ^2/3 · v^3）</text>
+<text x="40" y="460" fill="#e2e8f0" font-size="16" font-family="sans-serif">共同性：約 85% → 低於 15%（跌逾 70 個百分點）</text>
+<text x="40" y="505" fill="#94a3b8" font-size="13" font-family="sans-serif">來源: GAO-24-106546; CRS R44972 (2026-01-20, 轉引 GAO 2025-06); GAO-26-109068. 92%與70%指標不同, 不可讀作倒退.</text>
+</svg>
