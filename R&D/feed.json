@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-27",
+ "generated_utc": "2026-12-28",
  "reports": [
+  {
+   "stamp": "2026-12-28",
+   "title_zh": "自適應循環引擎第三氣流——百分之二十五省油、百分之三十航程、雙倍冷卻三本帳點解兌現唔到 F-35、又趕唔上 F-47 首飛",
+   "title_en": "The adaptive-cycle third stream—why 25 percent fuel saving, 30 percent range and doubled cooling never reached the F-35 and may miss the F-47 first flight",
+   "url": "/R&D/reports/2026-12-28.html",
+   "cjk": 9689,
+   "bytes": 63995,
+   "sources": 11,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-27",
    "title_zh": "母型設計唔等於成熟設計——星座級護衛艦共同性跌穿一成半、重量漲近一成三，二十艦計劃點解縮到兩艦審查",

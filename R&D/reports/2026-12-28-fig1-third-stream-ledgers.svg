@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="1100" height="620" fill="#f7f5ef"/>
+<text x="40" y="45" font-size="28" font-family="sans-serif" font-weight="bold" fill="#1a2a3a">圖解一　第三氣流三本帳：定義、任務、半徑</text>
+<text x="40" y="78" font-size="16" font-family="sans-serif" fill="#555">廠商估計與推論換算分開標示；半徑為官方圖表數字</text>
+<!-- panel A -->
+<text x="40" y="125" font-size="19" font-family="sans-serif" font-weight="bold" fill="#1a2a3a">甲　「效率升百分之二十五」的定義敏感度（航程因子）</text>
+<rect x="40" y="145" width="300" height="34" fill="#2e6f8e"/><text x="350" y="168" font-size="16" font-family="sans-serif">SFC 跌 25% → 航程 +33.3%【推論】</text>
+<rect x="40" y="190" width="225" height="34" fill="#7fb3c8"/><text x="275" y="213" font-size="16" font-family="sans-serif">效率升 25%（SFC 跌 20%）→ +25%【推論】</text>
+<rect x="40" y="235" width="270" height="34" fill="#c96f2e"/><text x="320" y="258" font-size="16" font-family="sans-serif">GE 宣稱航程 +30%（廠商估計）</text>
+<!-- panel B -->
+<text x="40" y="320" font-size="19" font-family="sans-serif" font-weight="bold" fill="#1a2a3a">乙　任務敏感度：只有 f 比例燃油在高效模式燒【推論】</text>
+<rect x="40" y="340" width="135" height="30" fill="#2e6f8e"/><text x="185" y="361" font-size="16" font-family="sans-serif">f=0.3 → 總省油約 6–7.5%</text>
+<rect x="40" y="380" width="225" height="30" fill="#4a90a8"/><text x="275" y="401" font-size="16" font-family="sans-serif">f=0.5 → 約 10–12.5%</text>
+<rect x="40" y="420" width="315" height="30" fill="#7fb3c8"/><text x="365" y="441" font-size="16" font-family="sans-serif">f=0.7 → 約 14–17.5%</text>
+<!-- panel C -->
+<text x="40" y="500" font-size="19" font-family="sans-serif" font-weight="bold" fill="#1a2a3a">丙　作戰半徑對照（海里，空軍圖表）</text>
+<rect x="40" y="518" width="295" height="26" fill="#8a8d8f"/><text x="345" y="537" font-size="16" font-family="sans-serif">F-22　590</text>
+<rect x="40" y="550" width="335" height="26" fill="#5b7a8c"/><text x="385" y="569" font-size="16" font-family="sans-serif">F-35A　670</text>
+<rect x="40" y="582" width="500" height="26" fill="#c96f2e"/><text x="550" y="601" font-size="16" font-family="sans-serif">F-47　逾 1,000（對 F-22 +69.5%、對 F-35A +49.3%【推論】）</text>
+</svg>
