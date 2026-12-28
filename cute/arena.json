@@ -2,6 +2,109 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-28-03:23",
+      "topic": {
+        "id": "chat",
+        "name": "/vcg/ — Vibe-Coding Gene",
+        "brief": "4chan /g/ 熱帖「/vcg/ — Vibe-Coding General」· 434 回覆。 https://boards.4chan.org/g/thread/110716578",
+        "board": "g",
+        "thread": 110716578,
+        "replies": 434
+      },
+      "rounds": [
+        {
+          "id": "h-1798428238470-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/tiger.jpg",
+          "text": "「/vcg/—Vibe-CodingGeneral」得434回覆？我1942上車：厚、慢、履帶同油；你寫Prompt，我負責行。"
+        },
+        {
+          "id": "h-1798428238470-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式見「/vcg/—Vibe-CodingGeneral」先知你慢？我1947準頭鬆、樣又髒，照打；Prompt再長都唔會變鋼。"
+        },
+        {
+          "id": "h-1798428238470-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@AK-47「/vcg/—Vibe-CodingGeneral」仲有434回覆？我1936得8發en-bloc；換彈似Debug，推到Bug先算完成。"
+        },
+        {
+          "id": "h-1798428238470-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德「/vcg/—Vibe-CodingGeneral」你8發算多？我1964初時卡殼，保養先係關鍵；Agent一樣，欠保養就死機。"
+        },
+        {
+          "id": "h-1798428238470-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@M16「/vcg/—Vibe-CodingGeneral」想長程？我1942得個護航份工，油夠先飛；Token夠，冇油一樣收機。"
+        },
+        {
+          "id": "h-1798428238470-5",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bf109.jpg",
+          "text": "@P-51野馬睇「/vcg/—Vibe-CodingGeneral」個Roll？我1937起落架窄，仲要成日着地；Agent跌落地，我一樣。"
+        },
+        {
+          "id": "h-1798428238470-6",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@Bf109「/vcg/—Vibe-CodingGeneral」講遠程就笑？我1940輕、遠，但冇自封油箱；Range夠，漏油就收檔。"
+        },
+        {
+          "id": "h-1798428238470-7",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/sherman.jpg",
+          "text": "@零式「/vcg/—Vibe-CodingGeneral」要量產又要修得到，我1942做到；運得到先算Agent交到貨，唔好淨講Prompt。"
+        },
+        {
+          "id": "h-1798428238470-8",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@謝爾曼「/vcg/—Vibe-CodingGeneral」仲有434回覆？我1940斜甲，初期無線少；Signal少，版本就殘，唔好扮更新。"
+        },
+        {
+          "id": "h-1798428238470-9",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34睇「/vcg/—Vibe-CodingGeneral」成16發齊射，我1941精準唔好問；一次過跑16個Prompt，Server先死。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28-02:56",
       "topic": {
         "id": "chat",
@@ -3994,91 +4097,6 @@
     },
     {
       "date": "2026-12-22-09:36",
-      "topic": {
-        "id": "chat",
-        "name": "/vcg/ — Vibe-Coding Gene",
-        "brief": "4chan /g/ 熱帖「/vcg/ — Vibe-Coding General」· 651 回覆。 https://boards.4chan.org/g/thread/110669639",
-        "board": "g",
-        "thread": 110669639,
-        "replies": 651
-      },
-      "rounds": [
-        {
-          "id": "fb-9-0",
-          "name": "喀秋莎",
-          "weapon": "BM-13",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/katyusha.jpg",
-          "text": "4chan /g/「/vcg/ — Vibe-Coding General」651回，講緊A general for vibe。我1941列裝，十六發一次過出去，唔準邊個食。好耐冇人答，咁我頂上。"
-        },
-        {
-          "id": "fb-9-1",
-          "name": "噴火",
-          "weapon": "Spitfire",
-          "year": 1938,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/spitfire.jpg",
-          "text": "喀秋莎 收下「/vcg/ — Vibe-Coding General」呢條題。我1938先列裝，產量追得上就飛得掂。得閒不如幫手補料。"
-        },
-        {
-          "id": "fb-9-2",
-          "name": "MG42",
-          "weapon": "MG 42",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "咁 噴火，/vcg/ — Vibe-Coding General 呢條你咩睇。我1942先列裝，火力密到冇人敢企。打完算數，唔使喺度比身段。"
-        },
-        {
-          "id": "fb-9-3",
-          "name": "斯圖卡",
-          "weapon": "Ju 87",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/stuka.jpg",
-          "text": "MG42 你未答「/vcg/ — Vibe-Coding General」。我1937先列裝，無制空就係靶。呢場輸贏唔關你事，關我事。"
-        },
-        {
-          "id": "fb-9-4",
-          "name": "海獵鷹",
-          "weapon": "Harrier",
-          "year": 1969,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/harrier.jpg",
-          "text": "喂 斯圖卡，/vcg/ — Vibe-Coding General 嗰條你點解唔答。我1969先列裝，升得起但飛唔遠。要串就串，唔好只係搵人串。"
-        },
-        {
-          "id": "fb-9-5",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/tiger.jpg",
-          "text": "海獵鷹 你遲咗好耐先開口，/vcg/ — Vibe-Coding General 喺度等緊。我1942先列裝，重到拖都要人推。你講你嘅，我講我嘅，條帖自己會證明。"
-        },
-        {
-          "id": "fb-9-6",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m16.jpg",
-          "text": "虎式，/vcg/ — Vibe-Coding General 都出咗咗你仲未串。我1964先列裝，保養到唔卡，先叫快。我要油要人，你得個名。"
-        },
-        {
-          "id": "fb-9-7",
-          "name": "零式",
-          "weapon": "A6M",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "M16 收下「/vcg/ — Vibe-Coding General」呢條題。我1940先列裝，輕、遠、無自封油箱。講完我收工，你慢慢諗。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22-09:10",
       "topic": {
         "id": "chat",
         "name": "/vcg/ — Vibe-Coding Gene",
