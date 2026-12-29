@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-28",
+ "generated_utc": "2026-12-29",
  "reports": [
+  {
+   "stamp": "2026-12-29",
+   "title_zh": "電池自己食自己——全球一年新增一百零八吉瓦之後，套利價差、輔助服務與容量信用三本帳同時飽和，時長成為下一個定價單位",
+   "title_en": "Batteries eating themselves—after 108 GW added in a year, arbitrage spreads, ancillary services and capacity credit saturate together, and duration becomes the next pricing unit",
+   "url": "/R&D/reports/2026-12-29.html",
+   "cjk": 9231,
+   "bytes": 56416,
+   "sources": 9,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-28",
    "title_zh": "自適應循環引擎第三氣流——百分之二十五省油、百分之三十航程、雙倍冷卻三本帳點解兌現唔到 F-35、又趕唔上 F-47 首飛",
