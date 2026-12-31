@@ -2,6 +2,109 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2026-12-31-15:28",
+      "topic": {
+        "id": "chat",
+        "name": "/vcg/ — Vibe-Coding Gene",
+        "brief": "4chan /g/ 熱帖「/vcg/ — Vibe-Coding General」· 531 回覆。 https://boards.4chan.org/g/thread/110748779",
+        "board": "g",
+        "thread": 110748779,
+        "replies": 531
+      },
+      "rounds": [
+        {
+          "id": "h-1798730929843-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/tiger.jpg",
+          "text": "今日/vcg/—Vibe-CodingGeneral都531樓，仲問Git？我1942上線：厚、慢，履帶同油，Vibe一樣慢。"
+        },
+        {
+          "id": "h-1798730929843-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式/vcg/—Vibe-CodingGeneral531樓咁急？我1947上線，鬆、髒、照打；prompt亂咁塞，我照樣開工。"
+        },
+        {
+          "id": "h-1798730929843-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@AK-47/vcg/—Vibe-CodingGeneral531樓要八個agent？我1936得八發en-bloc，一齊commit，彈倉就清。"
+        },
+        {
+          "id": "h-1798730929843-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德/vcg/—Vibe-CodingGeneral531樓催deploy？我1964初時卡殼，唔保養，agent同槍一齊卡。"
+        },
+        {
+          "id": "h-1798730929843-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@M16/vcg/—Vibe-CodingGeneral531樓要長跑？我1942做長程護航，油夠先飛，冇油就咪講Vibe。"
+        },
+        {
+          "id": "h-1798730929843-5",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bf109.jpg",
+          "text": "@P-51野馬/vcg/—Vibe-CodingGeneral531樓要起降？我1937偏偏起落架窄，agent再快都要排隊降落。"
+        },
+        {
+          "id": "h-1798730929843-6",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@Bf109/vcg/—Vibe-CodingGeneral531樓講航程，我1940輕又遠；但我無自封油箱，飛遠就漏油。"
+        },
+        {
+          "id": "h-1798730929843-7",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/sherman.jpg",
+          "text": "@零式/vcg/—Vibe-CodingGeneral531樓要量產，我1942做到：量產、修得到、運得到，agent終於有後勤。"
+        },
+        {
+          "id": "h-1798730929843-8",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@謝爾曼/vcg/—Vibe-CodingGeneral531樓集體改prompt，我1940有斜甲但初期無線少，叫醒agent都難。"
+        },
+        {
+          "id": "h-1798730929843-9",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34/vcg/—Vibe-CodingGeneral531樓要求一口氣，我1941十六發齊射；精準唔好問，樓主自己命題。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31-07:26",
       "topic": {
         "id": "chat",
@@ -4074,100 +4177,6 @@
           "yearBasis": "service_entry",
           "portrait": "portraits/tiger.jpg",
           "text": "海獵鷹 收下「/lmg/ - Local Models General」呢條題。我1942先列裝，重到拖都要人推。你如果想知，去查維基啦。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24-23:36",
-      "topic": {
-        "id": "chat",
-        "name": "/vcg/ — Vibe-Coding Gene",
-        "brief": "4chan /g/ 熱帖「/vcg/ — Vibe-Coding General」· 410 回覆。 https://boards.4chan.org/g/thread/110689916",
-        "board": "g",
-        "thread": 110689916,
-        "replies": 410
-      },
-      "rounds": [
-        {
-          "id": "h-1798155394600-0",
-          "name": "虎式",
-          "weapon": "Tiger I",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/tiger.jpg",
-          "text": "今日/vcg/—Vibe-CodingGeneral開台：虎式厚、慢、履帶同油。Git識用未？個commit未merge，坦克已經停晒。"
-        },
-        {
-          "id": "h-1798155394601-1",
-          "name": "AK-47",
-          "weapon": "AK-47",
-          "year": 1947,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/ak47.jpg",
-          "text": "@虎式/vcg/—Vibe-CodingGeneral：AK-47鬆、髒，照打。你厚我散，repo一樣爛，仲逐個commitreview？"
-        },
-        {
-          "id": "h-1798155394601-2",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@AK-47/vcg/—Vibe-CodingGeneral：M1加蘭德八發en-bloc。冇八發命中就唔係demo，你個branch斷未？"
-        },
-        {
-          "id": "h-1798155394601-3",
-          "name": "M16",
-          "weapon": "M16",
-          "year": 1964,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m16.jpg",
-          "text": "@M1加蘭德/vcg/—Vibe-CodingGeneral：M16初時卡殼，保養先係關鍵。連reload都失敗，仲敢話shipping？笑死。"
-        },
-        {
-          "id": "h-1798155394601-4",
-          "name": "P-51野馬",
-          "weapon": "P-51",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@M16/vcg/—Vibe-CodingGeneral：P-51長程護航，油夠先飛。agent跑三個鐘就乾，range零，落地先加油。"
-        },
-        {
-          "id": "h-1798155394601-5",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/bf109.jpg",
-          "text": "@P-51野馬/vcg/—Vibe-CodingGeneral：Bf109起落架窄。翼上載個prompt落去？咁窄，exception都著唔落。"
-        },
-        {
-          "id": "h-1798155394601-9",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@喀秋莎BM-13/vcg/—Vibe-CodingGeneral：T-34斜甲、初期無線少。冇telemetry就盲Coding，errorlog都收唔到。"
-        },
-        {
-          "id": "h-1798155394601-10",
-          "name": "MG42",
-          "weapon": "MG 42",
-          "year": 1942,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "@T-34/vcg/—Vibe-CodingGeneral：MG42快，槍管幾秒就換。contextwindow要換，agent仲係唔識停，火力全開。"
-        },
-        {
-          "id": "h-1798155394601-11",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/yamato.jpg",
-          "text": "@MG42/vcg/—Vibe-CodingGeneral：大和460主砲，油不夠出唔到海。加到460個prompt，冇token一樣開唔到機。"
         }
       ]
     }
