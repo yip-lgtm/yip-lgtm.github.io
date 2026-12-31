@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="40" y="45" font-size="26" font-family="sans-serif" font-weight="bold">Phase-out is a GWP threshold, not only an SF6 ban</text>
+<g font-family="sans-serif" font-size="17">
+<rect x="40" y="90" width="880" height="62" fill="#eaf2f8"/><text x="60" y="118">EU ≤24 kV: no F-gas from 2026</text><text x="60" y="142">EU &gt;24–52 kV: no F-gas from 2030</text>
+<rect x="40" y="172" width="880" height="62" fill="#fef3e2"/><text x="60" y="200">EU &gt;52–145 kV, ≤50 kA: GWP ≥1 banned from 2028</text><text x="60" y="224">EU &gt;145 kV or &gt;50 kA: GWP ≥1 banned from 2032</text>
+<rect x="40" y="254" width="880" height="62" fill="#eaf7ee"/><text x="60" y="282">Clean air / vacuum: GWP 0 — passes EU threshold</text><text x="60" y="306">Fluoronitrile blend: about 99% below SF6, still GWP ≫1 — derogation only in EU HV</text>
+<rect x="40" y="336" width="880" height="62" fill="#f3eaf8"/><text x="60" y="364">California: SF6 acquisition phase-out 2025–2033 by voltage / kA</text><text x="60" y="388">Alternative gases remain a compliance route there</text>
+</g>
+<text x="40" y="450" font-size="16" font-family="sans-serif">EU derogation: GWP &lt;1,000 allowed only if procurement draws no / too few compliant bids.</text>
+<text x="40" y="480" font-size="16" font-family="sans-serif">From 2035 EU servicing: reclaimed / recycled SF6 only, with narrow exceptions.</text>
+</svg>

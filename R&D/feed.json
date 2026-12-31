@@ -1,6 +1,16 @@
 {
- "generated_utc": "2026-12-30",
+ "generated_utc": "2026-12-31",
  "reports": [
+  {
+   "stamp": "2026-12-31",
+   "title_zh": "六氟化硫淘汰不是換一種氣體——一萬二千七百噸存量、百分之一洩漏與全球暖化潛勢大於一的禁令，三本帳證明真正的約束是存量與門檻而非新設備",
+   "title_en": "Phasing out SF6 is not swapping one gas for another—12,700 tonnes of stock, one-percent leakage and a GWP-of-one ban show the binding constraints are stock and threshold, not new equipment",
+   "url": "/R&D/reports/2026-12-31.html",
+   "cjk": 9102,
+   "bytes": 63735,
+   "sources": 11,
+   "gate_pass": true
+  },
   {
    "stamp": "2026-12-30",
    "title_zh": "併網排隊不是排隊，是篩選——二千零六十一吉瓦存量、百分之十三完成率與每千瓦五百九十九美元的退出帳，三本帳證明隊列量度的是廉價期權而非未來供應",
