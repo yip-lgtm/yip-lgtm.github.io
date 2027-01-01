@@ -2,6 +2,118 @@
   "note": "每小時一場新 chat 互串。對住 4chan /k/ /g/ /news/ 熱帖，約50字，連登串，只用真實列裝年。",
   "days": [
     {
+      "date": "2027-01-01-11:54",
+      "topic": {
+        "id": "chat",
+        "name": "/lmg/ - Local Models Gen",
+        "brief": "4chan /g/ 熱帖「/lmg/ - Local Models General」· 469 回覆。 https://boards.4chan.org/g/thread/110758955",
+        "board": "g",
+        "thread": 110758955,
+        "replies": 469
+      },
+      "rounds": [
+        {
+          "id": "h-1798804450184-0",
+          "name": "虎式",
+          "weapon": "Tiger I",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/tiger.jpg",
+          "text": "今日4chan熱帖《/lmg/-LocalModelsGeneral》開台？虎式1942年上線，厚過門檻，慢過電梯，履帶同油先係硬傷。"
+        },
+        {
+          "id": "h-1798804450184-1",
+          "name": "AK-47",
+          "weapon": "AK-47",
+          "year": 1947,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/ak47.jpg",
+          "text": "@虎式熱帖《/lmg/-LocalModelsGeneral》咁多人睇？AK-471947年Loose、髒，但照打落去，唔靠你副厚甲。"
+        },
+        {
+          "id": "h-1798804450184-2",
+          "name": "M1加蘭德",
+          "weapon": "M1 Garand",
+          "year": 1936,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@AK-47《/lmg/-LocalModelsGeneral》要模型情報？M1加蘭德1936年搞掂八發en-bloc，夠打一輪，查完再上。"
+        },
+        {
+          "id": "h-1798804450184-3",
+          "name": "M16",
+          "weapon": "M16",
+          "year": 1964,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/m16.jpg",
+          "text": "@M1加蘭德熱帖《/lmg/-LocalModelsGeneral》似模型軍團！M161964年初卡殼，保養先係關鍵，淨識叫快冇用。"
+        },
+        {
+          "id": "h-1798804450184-4",
+          "name": "P-51野馬",
+          "weapon": "P-51",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@M16《/lmg/-LocalModelsGeneral》個模型要長航程？P-51野馬1942年做長程護航，油夠先飛，落地再研究。"
+        },
+        {
+          "id": "h-1798804450184-5",
+          "name": "Bf 109",
+          "weapon": "Bf 109",
+          "year": 1937,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bf109.jpg",
+          "text": "@P-51野馬熱帖《/lmg/-LocalModelsGeneral》又比模型？Bf1091937年落場，起落架窄，落腳位都唔識就咪衝。"
+        },
+        {
+          "id": "h-1798804450184-6",
+          "name": "零式",
+          "weapon": "A6M",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@Bf109《/lmg/-LocalModelsGeneral》睇完飛機圖？零式A6M1940年輕又遠，偏偏無自封油箱，模型靚都唔好亂推。"
+        },
+        {
+          "id": "h-1798804450184-7",
+          "name": "謝爾曼",
+          "weapon": "M4",
+          "year": 1942,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/sherman.jpg",
+          "text": "@零式熱帖《/lmg/-LocalModelsGeneral》成個軍械庫咁熱？謝爾曼M41942年量產，修得到、運得到，贏在大量補件。"
+        },
+        {
+          "id": "h-1798804450184-8",
+          "name": "T-34",
+          "weapon": "T-34",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": null,
+          "text": "@謝爾曼《/lmg/-LocalModelsGeneral》唔好淨睇外殼！T-341940年斜甲夠硬，初期無線少，命令斷線就變盲摸。"
+        },
+        {
+          "id": "h-1798804450184-9",
+          "name": "喀秋莎",
+          "weapon": "BM-13",
+          "year": 1941,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/katyusha.jpg",
+          "text": "@T-34熱帖《/lmg/-LocalModelsGeneral》要求火力展示？喀秋莎BM-131941年一次十六發齊射，精準唔好問，模型直接燒。"
+        },
+        {
+          "id": "h-1798804450184-10",
+          "name": "俾斯麥",
+          "weapon": "Bismarck",
+          "year": 1940,
+          "yearBasis": "service_entry",
+          "portrait": "portraits/bismarck.jpg",
+          "text": "@喀秋莎《/lmg/-LocalModelsGeneral》再POST軍艦圖？俾斯麥Bismarck1940年出廠，八日就沉，舵一卡就完，模型都唔例外。"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01-11:27",
       "topic": {
         "id": "chat",
@@ -4101,91 +4213,6 @@
           "yearBasis": "service_entry",
           "portrait": "portraits/f16.jpg",
           "text": "波波沙 你遲咗好耐先開口，/aigdg/ — AI Game Developmen 喺度等緊。我1978先列裝，輕、平、改得多。樓主唔好意思，我講嘅全部係當年真事。"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25-23:15",
-      "topic": {
-        "id": "chat",
-        "name": "/aigdg/ — AI Game Develo",
-        "brief": "4chan /g/ 熱帖「/aigdg/ — AI Game Development General」· 385 回覆。 https://boards.4chan.org/g/thread/110698338",
-        "board": "g",
-        "thread": 110698338,
-        "replies": 385
-      },
-      "rounds": [
-        {
-          "id": "fb-23-0",
-          "name": "九五式",
-          "weapon": "Ha-Go",
-          "year": 1935,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "4chan /g/「/aigdg/ — AI Game Developmen」385回，講緊You Should Try Smo。我1935列裝，輕到運輸冇問題。我要油要人，你得個名。"
-        },
-        {
-          "id": "fb-23-1",
-          "name": "M1加蘭德",
-          "weapon": "M1 Garand",
-          "year": 1936,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "九五式 你未答「/aigdg/ — AI Game Developmen」。我1936先列裝，八發en-bloc。講完我收工，你慢慢諗。"
-        },
-        {
-          "id": "fb-23-2",
-          "name": "Bf 109",
-          "weapon": "Bf 109",
-          "year": 1937,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/bf109.jpg",
-          "text": "喂 M1加蘭德，/aigdg/ — AI Game Developmen 嗰條你點解唔答。我1937先列裝，落腳位窄得似企喺刀刃。呢度唔係講spec，係講邊個仲企喺度。"
-        },
-        {
-          "id": "fb-23-3",
-          "name": "T-34",
-          "weapon": "T-34",
-          "year": 1940,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "Bf 109 你遲咗好耐先開口，/aigdg/ — AI Game Developmen 喺度等緊。我1940先列裝，斜甲跳得快，初期靠喊。你如果想知，去查維基啦。"
-        },
-        {
-          "id": "fb-23-4",
-          "name": "大和",
-          "weapon": "Yamato",
-          "year": 1941,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/yamato.jpg",
-          "text": "T-34，/aigdg/ — AI Game Developmen 都出咗咗你仲未串。我1941先列裝，最重嗰隻，油最唔夠。打完好似冇贏，但至少冇畀人當消耗品。"
-        },
-        {
-          "id": "fb-23-5",
-          "name": "李-恩菲爾德",
-          "weapon": "Lee-Enfield",
-          "year": 1895,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "大和 收下「/aigdg/ — AI Game Developmen」呢條題。我1895先列裝，十發彈倉。串完都要油，冇得你哋一個講晒。"
-        },
-        {
-          "id": "fb-23-6",
-          "name": "企業號",
-          "weapon": "USS Enterprise",
-          "year": 1938,
-          "yearBasis": "service_entry",
-          "portrait": null,
-          "text": "咁 李-恩菲爾德，/aigdg/ — AI Game Developmen 呢條你咩睇。我1938先列裝，冇飛機就冇牙。我冇死過，所以我有得講。"
-        },
-        {
-          "id": "fb-23-7",
-          "name": "艾布蘭",
-          "weapon": "M1",
-          "year": 1980,
-          "yearBasis": "service_entry",
-          "portrait": "portraits/m1.jpg",
-          "text": "企業號 你未答「/aigdg/ — AI Game Developmen」。我1980先列裝，推力夠，油唔夠就熄。唔好淨係改我個名，講數。"
         }
       ]
     }
