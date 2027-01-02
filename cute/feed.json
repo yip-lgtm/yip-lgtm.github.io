@@ -38416,7 +38416,10 @@
       "added": "2026-11-26T00:15:12.215Z",
       "span": "cold",
       "source": "https://zh.wikipedia.org/wiki/战争列表",
-      "place": null,
+      "place": {
+        "lng": 90.41,
+        "lat": 23.81
+      },
       "battle": {
         "y": 1971,
         "m": 3,
